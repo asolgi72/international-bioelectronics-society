@@ -2099,8 +2099,8 @@
  {
   "id": "ali-solgi",
   "name": "Ali Solgi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "TU Dresden",
   "stats": {
    "editions": 2,
    "series": 2,
@@ -2125,7 +2125,8 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "notes": "Affiliation confirmed by Ali Solgi (2026-11-29)."
  },
  {
   "id": "amparo-guemes",
