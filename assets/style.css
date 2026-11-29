@@ -178,3 +178,4 @@ body.map-page{height:100vh;display:flex;flex-direction:column;overflow:hidden}
   .draft-pill{display:none}
 }
 @media(max-width:520px){.brand span{display:none}}
+.base-tiles{filter:grayscale(.85) contrast(.9) brightness(1.04)}
