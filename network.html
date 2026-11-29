@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Network map · International Bioelectronics Society</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/vendor/leaflet.css">
+<link rel="stylesheet" href="/assets/vendor/MarkerCluster.css">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body class="map-page">
+<header class="site-header"><div class="wrap" style="max-width:none">
+  <a class="brand" href="/"><img src="/assets/logo.svg" alt=""><span>International Bioelectronics Society<small>IBS · in foundation</small></span></a>
+  <nav class="nav"><a href="/">Home</a><a href="/network.html" class="active">Network map</a><a href="/society.html">The Society</a></nav>
+  <span class="draft-pill">Preliminary data</span>
+</div></header>
+
+<div class="map-layout">
+  <aside class="panel">
+    <div class="panel-top">
+      <h1>Global bioelectronics network</h1>
+      <div class="panel-stats" id="pstats"></div>
+      <input class="search" id="q" type="search" placeholder="Search a person, institution, city or country" autocomplete="off">
+      <div class="filters">
+        <select id="fCountry"><option value="">All countries</option></select>
+        <select id="fSeries"><option value="">All conference series</option></select>
+      </div>
+      <div class="tabs" id="tabs">
+        <button data-t="inst" class="on">Institutions</button>
+        <button data-t="people">People</button>
+        <button data-t="unplaced">No affiliation yet</button>
+      </div>
+    </div>
+    <div class="panel-body" id="body"></div>
+  </aside>
+  <div class="map-wrap">
+    <div id="map"></div>
+    <div class="map-legend"><b>Preliminary.</b> People appear here because they held a documented programme role (speaker, chair, committee) at a sampled conference. AI-compiled, not verified.</div>
+  </div>
+</div>
+
+<script src="/assets/vendor/leaflet.js"></script>
+<script src="/assets/vendor/leaflet.markercluster.js"></script>
+<script src="/assets/network.js"></script>
+</body>
+</html>

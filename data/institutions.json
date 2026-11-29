@@ -1,0 +1,1852 @@
+[
+ {
+  "id": "aria",
+  "name": "ARIA",
+  "type": "funding agency",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.5246,
+  "lng": -0.134,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "asml",
+  "name": "ASML",
+  "type": "company",
+  "city": "Veldhoven",
+  "country": "Netherlands",
+  "lat": 51.4085,
+  "lng": 5.4081,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "azti",
+  "name": "AZTI",
+  "type": "research institute",
+  "city": "Derio",
+  "country": "Spain",
+  "lat": 43.293,
+  "lng": -2.873,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "aarhus-university",
+  "name": "Aarhus University",
+  "type": "university",
+  "city": "Aarhus",
+  "country": "Denmark",
+  "lat": 56.1681,
+  "lng": 10.203,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "ajou-university",
+  "name": "Ajou University",
+  "type": "university",
+  "city": "Suwon",
+  "country": "South Korea",
+  "lat": 37.283,
+  "lng": 127.0435,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "attune-neurosciences",
+  "name": "Attune Neurosciences",
+  "type": "company",
+  "city": "Boston, MA",
+  "country": "USA",
+  "lat": 42.3601,
+  "lng": -71.0589,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "boku-vienna",
+  "name": "BOKU Vienna",
+  "type": "university",
+  "city": "Vienna",
+  "country": "Austria",
+  "lat": 48.2368,
+  "lng": 16.3348,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "baylor-college-of-medicine",
+  "name": "Baylor College of Medicine",
+  "type": "university",
+  "city": "Houston, TX",
+  "country": "USA",
+  "lat": 29.7105,
+  "lng": -95.396,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "ben-gurion-university",
+  "name": "Ben-Gurion University",
+  "type": "university",
+  "city": "Beer-Sheva",
+  "country": "Israel",
+  "lat": 31.2622,
+  "lng": 34.8013,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "biolinq",
+  "name": "Biolinq",
+  "type": "company",
+  "city": "San Diego, CA",
+  "country": "USA",
+  "lat": 32.8998,
+  "lng": -117.201,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "blackrock-neurotech",
+  "name": "Blackrock Neurotech",
+  "type": "company",
+  "city": "Salt Lake City, UT",
+  "country": "USA",
+  "lat": 40.7608,
+  "lng": -111.891,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "boston-university",
+  "name": "Boston University",
+  "type": "university",
+  "city": "Boston, MA",
+  "country": "USA",
+  "lat": 42.3505,
+  "lng": -71.1054,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "ccerci",
+  "name": "CCERCI",
+  "type": "research institute",
+  "city": "Tehran",
+  "country": "Iran",
+  "lat": 35.748,
+  "lng": 51.248,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "ceitec",
+  "name": "CEITEC",
+  "type": "research institute",
+  "city": "Brno",
+  "country": "Czech Republic",
+  "lat": 49.1781,
+  "lng": 16.5694,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "cnrs",
+  "name": "CNRS",
+  "type": "research institute",
+  "city": "Paris",
+  "country": "France",
+  "lat": 48.847,
+  "lng": 2.265,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "caltech",
+  "name": "Caltech",
+  "type": "university",
+  "city": "Pasadena, CA",
+  "country": "USA",
+  "lat": 34.1377,
+  "lng": -118.1253,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "carnegie-mellon-university",
+  "name": "Carnegie Mellon University",
+  "type": "university",
+  "city": "Pittsburgh, PA",
+  "country": "USA",
+  "lat": 40.4433,
+  "lng": -79.9436,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "chalmers-university",
+  "name": "Chalmers University",
+  "type": "university",
+  "city": "Gothenburg",
+  "country": "Sweden",
+  "lat": 57.6898,
+  "lng": 11.9742,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "chinese-university-of-hong-kong",
+  "name": "Chinese University of Hong Kong",
+  "type": "university",
+  "city": "Hong Kong",
+  "country": "China",
+  "lat": 22.4196,
+  "lng": 114.2068,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "chulalongkorn-university",
+  "name": "Chulalongkorn University",
+  "type": "university",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "lat": 13.7384,
+  "lng": 100.532,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "city-college-of-new-york",
+  "name": "City College of New York",
+  "type": "university",
+  "city": "New York, NY",
+  "country": "USA",
+  "lat": 40.82,
+  "lng": -73.9493,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "city-university-of-hong-kong",
+  "name": "City University of Hong Kong",
+  "type": "university",
+  "city": "Hong Kong",
+  "country": "China",
+  "lat": 22.3375,
+  "lng": 114.172,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "cognito-therapeutics",
+  "name": "Cognito Therapeutics",
+  "type": "company",
+  "city": "Cambridge, MA",
+  "country": "USA",
+  "lat": 42.3656,
+  "lng": -71.096,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "coherence-neuro",
+  "name": "Coherence Neuro",
+  "type": "company",
+  "city": "San Francisco, CA",
+  "country": "USA",
+  "lat": 37.7749,
+  "lng": -122.4194,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "columbia-university",
+  "name": "Columbia University",
+  "type": "university",
+  "city": "New York, NY",
+  "country": "USA",
+  "lat": 40.8075,
+  "lng": -73.9626,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "czech-academy-of-sciences",
+  "name": "Czech Academy of Sciences",
+  "type": "research institute",
+  "city": "Prague",
+  "country": "Czech Republic",
+  "lat": 50.081,
+  "lng": 14.415,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "czech-technical-university-in-prague",
+  "name": "Czech Technical University in Prague",
+  "type": "university",
+  "city": "Prague",
+  "country": "Czech Republic",
+  "lat": 50.1036,
+  "lng": 14.3918,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "dgist",
+  "name": "DGIST",
+  "type": "university",
+  "city": "Daegu",
+  "country": "South Korea",
+  "lat": 35.7055,
+  "lng": 128.456,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "dartmouth-geisel-school-of-medicine",
+  "name": "Dartmouth Geisel School of Medicine",
+  "type": "university",
+  "city": "Hanover, NH",
+  "country": "USA",
+  "lat": 43.7044,
+  "lng": -72.2887,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "donghua-university",
+  "name": "Donghua University",
+  "type": "university",
+  "city": "Shanghai",
+  "country": "China",
+  "lat": 31.049,
+  "lng": 121.208,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "dublin-city-university",
+  "name": "Dublin City University",
+  "type": "university",
+  "city": "Dublin",
+  "country": "Ireland",
+  "lat": 53.3861,
+  "lng": -6.2564,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "duke-university",
+  "name": "Duke University",
+  "type": "university",
+  "city": "Durham, NC",
+  "country": "USA",
+  "lat": 36.0014,
+  "lng": -78.9382,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "epfl",
+  "name": "EPFL",
+  "type": "university",
+  "city": "Lausanne",
+  "country": "Switzerland",
+  "lat": 46.5191,
+  "lng": 6.5668,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "eth-zurich",
+  "name": "ETH Zürich",
+  "type": "university",
+  "city": "Zürich",
+  "country": "Switzerland",
+  "lat": 47.3763,
+  "lng": 8.548,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "euneiz-university",
+  "name": "EUNEIZ University",
+  "type": "university",
+  "city": "Vitoria-Gasteiz",
+  "country": "Spain",
+  "lat": 42.8467,
+  "lng": -2.6716,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "ege-university",
+  "name": "Ege University",
+  "type": "university",
+  "city": "İzmir",
+  "country": "Turkey",
+  "lat": 38.457,
+  "lng": 27.226,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "feinstein-institutes",
+  "name": "Feinstein Institutes",
+  "type": "research institute",
+  "city": "Manhasset, NY",
+  "country": "USA",
+  "lat": 40.777,
+  "lng": -73.702,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "forschungszentrum-julich",
+  "name": "Forschungszentrum Jülich",
+  "type": "research institute",
+  "city": "Jülich",
+  "country": "Germany",
+  "lat": 50.905,
+  "lng": 6.411,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "fraunhofer-cat",
+  "name": "Fraunhofer CAT",
+  "type": "research institute",
+  "city": "Bremen",
+  "country": "Germany",
+  "lat": 53.0793,
+  "lng": 8.8017,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "gist",
+  "name": "GIST",
+  "type": "university",
+  "city": "Gwangju",
+  "country": "South Korea",
+  "lat": 35.2286,
+  "lng": 126.843,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "georgia-tech",
+  "name": "Georgia Tech",
+  "type": "university",
+  "city": "Atlanta, GA",
+  "country": "USA",
+  "lat": 33.7756,
+  "lng": -84.3963,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "glaxosmithkline",
+  "name": "GlaxoSmithKline",
+  "type": "company",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.49,
+  "lng": -0.29,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "hanyang-university",
+  "name": "Hanyang University",
+  "type": "university",
+  "city": "Seoul",
+  "country": "South Korea",
+  "lat": 37.5572,
+  "lng": 127.045,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "harvard-medical-school",
+  "name": "Harvard Medical School",
+  "type": "university",
+  "city": "Boston, MA",
+  "country": "USA",
+  "lat": 42.3355,
+  "lng": -71.1047,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "harvard-university",
+  "name": "Harvard University",
+  "type": "university",
+  "city": "Cambridge, MA",
+  "country": "USA",
+  "lat": 42.377,
+  "lng": -71.1167,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "houston-methodist",
+  "name": "Houston Methodist",
+  "type": "research institute",
+  "city": "Houston, TX",
+  "country": "USA",
+  "lat": 29.71,
+  "lng": -95.399,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "ibec",
+  "name": "IBEC",
+  "type": "research institute",
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.385,
+  "lng": 2.194,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "icmab",
+  "name": "ICMAB",
+  "type": "research institute",
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.498,
+  "lng": 2.11,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "icn2",
+  "name": "ICN2",
+  "type": "research institute",
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.5,
+  "lng": 2.111,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "iit-lecce",
+  "name": "IIT Lecce",
+  "type": "research institute",
+  "city": "Lecce",
+  "country": "Italy",
+  "lat": 40.335,
+  "lng": 18.115,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "inbrain-neuroelectronics",
+  "name": "INBRAIN Neuroelectronics",
+  "type": "company",
+  "city": "Barcelona",
+  "country": "Spain",
+  "lat": 41.387,
+  "lng": 2.17,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "inl",
+  "name": "INL",
+  "type": "research institute",
+  "city": "Braga",
+  "country": "Portugal",
+  "lat": 41.553,
+  "lng": -8.398,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "imperial-college-london",
+  "name": "Imperial College London",
+  "type": "university",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.4988,
+  "lng": -0.1749,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "insphero",
+  "name": "InSphero",
+  "type": "company",
+  "city": "Schlieren",
+  "country": "Switzerland",
+  "lat": 47.396,
+  "lng": 8.447,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "istituto-italiano-di-tecnologia",
+  "name": "Istituto Italiano di Tecnologia",
+  "type": "research institute",
+  "city": "Genoa",
+  "country": "Italy",
+  "lat": 44.474,
+  "lng": 8.905,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "joanneum-research",
+  "name": "Joanneum Research",
+  "type": "research institute",
+  "city": "Graz",
+  "country": "Austria",
+  "lat": 47.07,
+  "lng": 15.439,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "johannes-kepler-university-linz",
+  "name": "Johannes Kepler University Linz",
+  "type": "university",
+  "city": "Linz",
+  "country": "Austria",
+  "lat": 48.337,
+  "lng": 14.319,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "johns-hopkins-university",
+  "name": "Johns Hopkins University",
+  "type": "university",
+  "city": "Baltimore, MD",
+  "country": "USA",
+  "lat": 39.3299,
+  "lng": -76.6205,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "kaist",
+  "name": "KAIST",
+  "type": "university",
+  "city": "Daejeon",
+  "country": "South Korea",
+  "lat": 36.3721,
+  "lng": 127.3604,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "kaust",
+  "name": "KAUST",
+  "type": "university",
+  "city": "Thuwal",
+  "country": "Saudi Arabia",
+  "lat": 22.3095,
+  "lng": 39.1047,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "karolinska-institutet",
+  "name": "Karolinska Institutet",
+  "type": "university",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "lat": 59.348,
+  "lng": 18.0236,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "kiel-university",
+  "name": "Kiel University",
+  "type": "university",
+  "city": "Kiel",
+  "country": "Germany",
+  "lat": 54.3466,
+  "lng": 10.1137,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "kings-college-london",
+  "name": "King’s College London",
+  "type": "university",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.5115,
+  "lng": -0.116,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "korea-university",
+  "name": "Korea University",
+  "type": "university",
+  "city": "Seoul",
+  "country": "South Korea",
+  "lat": 37.5895,
+  "lng": 127.0323,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "koc-university",
+  "name": "Koç University",
+  "type": "university",
+  "city": "Istanbul",
+  "country": "Turkey",
+  "lat": 41.205,
+  "lng": 29.072,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "kyung-hee-university",
+  "name": "Kyung Hee University",
+  "type": "university",
+  "city": "Seoul",
+  "country": "South Korea",
+  "lat": 37.5967,
+  "lng": 127.052,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "lmu-munich",
+  "name": "LMU Munich",
+  "type": "university",
+  "city": "Munich",
+  "country": "Germany",
+  "lat": 48.1508,
+  "lng": 11.5803,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "lawrence-berkeley-national-laboratory",
+  "name": "Lawrence Berkeley National Laboratory",
+  "type": "research institute",
+  "city": "Berkeley, CA",
+  "country": "USA",
+  "lat": 37.876,
+  "lng": -122.247,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "lawrence-livermore-national-laboratory",
+  "name": "Lawrence Livermore National Laboratory",
+  "type": "research institute",
+  "city": "Livermore, CA",
+  "country": "USA",
+  "lat": 37.688,
+  "lng": -121.706,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "leibniz-institute-for-new-materials",
+  "name": "Leibniz Institute for New Materials",
+  "type": "research institute",
+  "city": "Saarbrücken",
+  "country": "Germany",
+  "lat": 49.256,
+  "lng": 7.045,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "linkoping-university",
+  "name": "Linköping University",
+  "type": "university",
+  "city": "Norrköping / Linköping",
+  "country": "Sweden",
+  "lat": 58.398,
+  "lng": 15.577,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "md-anderson",
+  "name": "MD Anderson",
+  "type": "research institute",
+  "city": "Houston, TX",
+  "country": "USA",
+  "lat": 29.707,
+  "lng": -95.397,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "mit",
+  "name": "MIT",
+  "type": "university",
+  "city": "Cambridge, MA",
+  "country": "USA",
+  "lat": 42.3601,
+  "lng": -71.0942,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "mahanakorn-university",
+  "name": "Mahanakorn University",
+  "type": "university",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "lat": 13.843,
+  "lng": 100.856,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "mahidol-university",
+  "name": "Mahidol University",
+  "type": "university",
+  "city": "Bangkok",
+  "country": "Thailand",
+  "lat": 13.794,
+  "lng": 100.324,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "maxwell-biosystems",
+  "name": "Maxwell Biosystems",
+  "type": "company",
+  "city": "Zürich",
+  "country": "Switzerland",
+  "lat": 47.39,
+  "lng": 8.515,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "mcmaster-university",
+  "name": "McMaster University",
+  "type": "university",
+  "city": "Hamilton, ON",
+  "country": "Canada",
+  "lat": 43.2609,
+  "lng": -79.9192,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "medical-university-of-vienna",
+  "name": "Medical University of Vienna",
+  "type": "university",
+  "city": "Vienna",
+  "country": "Austria",
+  "lat": 48.22,
+  "lng": 16.347,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "mines-saint-etienne",
+  "name": "Mines Saint-Étienne",
+  "type": "university",
+  "city": "Gardanne / Saint-Étienne",
+  "country": "France",
+  "lat": 43.452,
+  "lng": 5.469,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "nc-state-university",
+  "name": "NC State University",
+  "type": "university",
+  "city": "Raleigh, NC",
+  "country": "USA",
+  "lat": 35.7847,
+  "lng": -78.6821,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "nims",
+  "name": "NIMS",
+  "type": "research institute",
+  "city": "Tsukuba",
+  "country": "Japan",
+  "lat": 36.057,
+  "lng": 140.127,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "nyu-abu-dhabi",
+  "name": "NYU Abu Dhabi",
+  "type": "university",
+  "city": "Abu Dhabi",
+  "country": "UAE",
+  "lat": 24.524,
+  "lng": 54.434,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "nanyang-technological-university",
+  "name": "Nanyang Technological University",
+  "type": "university",
+  "city": "Singapore",
+  "country": "Singapore",
+  "lat": 1.3483,
+  "lng": 103.6831,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "national-taiwan-university",
+  "name": "National Taiwan University",
+  "type": "university",
+  "city": "Taipei",
+  "country": "Taiwan",
+  "lat": 25.0173,
+  "lng": 121.5397,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "national-university-of-singapore",
+  "name": "National University of Singapore",
+  "type": "university",
+  "city": "Singapore",
+  "country": "Singapore",
+  "lat": 1.2966,
+  "lng": 103.7764,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "nature-portfolio-springer-nature",
+  "name": "Nature Portfolio (Springer Nature)",
+  "type": "publisher/other",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.534,
+  "lng": -0.123,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "necmettin-erbakan-university",
+  "name": "Necmettin Erbakan University",
+  "type": "university",
+  "city": "Konya",
+  "country": "Turkey",
+  "lat": 37.871,
+  "lng": 32.493,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "new-york-university",
+  "name": "New York University",
+  "type": "university",
+  "city": "New York, NY",
+  "country": "USA",
+  "lat": 40.7295,
+  "lng": -73.9965,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "northeastern-university",
+  "name": "Northeastern University",
+  "type": "university",
+  "city": "Boston, MA",
+  "country": "USA",
+  "lat": 42.3398,
+  "lng": -71.0892,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "northwell-health",
+  "name": "Northwell Health",
+  "type": "research institute",
+  "city": "New Hyde Park, NY",
+  "country": "USA",
+  "lat": 40.754,
+  "lng": -73.69,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "northwestern-university",
+  "name": "Northwestern University",
+  "type": "university",
+  "city": "Evanston, IL",
+  "country": "USA",
+  "lat": 42.0565,
+  "lng": -87.6753,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "novo-nordisk",
+  "name": "Novo Nordisk",
+  "type": "company",
+  "city": "Bagsværd",
+  "country": "Denmark",
+  "lat": 55.759,
+  "lng": 12.455,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "novocure",
+  "name": "Novocure",
+  "type": "company",
+  "city": "Root",
+  "country": "Switzerland",
+  "lat": 47.114,
+  "lng": 8.39,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "nutromics",
+  "name": "Nutromics",
+  "type": "company",
+  "city": "Melbourne",
+  "country": "Australia",
+  "lat": -37.8136,
+  "lng": 144.9631,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "oist",
+  "name": "OIST",
+  "type": "university",
+  "city": "Okinawa",
+  "country": "Japan",
+  "lat": 26.463,
+  "lng": 127.834,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "old-dominion-university",
+  "name": "Old Dominion University",
+  "type": "university",
+  "city": "Norfolk, VA",
+  "country": "USA",
+  "lat": 36.8853,
+  "lng": -76.3059,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "osaka-university",
+  "name": "Osaka University",
+  "type": "university",
+  "city": "Osaka",
+  "country": "Japan",
+  "lat": 34.822,
+  "lng": 135.524,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "polymat-university-of-the-basque-country",
+  "name": "POLYMAT / University of the Basque Country",
+  "type": "university",
+  "city": "Donostia-San Sebastián",
+  "country": "Spain",
+  "lat": 43.309,
+  "lng": -2.011,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "postech",
+  "name": "POSTECH",
+  "type": "university",
+  "city": "Pohang",
+  "country": "South Korea",
+  "lat": 36.0107,
+  "lng": 129.322,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "perkins-coie",
+  "name": "Perkins Coie",
+  "type": "law firm",
+  "city": "Seattle, WA",
+  "country": "USA",
+  "lat": 47.6062,
+  "lng": -122.3321,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "politecnico-di-milano",
+  "name": "Politecnico di Milano",
+  "type": "university",
+  "city": "Milan",
+  "country": "Italy",
+  "lat": 45.4781,
+  "lng": 9.2272,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "purdue-university",
+  "name": "Purdue University",
+  "type": "university",
+  "city": "West Lafayette, IN",
+  "country": "USA",
+  "lat": 40.4237,
+  "lng": -86.9212,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "rice-university",
+  "name": "Rice University",
+  "type": "university",
+  "city": "Houston, TX",
+  "country": "USA",
+  "lat": 29.7174,
+  "lng": -95.4018,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "seoul-national-university",
+  "name": "Seoul National University",
+  "type": "university",
+  "city": "Seoul",
+  "country": "South Korea",
+  "lat": 37.46,
+  "lng": 126.952,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "shiraz-university",
+  "name": "Shiraz University",
+  "type": "university",
+  "city": "Shiraz",
+  "country": "Iran",
+  "lat": 29.637,
+  "lng": 52.525,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "sogang-university",
+  "name": "Sogang University",
+  "type": "university",
+  "city": "Seoul",
+  "country": "South Korea",
+  "lat": 37.551,
+  "lng": 126.941,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "stanford-university",
+  "name": "Stanford University",
+  "type": "university",
+  "city": "Stanford, CA",
+  "country": "USA",
+  "lat": 37.4275,
+  "lng": -122.1697,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "sungkyunkwan-university",
+  "name": "Sungkyunkwan University",
+  "type": "university",
+  "city": "Suwon",
+  "country": "South Korea",
+  "lat": 37.294,
+  "lng": 126.975,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "tu-chemnitz",
+  "name": "TU Chemnitz",
+  "type": "university",
+  "city": "Chemnitz",
+  "country": "Germany",
+  "lat": 50.813,
+  "lng": 12.929,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "tu-darmstadt",
+  "name": "TU Darmstadt",
+  "type": "university",
+  "city": "Darmstadt",
+  "country": "Germany",
+  "lat": 49.875,
+  "lng": 8.656,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "tu-delft",
+  "name": "TU Delft",
+  "type": "university",
+  "city": "Delft",
+  "country": "Netherlands",
+  "lat": 52.0022,
+  "lng": 4.3736,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "tu-dresden",
+  "name": "TU Dresden",
+  "type": "university",
+  "city": "Dresden",
+  "country": "Germany",
+  "lat": 51.028,
+  "lng": 13.727,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "tu-munich",
+  "name": "TU Munich",
+  "type": "university",
+  "city": "Munich",
+  "country": "Germany",
+  "lat": 48.1497,
+  "lng": 11.5679,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "tapecon-inc",
+  "name": "Tapecon Inc.",
+  "type": "company",
+  "city": "Buffalo, NY",
+  "country": "USA",
+  "lat": 42.8864,
+  "lng": -78.8784,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "tbilisi-state-university",
+  "name": "Tbilisi State University",
+  "type": "university",
+  "city": "Tbilisi",
+  "country": "Georgia",
+  "lat": 41.71,
+  "lng": 44.779,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "technical-university-of-crete",
+  "name": "Technical University of Crete",
+  "type": "university",
+  "city": "Chania",
+  "country": "Greece",
+  "lat": 35.53,
+  "lng": 24.064,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "technical-university-of-denmark",
+  "name": "Technical University of Denmark",
+  "type": "university",
+  "city": "Kongens Lyngby",
+  "country": "Denmark",
+  "lat": 55.786,
+  "lng": 12.523,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "technion",
+  "name": "Technion",
+  "type": "university",
+  "city": "Haifa",
+  "country": "Israel",
+  "lat": 32.7767,
+  "lng": 35.0231,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "tel-aviv-university",
+  "name": "Tel Aviv University",
+  "type": "university",
+  "city": "Tel Aviv",
+  "country": "Israel",
+  "lat": 32.1133,
+  "lng": 34.8044,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "texas-a-m-university",
+  "name": "Texas A&M University",
+  "type": "university",
+  "city": "College Station, TX",
+  "country": "USA",
+  "lat": 30.6187,
+  "lng": -96.3365,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "trinity-college-dublin",
+  "name": "Trinity College Dublin",
+  "type": "university",
+  "city": "Dublin",
+  "country": "Ireland",
+  "lat": 53.3438,
+  "lng": -6.2546,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "tsinghua-university",
+  "name": "Tsinghua University",
+  "type": "university",
+  "city": "Beijing",
+  "country": "China",
+  "lat": 40.0,
+  "lng": 116.3264,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "tufts-university",
+  "name": "Tufts University",
+  "type": "university",
+  "city": "Medford, MA",
+  "country": "USA",
+  "lat": 42.4075,
+  "lng": -71.119,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "uc-irvine",
+  "name": "UC Irvine",
+  "type": "university",
+  "city": "Irvine, CA",
+  "country": "USA",
+  "lat": 33.6405,
+  "lng": -117.8443,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "uc-san-diego",
+  "name": "UC San Diego",
+  "type": "university",
+  "city": "La Jolla, CA",
+  "country": "USA",
+  "lat": 32.8801,
+  "lng": -117.234,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "ucl",
+  "name": "UCL",
+  "type": "university",
+  "city": "London",
+  "country": "United Kingdom",
+  "lat": 51.5246,
+  "lng": -0.134,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "ucla",
+  "name": "UCLA",
+  "type": "university",
+  "city": "Los Angeles, CA",
+  "country": "USA",
+  "lat": 34.0689,
+  "lng": -118.4452,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "unsw",
+  "name": "UNSW",
+  "type": "university",
+  "city": "Sydney",
+  "country": "Australia",
+  "lat": -33.9173,
+  "lng": 151.2313,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "us-air-force-research-laboratory",
+  "name": "US Air Force Research Laboratory",
+  "type": "research institute",
+  "city": "Wright-Patterson AFB, OH",
+  "country": "USA",
+  "lat": 39.782,
+  "lng": -84.049,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "uwe-bristol",
+  "name": "UWE Bristol",
+  "type": "university",
+  "city": "Bristol",
+  "country": "United Kingdom",
+  "lat": 51.5,
+  "lng": -2.548,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "universidad-nacional-de-cordoba",
+  "name": "Universidad Nacional de Córdoba",
+  "type": "university",
+  "city": "Córdoba",
+  "country": "Argentina",
+  "lat": -31.438,
+  "lng": -64.186,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "universitat-rovira-i-virgili",
+  "name": "Universitat Rovira i Virgili",
+  "type": "university",
+  "city": "Tarragona",
+  "country": "Spain",
+  "lat": 41.118,
+  "lng": 1.245,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "universiti-kebangsaan-malaysia",
+  "name": "Universiti Kebangsaan Malaysia",
+  "type": "university",
+  "city": "Bangi",
+  "country": "Malaysia",
+  "lat": 2.929,
+  "lng": 101.781,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "universiti-malaya",
+  "name": "Universiti Malaya",
+  "type": "university",
+  "city": "Kuala Lumpur",
+  "country": "Malaysia",
+  "lat": 3.1209,
+  "lng": 101.6538,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-alabama-at-birmingham",
+  "name": "University of Alabama at Birmingham",
+  "type": "university",
+  "city": "Birmingham, AL",
+  "country": "USA",
+  "lat": 33.502,
+  "lng": -86.8064,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-alcal",
+  "name": "University of Alcalá",
+  "type": "university",
+  "city": "Alcalá de Henares",
+  "country": "Spain",
+  "lat": 40.482,
+  "lng": -3.364,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-arizona",
+  "name": "University of Arizona",
+  "type": "university",
+  "city": "Tucson, AZ",
+  "country": "USA",
+  "lat": 32.2319,
+  "lng": -110.9501,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-auckland",
+  "name": "University of Auckland",
+  "type": "university",
+  "city": "Auckland",
+  "country": "New Zealand",
+  "lat": -36.8523,
+  "lng": 174.7691,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-bari",
+  "name": "University of Bari",
+  "type": "university",
+  "city": "Bari",
+  "country": "Italy",
+  "lat": 41.109,
+  "lng": 16.878,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-bologna",
+  "name": "University of Bologna",
+  "type": "university",
+  "city": "Bologna",
+  "country": "Italy",
+  "lat": 44.4964,
+  "lng": 11.354,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-cagliari",
+  "name": "University of Cagliari",
+  "type": "university",
+  "city": "Cagliari",
+  "country": "Italy",
+  "lat": 39.224,
+  "lng": 9.115,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-cambridge",
+  "name": "University of Cambridge",
+  "type": "university",
+  "city": "Cambridge",
+  "country": "United Kingdom",
+  "lat": 52.2043,
+  "lng": 0.1149,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-catania",
+  "name": "University of Catania",
+  "type": "university",
+  "city": "Catania",
+  "country": "Italy",
+  "lat": 37.504,
+  "lng": 15.087,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-central-florida",
+  "name": "University of Central Florida",
+  "type": "university",
+  "city": "Orlando, FL",
+  "country": "USA",
+  "lat": 28.6024,
+  "lng": -81.2001,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-chicago",
+  "name": "University of Chicago",
+  "type": "university",
+  "city": "Chicago, IL",
+  "country": "USA",
+  "lat": 41.7886,
+  "lng": -87.5987,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-cincinnati",
+  "name": "University of Cincinnati",
+  "type": "university",
+  "city": "Cincinnati, OH",
+  "country": "USA",
+  "lat": 39.1329,
+  "lng": -84.515,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-delaware",
+  "name": "University of Delaware",
+  "type": "university",
+  "city": "Newark, DE",
+  "country": "USA",
+  "lat": 39.678,
+  "lng": -75.7506,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-ferrara",
+  "name": "University of Ferrara",
+  "type": "university",
+  "city": "Ferrara",
+  "country": "Italy",
+  "lat": 44.838,
+  "lng": 11.62,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-florida",
+  "name": "University of Florida",
+  "type": "university",
+  "city": "Gainesville, FL",
+  "country": "USA",
+  "lat": 29.6436,
+  "lng": -82.3549,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-illinois-urbana-champaign",
+  "name": "University of Illinois Urbana-Champaign",
+  "type": "university",
+  "city": "Urbana, IL",
+  "country": "USA",
+  "lat": 40.102,
+  "lng": -88.2272,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-ioannina",
+  "name": "University of Ioannina",
+  "type": "university",
+  "city": "Ioannina",
+  "country": "Greece",
+  "lat": 39.617,
+  "lng": 20.838,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-maryland",
+  "name": "University of Maryland",
+  "type": "university",
+  "city": "College Park, MD",
+  "country": "USA",
+  "lat": 38.9869,
+  "lng": -76.9426,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-medicine-and-pharmacy-cluj-napoca",
+  "name": "University of Medicine and Pharmacy Cluj-Napoca",
+  "type": "university",
+  "city": "Cluj-Napoca",
+  "country": "Romania",
+  "lat": 46.767,
+  "lng": 23.589,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-michigan",
+  "name": "University of Michigan",
+  "type": "university",
+  "city": "Ann Arbor, MI",
+  "country": "USA",
+  "lat": 42.278,
+  "lng": -83.7382,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-minnesota",
+  "name": "University of Minnesota",
+  "type": "university",
+  "city": "Minneapolis, MN",
+  "country": "USA",
+  "lat": 44.974,
+  "lng": -93.2277,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-modena-and-reggio-emilia",
+  "name": "University of Modena and Reggio Emilia",
+  "type": "university",
+  "city": "Modena",
+  "country": "Italy",
+  "lat": 44.629,
+  "lng": 10.948,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-naples-federico-ii",
+  "name": "University of Naples Federico II",
+  "type": "university",
+  "city": "Naples",
+  "country": "Italy",
+  "lat": 40.846,
+  "lng": 14.257,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-oxford",
+  "name": "University of Oxford",
+  "type": "university",
+  "city": "Oxford",
+  "country": "United Kingdom",
+  "lat": 51.7548,
+  "lng": -1.2544,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-padova",
+  "name": "University of Padova",
+  "type": "university",
+  "city": "Padua",
+  "country": "Italy",
+  "lat": 45.4064,
+  "lng": 11.8768,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-pennsylvania",
+  "name": "University of Pennsylvania",
+  "type": "university",
+  "city": "Philadelphia, PA",
+  "country": "USA",
+  "lat": 39.9522,
+  "lng": -75.1932,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-pittsburgh",
+  "name": "University of Pittsburgh",
+  "type": "university",
+  "city": "Pittsburgh, PA",
+  "country": "USA",
+  "lat": 40.4444,
+  "lng": -79.9608,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-queensland",
+  "name": "University of Queensland",
+  "type": "university",
+  "city": "Brisbane",
+  "country": "Australia",
+  "lat": -27.4975,
+  "lng": 153.0137,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-rome-tor-vergata",
+  "name": "University of Rome Tor Vergata",
+  "type": "university",
+  "city": "Rome",
+  "country": "Italy",
+  "lat": 41.853,
+  "lng": 12.604,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-southern-california",
+  "name": "University of Southern California",
+  "type": "university",
+  "city": "Los Angeles, CA",
+  "country": "USA",
+  "lat": 34.0224,
+  "lng": -118.2851,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-st-andrews",
+  "name": "University of St Andrews",
+  "type": "university",
+  "city": "St Andrews",
+  "country": "United Kingdom",
+  "lat": 56.3398,
+  "lng": -2.7967,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-texas-at-austin",
+  "name": "University of Texas at Austin",
+  "type": "university",
+  "city": "Austin, TX",
+  "country": "USA",
+  "lat": 30.2849,
+  "lng": -97.7341,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-tokyo",
+  "name": "University of Tokyo",
+  "type": "university",
+  "city": "Tokyo",
+  "country": "Japan",
+  "lat": 35.7126,
+  "lng": 139.762,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-toronto",
+  "name": "University of Toronto",
+  "type": "university",
+  "city": "Toronto, ON",
+  "country": "Canada",
+  "lat": 43.6629,
+  "lng": -79.3957,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-twente",
+  "name": "University of Twente",
+  "type": "university",
+  "city": "Enschede",
+  "country": "Netherlands",
+  "lat": 52.239,
+  "lng": 6.856,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-washington",
+  "name": "University of Washington",
+  "type": "university",
+  "city": "Seattle, WA",
+  "country": "USA",
+  "lat": 47.6553,
+  "lng": -122.3035,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-waterloo",
+  "name": "University of Waterloo",
+  "type": "university",
+  "city": "Waterloo, ON",
+  "country": "Canada",
+  "lat": 43.4723,
+  "lng": -80.5449,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-york",
+  "name": "University of York",
+  "type": "university",
+  "city": "York",
+  "country": "United Kingdom",
+  "lat": 53.946,
+  "lng": -1.053,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-zaragoza",
+  "name": "University of Zaragoza",
+  "type": "university",
+  "city": "Zaragoza",
+  "country": "Spain",
+  "lat": 41.642,
+  "lng": -0.9,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "university-of-lod",
+  "name": "University of Łódź",
+  "type": "university",
+  "city": "Łódź",
+  "country": "Poland",
+  "lat": 51.777,
+  "lng": 19.48,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "universite-claude-bernard-lyon-1",
+  "name": "Université Claude Bernard Lyon 1",
+  "type": "university",
+  "city": "Lyon",
+  "country": "France",
+  "lat": 45.779,
+  "lng": 4.865,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "virginia-tech",
+  "name": "Virginia Tech",
+  "type": "university",
+  "city": "Blacksburg, VA",
+  "country": "USA",
+  "lat": 37.2284,
+  "lng": -80.4234,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "washington-university-in-st-louis",
+  "name": "Washington University in St. Louis",
+  "type": "university",
+  "city": "St. Louis, MO",
+  "country": "USA",
+  "lat": 38.6488,
+  "lng": -90.3108,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "wiley",
+  "name": "Wiley",
+  "type": "publisher/other",
+  "city": "Weinheim",
+  "country": "Germany",
+  "lat": 49.545,
+  "lng": 8.665,
+  "locationPrecision": "approximate (city)"
+ },
+ {
+  "id": "worcester-polytechnic-institute",
+  "name": "Worcester Polytechnic Institute",
+  "type": "university",
+  "city": "Worcester, MA",
+  "country": "USA",
+  "lat": 42.2746,
+  "lng": -71.8063,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "yale-university",
+  "name": "Yale University",
+  "type": "university",
+  "city": "New Haven, CT",
+  "country": "USA",
+  "lat": 41.3163,
+  "lng": -72.9223,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "yonsei-university",
+  "name": "Yonsei University",
+  "type": "university",
+  "city": "Seoul",
+  "country": "South Korea",
+  "lat": 37.5658,
+  "lng": 126.9386,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "york-university",
+  "name": "York University",
+  "type": "university",
+  "city": "Toronto, ON",
+  "country": "Canada",
+  "lat": 43.7735,
+  "lng": -79.5019,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "zhejiang-university",
+  "name": "Zhejiang University",
+  "type": "university",
+  "city": "Hangzhou",
+  "country": "China",
+  "lat": 30.2636,
+  "lng": 120.121,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "imec",
+  "name": "imec",
+  "type": "research institute",
+  "city": "Leuven",
+  "country": "Belgium",
+  "lat": 50.864,
+  "lng": 4.675,
+  "locationPrecision": "campus/city"
+ },
+ {
+  "id": "abo-akademi-university",
+  "name": "Åbo Akademi University",
+  "type": "university",
+  "city": "Turku",
+  "country": "Finland",
+  "lat": 60.45,
+  "lng": 22.278,
+  "locationPrecision": "campus/city"
+ }
+]

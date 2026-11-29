@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>International Bioelectronics Society</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="/"><img src="/assets/logo.svg" alt=""><span>International Bioelectronics Society<small>IBS · in foundation</small></span></a>
+  <nav class="nav"><a href="/" class="active">Home</a><a href="/network.html">Network map</a><a href="/society.html">The Society</a></nav>
+  <span class="draft-pill">Concept preview</span>
+</div></header>
+
+<section class="hero">
+  <svg class="hero-wave" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 220h380l40-60 50 200 60-340 50 200h620" stroke="#3FE0C5" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+  </svg>
+  <div class="wrap">
+    <img src="/assets/logo-light.svg" alt="" width="72" height="72" style="margin-bottom:24px">
+    <span class="eyebrow">Road to an International Bioelectronics Society</span>
+    <h1>International Bioelectronics Society</h1>
+    <p class="lead">From the BiotroniS network to an independent, global scientific community spanning materials, devices, biology and medicine.</p>
+    <div class="tagline"><span>Connect the field</span><span>Advance the science</span><span>Accelerate translation</span></div>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="/network.html">Explore the network map →</a>
+      <a class="btn btn-ghost" href="/society.html">How the society is organized</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="grid g4" id="stats">
+      <div class="card"><div class="stat" data-k="people">–</div><div class="stat-label">researchers in the database</div></div>
+      <div class="card"><div class="stat" data-k="inst">–</div><div class="stat-label">institutions on the map</div></div>
+      <div class="card"><div class="stat" data-k="countries">–</div><div class="stat-label">countries</div></div>
+      <div class="card"><div class="stat" data-k="series">–</div><div class="stat-label">conference series sampled</div></div>
+    </div>
+    <p class="notice" style="margin-top:20px"><span>⚠︎</span><span><b>Preliminary data.</b> The network database was compiled with AI assistance from public conference programmes (speakers, chairs, committees). It is not verified, not a membership list, and a programme listing is not proof of attendance.</span></p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">Our ambition</span><h2>A durable home for bioelectronics</h2></div>
+    <div class="grid g3">
+      <div class="card"><span class="tag">Why now</span><h3>A fragmented field</h3><p>Bioelectronics spans materials, devices, biology and medicine, but its communities remain fragmented.</p></div>
+      <div class="card"><span class="tag">What IBS adds</span><h3>One international home</h3><p>A durable home for interdisciplinary exchange, talent development, partnerships and global visibility.</p></div>
+      <div class="card"><span class="tag">Why Dresden</span><h3>A practical starting point</h3><p>BiotroniS provides an existing network and a practical starting point; IBS remains independent and international.</p></div>
+    </div>
+    <div class="card" style="margin-top:20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap">
+      <div><span class="tag">Target public introduction</span><h3 style="margin:.3em 0 0">Bioelectronics Symposium · Dresden · 19–21 May 2027</h3></div>
+      <a class="btn" style="margin-left:auto;background:var(--ink);color:#fff" href="/society.html#roadmap">See the roadmap</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>International Bioelectronics Society · founding concept v0.8 · personal preview, not for distribution</span><span>Launch and membership subject to legal registration and approvals.</span></div></footer>
+
+<script>
+fetch('/data/people.json').then(r=>r.json()).then(async people=>{
+  const inst=await (await fetch('/data/institutions.json')).json();
+  const series=new Set();people.forEach(p=>p.events.forEach(e=>series.add(e.series)));
+  const v={people:people.length,inst:inst.length,countries:new Set(inst.map(i=>i.country)).size,series:series.size};
+  document.querySelectorAll('[data-k]').forEach(el=>el.textContent=v[el.dataset.k].toLocaleString());
+});
+</script>
+</body>
+</html>
