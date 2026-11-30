@@ -3097,8 +3097,8 @@
  {
   "id": "maryam-abouali",
   "name": "Maryam Abouali",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "iit-ferrara",
+  "affiliationAsListed": "Istituto Italiano di Tecnologia (IIT-CTNSC, Ferrara)",
   "stats": {
    "editions": 2,
    "series": 2,
@@ -3123,7 +3123,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/docs/Orbitaly_2026_Conference_Program.pdf",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "metin-sitti",
@@ -3159,8 +3166,8 @@
  {
   "id": "miryam-criado-gonzalez",
   "name": "Miryam Criado-Gonzalez",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "polymat-university-of-the-basque-country",
+  "affiliationAsListed": "University of the Basque Country (UPV/EHU)",
   "stats": {
    "editions": 2,
    "series": 2,
@@ -3185,7 +3192,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://ekoizpen-zientifikoa.ehu.eus/grupos/10266/colaboracion/investigador/3810530",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "myung-han-yoon",
@@ -3884,8 +3898,8 @@
  {
   "id": "akhil-jain",
   "name": "Akhil Jain",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-nottingham",
+  "affiliationAsListed": "University of Nottingham",
   "stats": {
    "editions": 2,
    "series": 1,
@@ -3910,13 +3924,20 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.nottingham.ac.uk/pharmacy/research/regenerative-medicine-and-cellular-therapies/people/akhil.jain",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "alejandro-carnicer-lombarte",
   "name": "Alejandro Carnicer Lombarte",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 2,
    "series": 1,
@@ -3941,7 +3962,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://neuroscience.cam.ac.uk/member/ac723",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "amir-handelman",
@@ -4024,8 +4052,8 @@
  {
   "id": "antonio-cassinese",
   "name": "Antonio Cassinese",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-naples-federico-ii",
+  "affiliationAsListed": "University of Naples Federico II",
   "stats": {
    "editions": 2,
    "series": 1,
@@ -4050,13 +4078,20 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.fisica.unina.it/documents/12375590/12705340/MaterialiOrganici.pdf/61be08e7-3341-40e2-9737-32e7b16db8b3",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "antonio-facchetti",
   "name": "Antonio Facchetti",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "georgia-tech",
+  "affiliationAsListed": "Georgia Institute of Technology",
   "stats": {
    "editions": 2,
    "series": 1,
@@ -4081,7 +4116,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.mse.gatech.edu/people/antonio-facchetti",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "christoph-tondera",
@@ -4203,8 +4245,8 @@
  {
   "id": "emil-j-w-list-kratochvil",
   "name": "Emil J. W. List-Kratochvil",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "humboldt-university-berlin",
+  "affiliationAsListed": "Humboldt-Universität zu Berlin",
   "stats": {
    "editions": 2,
    "series": 1,
@@ -4229,7 +4271,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://expertise-landkarte.de/en/node/594",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "fabien-alibart",
@@ -4904,8 +4953,8 @@
  {
   "id": "aaron-lee",
   "name": "Aaron Lee",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "imperial-college-london",
+  "affiliationAsListed": "Imperial College London",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -4923,7 +4972,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://bioelectronics.eng.cam.ac.uk/symposium-organisation",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "abigail-n-koppes",
@@ -4952,8 +5008,8 @@
  {
   "id": "adam-armada-moreira",
   "name": "Adam Armadà-Moreira",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University (Laboratory of Organic Electronics)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -4971,7 +5027,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.nanoge.org/static/ckeditor/4ee7b8f98c7f2c26687acfd1e012b1d8",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "adam-creamer",
@@ -5648,8 +5711,8 @@
  {
   "id": "anna-desalvo",
   "name": "Anna Desalvo",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-ferrara",
+  "affiliationAsListed": "University of Ferrara",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -5667,7 +5730,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://iris.unife.it/bitstream/11392/2516670/2/Ph.pdf",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "anna-herland",
@@ -5704,8 +5774,8 @@
  {
   "id": "anqi-zhang",
   "name": "Anqi Zhang",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "caltech",
+  "affiliationAsListed": "California Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -5723,7 +5793,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://eas.caltech.edu/people/anqi-zhang",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "anthea-villano",
@@ -5760,8 +5837,8 @@
  {
   "id": "anton-wei-bach",
   "name": "Anton Weißbach",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "TU Dresden (IAPP)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -5779,7 +5856,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://tu-dresden.de/mn/physik/iap/optoelektronik/forschung/ods",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "antonio-balena",
@@ -5816,8 +5900,8 @@
  {
   "id": "antonio-dominguez-alfaro",
   "name": "Antonio Dominguez-Alfaro",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -5835,7 +5919,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://bioelectronics.eng.cam.ac.uk/symposium-organisation",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "antonio-lobosco",
@@ -6032,8 +6123,8 @@
  {
   "id": "ayesha-zaheer",
   "name": "Ayesha Zaheer",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-naples-federico-ii",
+  "affiliationAsListed": "University of Naples Federico II",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6051,7 +6142,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/docs/Orbitaly_2026_Conference_Program.pdf",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "aysegul-kahraman",
@@ -6136,8 +6234,8 @@
  {
   "id": "balal-khalilzade",
   "name": "Balal Khalilzade",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tabriz-university-of-medical-sciences",
+  "affiliationAsListed": "Tabriz University of Medical Sciences",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6155,7 +6253,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://scrc-en.tbzmed.ac.ir/Page/43/Dr--Balal-Khalilzadeh.html",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "barbara-c-jobst",
@@ -6272,8 +6377,8 @@
  {
   "id": "bei-wang",
   "name": "Bei Wang",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6291,7 +6396,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://cybioel.org/program/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "belquis-haider",
@@ -7144,8 +7256,8 @@
  {
   "id": "charles-rezaei",
   "name": "Charles Rezaei",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "mines-saint-etienne",
+  "affiliationAsListed": "Mines Saint-Étienne",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7163,7 +7275,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.mines-stetienne.fr/en/directory/charles-rezaei",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "charles-theophile-coen",
@@ -7490,8 +7609,8 @@
  {
   "id": "christopher-slaughter",
   "name": "Christopher Slaughter",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7509,7 +7628,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://gatescambridge.org/biography/18631",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "chrysanthi-maria-moysidou",
@@ -7682,8 +7808,8 @@
  {
   "id": "da-young-lee",
   "name": "Da-Young Lee",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "gist",
+  "affiliationAsListed": "GIST",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7701,7 +7827,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/docs/Orbitaly_2026_Conference_Program.pdf",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "dae-hyeong-kim",
@@ -8057,8 +8190,8 @@
  {
   "id": "davide-blasi",
   "name": "Davide Blasi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-bari",
+  "affiliationAsListed": "University of Bari Aldo Moro",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8076,7 +8209,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://ricerca.uniba.it/retrieve/3afdf0bc-2b81-4350-a48f-d32684151702/ADFM%20submitted.pdf",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "davide-brunelli",
@@ -8177,8 +8317,8 @@
  {
   "id": "deblina-sarkar",
   "name": "Deblina Sarkar",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "mit",
+  "affiliationAsListed": "Massachusetts Institute of Technology (MIT Media Lab)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8196,7 +8336,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.media.mit.edu/people/deblina/overview/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "dekel-rosenfeld",
@@ -8361,8 +8508,8 @@
  {
   "id": "dirk-mayer",
   "name": "Dirk Mayer",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "forschungszentrum-julich",
+  "affiliationAsListed": "Forschungszentrum Jülich (IBI-3)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8380,7 +8527,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.fzj.de/profile/mayer_dirk",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "dong-un-lim",
@@ -8497,8 +8651,8 @@
  {
   "id": "duncan-wisniewski",
   "name": "Duncan Wisniewski",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "columbia-university",
+  "affiliationAsListed": "Columbia University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8516,7 +8670,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://academiccommons.columbia.edu/doi/10.7916/09yn-sg71",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "duygu-zabitler",
@@ -9283,8 +9444,8 @@
  {
   "id": "francesco-greco",
   "name": "Francesco Greco",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "scuola-superiore-santanna",
+  "affiliationAsListed": "Scuola Superiore Sant'Anna",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9302,7 +9463,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.santannapisa.it/en/francesco-greco-0",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "francisco-bezanilla",
@@ -9739,8 +9907,8 @@
  {
   "id": "giuseppe-mianulli",
   "name": "Giuseppe Mianulli",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-nanotec",
+  "affiliationAsListed": "CNR Institute of Nanotechnology (NANOTEC)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9758,7 +9926,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "giuseppe-tarabella",
@@ -9795,8 +9970,8 @@
  {
   "id": "giuseppina-pace",
   "name": "Giuseppina Pace",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-institute-for-microelectronics-and-microsystems-imm",
+  "affiliationAsListed": "CNR Institute for Microelectronics and Microsystems (IMM)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9814,7 +9989,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.imm.cnr.it/users/pace-giuseppina",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "gregory-whiting",
@@ -10131,8 +10313,8 @@
  {
   "id": "henrique-f-p-barbosa",
   "name": "Henrique F. P. Barbosa",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-bremen",
+  "affiliationAsListed": "University of Bremen (MAPEX)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10150,13 +10332,20 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.uni-bremen.de/en/mapex/research/research-highlights/mapex-research-highlights/role-of-trapping-in-non-volatility-of-electrochemical-neuromorphic-organic-devices",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "henrique-gomes",
   "name": "Henrique Gomes",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-coimbra",
+  "affiliationAsListed": "University of Coimbra",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10174,7 +10363,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://apps.uc.pt/mypage/faculty/uc45750/en",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "hong-chen",
@@ -10363,8 +10559,8 @@
  {
   "id": "huize-luo",
   "name": "Huize Luo",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-manchester",
+  "affiliationAsListed": "University of Manchester",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10382,7 +10578,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://bioelectronics.eng.cam.ac.uk/symposium-organisation",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "hyung-min-lee",
@@ -10435,8 +10638,8 @@
  {
   "id": "ian-woods",
   "name": "Ian Woods",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "rcsi",
+  "affiliationAsListed": "Royal College of Surgeons in Ireland (RCSI)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10454,7 +10657,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://cybioel.org/program/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "ifor-samuel",
@@ -10835,8 +11045,8 @@
  {
   "id": "iwas-roberts",
   "name": "Iwas Roberts",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10854,13 +11064,20 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://bioelectronics.eng.cam.ac.uk/symposium-organisation",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "jacopo-pacella",
   "name": "Jacopo Pacella",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "iit-lecce",
+  "affiliationAsListed": "Istituto Italiano di Tecnologia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10878,7 +11095,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "jacques-carolan",
@@ -10907,8 +11131,8 @@
  {
   "id": "james-collins",
   "name": "James Collins",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "mit",
+  "affiliationAsListed": "Massachusetts Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10926,13 +11150,20 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://be.mit.edu/faculty/james-j-collins/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "jamie-gibson",
   "name": "Jamie Gibson",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-york",
+  "affiliationAsListed": "University of York",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10950,7 +11181,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://cybioel.org/program/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "jamie-tyler",
@@ -11107,8 +11345,8 @@
  {
   "id": "jasmin-aghassi-hagmann",
   "name": "Jasmin Aghassi-Hagmann",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "karlsruhe-institute-of-technology",
+  "affiliationAsListed": "Karlsruhe Institute of Technology (INT)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11126,7 +11364,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://int.kit.edu/aghassi.php",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "jason-miranda",
@@ -11323,8 +11568,8 @@
  {
   "id": "jessika-jessika",
   "name": "Jessika Jessika",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "scilifelab",
+  "affiliationAsListed": "SciLifeLab / KTH",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11342,7 +11587,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://cybioel.org/program/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "jia-liu",
@@ -11395,8 +11647,8 @@
  {
   "id": "jochen-hampe",
   "name": "Jochen Hampe",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "TU Dresden / University Hospital Carl Gustav Carus",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11414,7 +11666,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://tu-dresden.de/cmcb/crtd/forschungsgruppen/crtd-forschungsgruppen/hampe_group",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "joe-troughton",
@@ -12554,8 +12813,8 @@
  {
   "id": "liwen-wang",
   "name": "Liwen Wang",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-delft",
+  "affiliationAsListed": "TU Delft (ReBooT group)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12573,7 +12832,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.nanoge.org/static/ckeditor/4ee7b8f98c7f2c26687acfd1e012b1d8",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "lorena-dieguez",
@@ -12786,8 +13052,8 @@
  {
   "id": "luis-antonio-panes-ruiz",
   "name": "Luis Antonio Panes-Ruiz",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "TU Dresden",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12805,7 +13071,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://fis.tu-dresden.de/portal/en/researchers/luis-antonio-panes-ruiz(a46bbd9e-cb28-4fef-aeb4-97275b5c9e40).html",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "luisa-petti",
@@ -13026,8 +13299,8 @@
  {
   "id": "manohar-bance",
   "name": "Manohar Bance",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13045,7 +13318,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://neuroscience.cam.ac.uk/member/bance",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "manuela-ciocca",
@@ -13482,8 +13762,8 @@
  {
   "id": "martina-scaramuzzo",
   "name": "Martina Scaramuzzo",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-nanotec",
+  "affiliationAsListed": "CNR Institute of Nanotechnology (NANOTEC)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13501,7 +13781,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "martyn-boutelle",
@@ -13794,8 +14081,8 @@
  {
   "id": "mattia-michele-orlando",
   "name": "Mattia Michele Orlando",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-nanotec",
+  "affiliationAsListed": "CNR Institute of Nanotechnology (NANOTEC)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13813,7 +14100,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "max-heyl",
@@ -13874,8 +14168,8 @@
  {
   "id": "megumi-akai-kasaya",
   "name": "Megumi Akai-Kasaya",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "osaka-university",
+  "affiliationAsListed": "Osaka University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13893,7 +14187,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.osaka-u.ac.jp/en/news/global_outlook/research_highlights/rh_02_202307",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "mehmet-sar-kaya",
@@ -14628,8 +14929,8 @@
  {
   "id": "naroa-lopez-larrea",
   "name": "Naroa Lopez-Larrea",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14647,7 +14948,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.ch.cam.ac.uk/person/nl483",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "naruki-hagiwara",
@@ -15252,8 +15560,8 @@
  {
   "id": "ornella-cuofano",
   "name": "Ornella Cuofano",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-nanotec",
+  "affiliationAsListed": "CNR Institute of Nanotechnology (NANOTEC)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15271,7 +15579,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "panavy-pookaiyaudom",
@@ -15324,8 +15639,8 @@
  {
   "id": "paola-sanjuan-alberte",
   "name": "Paola Sanjuan-Alberte",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "instituto-superior-tecnico",
+  "affiliationAsListed": "Instituto Superior Técnico (iBB), University of Lisbon",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15343,7 +15658,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://ibb.tecnico.ulisboa.pt/people/members/Paola-Sanjuan-Alberte/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "paolo-antonio-netti",
@@ -15734,8 +16056,8 @@
  {
   "id": "qi-luo",
   "name": "Qi Luo",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "aalborg-university",
+  "affiliationAsListed": "Aalborg University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15753,7 +16075,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://cybioel.org/program/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "rabia-yazicigil-kirby",
@@ -15846,8 +16175,8 @@
  {
   "id": "rakesh-nair",
   "name": "Rakesh Nair",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "TU Dresden",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15865,7 +16194,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://cybioel.org/program/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "ralph-kern",
@@ -16038,8 +16374,8 @@
  {
   "id": "riccardo-della-torre",
   "name": "Riccardo Della Torre",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "iit-lecce",
+  "affiliationAsListed": "Istituto Italiano di Tecnologia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16057,7 +16393,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "richard-luxton",
@@ -16942,8 +17285,8 @@
  {
   "id": "shnea-pottekad",
   "name": "Shnea Pottekad",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "iit-lecce",
+  "affiliationAsListed": "Istituto Italiano di Tecnologia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16961,7 +17304,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "shriya-srinivasan",
@@ -16990,8 +17340,8 @@
  {
   "id": "shubham-tanwar",
   "name": "Shubham Tanwar",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "iit-lecce",
+  "affiliationAsListed": "Istituto Italiano di Tecnologia (CBN Lecce)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17009,7 +17359,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://cbn.iit.it/people-details/-/people/shubham-tanwar",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "shunsuke-yamamoto",
@@ -17070,8 +17427,8 @@
  {
   "id": "shweta-shweta",
   "name": "Shweta Shweta",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "ghent-university",
+  "affiliationAsListed": "Ghent University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17089,7 +17446,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://cybioel.org/program/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "shyni-varghese",
@@ -17198,8 +17562,8 @@
  {
   "id": "sihong-wang",
   "name": "Sihong Wang",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-chicago",
+  "affiliationAsListed": "University of Chicago (PME)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17217,7 +17581,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://pme.uchicago.edu/faculty/sihong-wang",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "silvestro-micera",
@@ -17342,8 +17713,8 @@
  {
   "id": "simone-bruno",
   "name": "Simone Bruno",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-nanotec",
+  "affiliationAsListed": "CNR Institute of Nanotechnology (NANOTEC)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17361,7 +17732,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "simone-schurle",
@@ -17446,8 +17824,8 @@
  {
   "id": "sophia-hayes",
   "name": "Sophia Hayes",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cyprus",
+  "affiliationAsListed": "University of Cyprus",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17465,13 +17843,20 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.nanoge.org/CyBioEl/home",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "sophia-walker",
   "name": "Sophia Walker",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "dartmouth-college",
+  "affiliationAsListed": "Dartmouth College",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17489,7 +17874,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://cybioel.org/program/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "sophie-oldroyd",
@@ -17920,8 +18312,8 @@
  {
   "id": "suchi-saria",
   "name": "Suchi Saria",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "johns-hopkins-university",
+  "affiliationAsListed": "Johns Hopkins University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17939,13 +18331,20 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.cs.jhu.edu/faculty/suchi-saria",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "sudhi-mahadevan",
   "name": "Sudhi Mahadevan",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "TU Dresden (Institute of Solid-State Electronics)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17963,7 +18362,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://orbitaly26.nanotec.cnr.it/docs/Orbitaly_2026_Conference_Program.pdf",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "suna-timur",
@@ -18256,8 +18662,8 @@
  {
   "id": "tianran-liu",
   "name": "Tianran Liu",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "washington-university-in-st-louis",
+  "affiliationAsListed": "Washington University in St. Louis",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -18275,7 +18681,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://bioelectronics.eng.cam.ac.uk/symposium-organisation",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "tobias-ruff",
@@ -18312,8 +18725,8 @@
  {
   "id": "tom-hutson",
   "name": "Tom Hutson",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "wyss-center-geneva",
+  "affiliationAsListed": "Wyss Center for Bio and Neuroengineering",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -18331,7 +18744,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://wysscenter.ch/team/tom-hutson/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "tommy-meier",
@@ -18736,8 +19156,8 @@
  {
   "id": "wenyu-andy-wang",
   "name": "Wenyu Andy Wang",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -18755,7 +19175,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://techietonics.com/2024/06/12",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "werner-baumgartner",
@@ -19032,8 +19459,8 @@
  {
   "id": "xiaowen-li",
   "name": "Xiaowen Li",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -19051,7 +19478,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://cybioel.org/program/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "xilin-liu",
@@ -19248,8 +19682,8 @@
  {
   "id": "yifei-luo",
   "name": "Yifei Luo",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "a-star-singapore",
+  "affiliationAsListed": "A*STAR",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -19267,7 +19701,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://research.a-star.edu.sg/researcher/yifei-luo/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "ying-fu",
@@ -19296,8 +19737,8 @@
  {
   "id": "yuan-qui-qiang-yi",
   "name": "Yuan-Qui-Qiang Yi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "oist",
+  "affiliationAsListed": "OIST",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -19315,13 +19756,20 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://bioelectronics.eng.cam.ac.uk/symposium-organisation",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "yujia-zhang",
   "name": "Yujia Zhang",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "epfl",
+  "affiliationAsListed": "EPFL",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -19339,7 +19787,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://people.epfl.ch/yujia.zhang?lang=en",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "yunfan-lin",
@@ -19376,8 +19831,8 @@
  {
   "id": "yunlong-zhao",
   "name": "Yunlong Zhao",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "imperial-college-london",
+  "affiliationAsListed": "Imperial College London",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -19395,7 +19850,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.imperial.ac.uk/zhao-group/",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "yusheng-chen",
@@ -19520,8 +19982,8 @@
  {
   "id": "zsolt-m-kov-cs-vajna",
   "name": "Zsolt M. Kovács-Vajna",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-brescia",
+  "affiliationAsListed": "University of Brescia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -19539,7 +20001,14 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://expertise.unibs.it/resource/item/209784",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "hatice-altug",
@@ -19706,8 +20175,8 @@
  {
   "id": "jayoung-kim",
   "name": "Jayoung Kim",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "yonsei-university",
+  "affiliationAsListed": "Yonsei University",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -19718,7 +20187,14 @@
     "source": "https://www.sensor-systems.conferences.nature.com/confirmed-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://www.sensor-systems.conferences.nature.com/confirmed-speakers",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation found by web search (source linked), not verified."
  },
  {
   "id": "kanyi-pu",

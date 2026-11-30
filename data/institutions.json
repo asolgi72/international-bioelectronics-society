@@ -2882,5 +2882,104 @@
   "lng": 116.4,
   "locationPrecision": "approximate (city)",
   "source": "Added from OpenAlex affiliation lookup (2026-11-30)"
+ },
+ {
+  "id": "tabriz-university-of-medical-sciences",
+  "name": "Tabriz University of Medical Sciences",
+  "type": "university",
+  "city": "Tabriz",
+  "country": "Iran",
+  "lat": 38.07,
+  "lng": 46.3,
+  "locationPrecision": "approximate (city)",
+  "source": "Added from web-search affiliation lookup (2026-11-30)"
+ },
+ {
+  "id": "university-of-coimbra",
+  "name": "University of Coimbra",
+  "type": "university",
+  "city": "Coimbra",
+  "country": "Portugal",
+  "lat": 40.207,
+  "lng": -8.426,
+  "locationPrecision": "approximate (city)",
+  "source": "Added from web-search affiliation lookup (2026-11-30)"
+ },
+ {
+  "id": "instituto-superior-tecnico",
+  "name": "Instituto Superior Técnico, University of Lisbon",
+  "type": "university",
+  "city": "Lisbon",
+  "country": "Portugal",
+  "lat": 38.737,
+  "lng": -9.139,
+  "locationPrecision": "approximate (city)",
+  "source": "Added from web-search affiliation lookup (2026-11-30)"
+ },
+ {
+  "id": "wyss-center-geneva",
+  "name": "Wyss Center for Bio and Neuroengineering",
+  "type": "research institute",
+  "city": "Geneva",
+  "country": "Switzerland",
+  "lat": 46.2066,
+  "lng": 6.1453,
+  "locationPrecision": "approximate (city)",
+  "source": "Added from web-search affiliation lookup (2026-11-30)"
+ },
+ {
+  "id": "a-star-singapore",
+  "name": "A*STAR (Agency for Science, Technology and Research)",
+  "type": "research institute",
+  "city": "Singapore",
+  "country": "Singapore",
+  "lat": 1.2995,
+  "lng": 103.7876,
+  "locationPrecision": "approximate (city)",
+  "source": "Added from web-search affiliation lookup (2026-11-30)"
+ },
+ {
+  "id": "rcsi",
+  "name": "RCSI University of Medicine and Health Sciences",
+  "type": "university",
+  "city": "Dublin",
+  "country": "Ireland",
+  "lat": 53.3392,
+  "lng": -6.2622,
+  "locationPrecision": "approximate (city)",
+  "source": "Added from web-search affiliation lookup (2026-11-30)"
+ },
+ {
+  "id": "aalborg-university",
+  "name": "Aalborg University",
+  "type": "university",
+  "city": "Aalborg",
+  "country": "Denmark",
+  "lat": 57.0157,
+  "lng": 9.9773,
+  "locationPrecision": "approximate (city)",
+  "source": "Added from web-search affiliation lookup (2026-11-30)"
+ },
+ {
+  "id": "iit-ferrara",
+  "name": "IIT Center for Translational Neurophysiology (CTNSC)",
+  "type": "research institute",
+  "city": "Ferrara",
+  "country": "Italy",
+  "lat": 44.8381,
+  "lng": 11.6198,
+  "locationPrecision": "approximate (city)",
+  "source": "Added from web-search affiliation lookup (2026-11-30)"
+ },
+ {
+  "id": "university-of-cyprus",
+  "name": "University of Cyprus",
+  "type": "university",
+  "city": "Nicosia",
+  "country": "Cyprus",
+  "lat": 35.1456,
+  "lng": 33.411,
+  "locationPrecision": "approximate (city)",
+  "source": "Added from web-search affiliation lookup (2026-11-30)"
  }
 ]
