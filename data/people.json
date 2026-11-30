@@ -2206,13 +2206,27 @@
   "institution": "tu-dresden",
   "affiliationAsListed": "TU Dresden",
   "stats": {
-   "editions": 2,
-   "series": 2,
+   "editions": 4,
+   "series": 4,
    "latestYear": 2026,
    "keynotes": 0,
-   "organizerRoles": 1
+   "organizerRoles": 2
   },
   "events": [
+   {
+    "series": "Bioelectronics Symposium",
+    "year": 2026,
+    "role": "Organizer",
+    "affiliationAtSource": null,
+    "source": "https://silicon-saxony.de/sisax-events/cambridge-dresden-bioelectronics-symposium"
+   },
+   {
+    "series": "BioEl",
+    "year": 2026,
+    "role": "Attendee",
+    "affiliationAtSource": null,
+    "source": ""
+   },
    {
     "series": "CyBioEl",
     "year": 2026,
@@ -2230,7 +2244,7 @@
   ],
   "announced2027": [],
   "source": "BiotroNiS database v2 (preliminary)",
-  "notes": "Affiliation confirmed by Ali Solgi (2026-11-29)."
+  "notes": "Affiliation confirmed by Ali Solgi (2026-11-29). Bioelectronics Symposium 2026 (Dresden) organizer role and BioEl 2026 attendance reported by Ali Solgi (2026-11-30)."
  },
  {
   "id": "amparo-guemes",
@@ -20545,5 +20559,65 @@
    "date": "2026-11-30"
   },
   "notes": "Affiliation looked up via OpenAlex (author A5065279811), not verified."
+ },
+ {
+  "id": "karl-leo",
+  "name": "Karl Leo",
+  "institution": "tu-dresden",
+  "affiliationAsListed": "TU Dresden (IAPP)",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://tu-dresden.de/mn/physik/iap/optoelektronik/forschung/projekte/biotronis-materials-and-systems-for-bioelectronics-a-network-in-saxony?set_language=en",
+   "date": "2026-11-30"
+  },
+  "events": [
+   {
+    "series": "Bioelectronics Symposium",
+    "year": 2026,
+    "role": "Organizer",
+    "affiliationAtSource": null,
+    "source": "https://silicon-saxony.de/sisax-events/cambridge-dresden-bioelectronics-symposium"
+   }
+  ],
+  "stats": {
+   "editions": 1,
+   "series": 1,
+   "latestYear": 2026,
+   "keynotes": 0,
+   "organizerRoles": 1
+  },
+  "announced2027": [],
+  "source": "Added at Ali Solgi's request (2026-11-30)",
+  "notes": "Organizer role at the Bioelectronics Symposium 2026 (Dresden) reported by Ali Solgi; affiliation from the linked web page."
+ },
+ {
+  "id": "carsten-werner",
+  "name": "Carsten Werner",
+  "institution": "ipf-dresden",
+  "affiliationAsListed": "Leibniz Institute of Polymer Research Dresden (IPF) / CRTD, TU Dresden",
+  "affiliationSource": {
+   "type": "Web search",
+   "url": "https://tu-dresden.de/cmcb/crtd/forschungsgruppen/crtd-forschungsgruppen/werner/group-leader",
+   "date": "2026-11-30"
+  },
+  "events": [
+   {
+    "series": "Bioelectronics Symposium",
+    "year": 2026,
+    "role": "Organizer",
+    "affiliationAtSource": null,
+    "source": "https://silicon-saxony.de/sisax-events/cambridge-dresden-bioelectronics-symposium"
+   }
+  ],
+  "stats": {
+   "editions": 1,
+   "series": 1,
+   "latestYear": 2026,
+   "keynotes": 0,
+   "organizerRoles": 1
+  },
+  "announced2027": [],
+  "source": "Added at Ali Solgi's request (2026-11-30)",
+  "notes": "Organizer role at the Bioelectronics Symposium 2026 (Dresden) reported by Ali Solgi; affiliation from the linked web page."
  }
 ]
