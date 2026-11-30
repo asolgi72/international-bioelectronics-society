@@ -6440,8 +6440,8 @@
  {
   "id": "beno-t-piro",
   "name": "Benoît Piro",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnrs",
+  "affiliationAsListed": "Centre National de la Recherche Scientifique",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6459,13 +6459,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5015859051",
+   "url": "https://openalex.org/A5015859051",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5015859051), not verified."
  },
  {
   "id": "bergoi-ibarlucea",
   "name": "Bergoi Ibarlucea",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tecnalia",
+  "affiliationAsListed": "Tecnalia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6483,7 +6491,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5046504762",
+   "url": "https://openalex.org/A5046504762",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5046504762), not verified."
  },
  {
   "id": "bernhard-wolfrum",
@@ -6608,8 +6624,8 @@
  {
   "id": "bjorn-lussem",
   "name": "Björn Lüssem",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-bremen",
+  "affiliationAsListed": "University of Bremen",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6627,7 +6643,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5016445368",
+   "url": "https://openalex.org/A5016445368",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5016445368), not verified."
  },
  {
   "id": "bo-zhao",
@@ -6776,8 +6800,8 @@
  {
   "id": "bruno-pignataro",
   "name": "Bruno Pignataro",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-palermo",
+  "affiliationAsListed": "University of Palermo",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6795,13 +6819,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5026182170",
+   "url": "https://openalex.org/A5026182170",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5026182170), not verified."
  },
  {
   "id": "burcu-koluk-sa-birgec",
   "name": "Burcu Kolukısa Birgec",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-strathclyde",
+  "affiliationAsListed": "University of Strathclyde",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6819,13 +6851,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5118785067",
+   "url": "https://openalex.org/A5118785067",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5118785067), not verified."
  },
  {
   "id": "busra-ozlu",
   "name": "Busra Ozlu",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "inha-university",
+  "affiliationAsListed": "Inha University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6843,7 +6883,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5052464008",
+   "url": "https://openalex.org/A5052464008",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5052464008), not verified."
  },
  {
   "id": "byunghun-lee",
@@ -6872,8 +6920,8 @@
  {
   "id": "canan-ozyurt",
   "name": "Canan Ozyurt",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "canakkale-onsekiz-mart-universitesi",
+  "affiliationAsListed": "Çanakkale Onsekiz Mart Üniversitesi",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6891,13 +6939,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5047703898",
+   "url": "https://openalex.org/A5047703898",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5047703898), not verified."
  },
  {
   "id": "carla-spatola-rossi",
   "name": "Carla Spatola Rossi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cranfield-university",
+  "affiliationAsListed": "Cranfield University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6915,7 +6971,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5062389553",
+   "url": "https://openalex.org/A5062389553",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5062389553), not verified."
  },
  {
   "id": "caroline-ajo-franklin",
@@ -6944,8 +7008,8 @@
  {
   "id": "caroline-lindholm",
   "name": "Caroline Lindholm",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -6963,7 +7027,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5019473182",
+   "url": "https://openalex.org/A5019473182",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5019473182), not verified."
  },
  {
   "id": "cecilia-cristea",
@@ -7040,8 +7112,8 @@
  {
   "id": "chaoqun-dong",
   "name": "Chaoqun Dong",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "epfl",
+  "affiliationAsListed": "École Polytechnique Fédérale de Lausanne",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7059,7 +7131,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5056708198",
+   "url": "https://openalex.org/A5056708198",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5056708198), not verified."
  },
  {
   "id": "charles-rezaei",
@@ -7088,8 +7168,8 @@
  {
   "id": "charles-theophile-coen",
   "name": "Charles-Théophile Coen",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-eindhoven",
+  "affiliationAsListed": "Eindhoven University of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7107,7 +7187,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5067163660",
+   "url": "https://openalex.org/A5067163660",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5067163660), not verified."
  },
  {
   "id": "chi-hwan-lee",
@@ -7136,8 +7224,8 @@
  {
   "id": "chiara-bartolozzi",
   "name": "Chiara Bartolozzi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istituto-italiano-di-tecnologia",
+  "affiliationAsListed": "Italian Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7155,13 +7243,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5019257524",
+   "url": "https://openalex.org/A5019257524",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5019257524), not verified."
  },
  {
   "id": "chiara-ingrosso",
   "name": "Chiara Ingrosso",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-campania-luigi-vanvitelli",
+  "affiliationAsListed": "University of Campania \"Luigi Vanvitelli\"",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7179,13 +7275,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5064415108",
+   "url": "https://openalex.org/A5064415108",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5064415108), not verified."
  },
  {
   "id": "chiara-musumeci",
   "name": "Chiara Musumeci",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7203,7 +7307,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5073809009",
+   "url": "https://openalex.org/A5073809009",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5073809009), not verified."
  },
  {
   "id": "chong-xie",
@@ -7256,8 +7368,8 @@
  {
   "id": "christian-gosti",
   "name": "Christian Gosti",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-rome-tor-vergata",
+  "affiliationAsListed": "University of Rome Tor Vergata",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7275,13 +7387,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5104677861",
+   "url": "https://openalex.org/A5104677861",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5104677861), not verified."
  },
  {
   "id": "christian-matthus",
   "name": "Christian Matthus",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "Technische Universität Dresden",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7299,7 +7419,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5020461324",
+   "url": "https://openalex.org/A5020461324",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5020461324), not verified."
  },
  {
   "id": "christina-bortolotti",
@@ -7386,8 +7514,8 @@
  {
   "id": "chrysanthi-maria-moysidou",
   "name": "Chrysanthi-Maria Moysidou",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "max-delbruck-center",
+  "affiliationAsListed": "Max Delbrück Center",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7405,7 +7533,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5037635063",
+   "url": "https://openalex.org/A5037635063",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5037635063), not verified."
  },
  {
   "id": "chul-kim",
@@ -7434,8 +7570,8 @@
  {
   "id": "cinzia-montinaro",
   "name": "Cinzia Montinaro",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istituto-italiano-di-tecnologia",
+  "affiliationAsListed": "Italian Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7453,7 +7589,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5077810477",
+   "url": "https://openalex.org/A5077810477",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5077810477), not verified."
  },
  {
   "id": "claudio-parolo",
@@ -7482,8 +7626,8 @@
  {
   "id": "corentin-scholaert",
   "name": "Corentin Scholaert",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnrs",
+  "affiliationAsListed": "Centre National de la Recherche Scientifique",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7501,7 +7645,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5067211105",
+   "url": "https://openalex.org/A5067211105",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5067211105), not verified."
  },
  {
   "id": "d-kacy-cullen",
@@ -7633,8 +7785,8 @@
  {
   "id": "daniel-felder",
   "name": "Daniel Felder",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "dwi-leibniz-institute-for-interactive-materials",
+  "affiliationAsListed": "DWI – Leibniz Institute for Interactive Materials",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7652,7 +7804,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5056129689",
+   "url": "https://openalex.org/A5056129689",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5056129689), not verified."
  },
  {
   "id": "daniel-frisbie",
@@ -7729,8 +7889,8 @@
  {
   "id": "daniela-rana",
   "name": "Daniela Rana",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "rwth-aachen",
+  "affiliationAsListed": "RWTH Aachen University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7748,13 +7908,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5066461548",
+   "url": "https://openalex.org/A5066461548",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5066461548), not verified."
  },
  {
   "id": "daniele-zucchelli",
   "name": "Daniele Zucchelli",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-brescia",
+  "affiliationAsListed": "University of Brescia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7772,13 +7940,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5116822509",
+   "url": "https://openalex.org/A5116822509",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5116822509), not verified."
  },
  {
   "id": "dannielle-cox-pridmore",
   "name": "Dannielle Cox-Pridmore",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-liverpool",
+  "affiliationAsListed": "University of Liverpool",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7796,7 +7972,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5157388441",
+   "url": "https://openalex.org/A5157388441",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5157388441), not verified."
  },
  {
   "id": "dario-farina",
@@ -7897,8 +8081,8 @@
  {
   "id": "davide-brunelli",
   "name": "Davide Brunelli",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-trento",
+  "affiliationAsListed": "University of Trento",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7916,13 +8100,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5030075617",
+   "url": "https://openalex.org/A5030075617",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5030075617), not verified."
  },
  {
   "id": "davide-vurro",
   "name": "Davide Vurro",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-institute-of-materials-for-electronics-and-magnetism-ime",
+  "affiliationAsListed": "CNR Institute of Materials for Electronics and Magnetism (IMEM)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7940,13 +8132,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5081683451",
+   "url": "https://openalex.org/A5081683451",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5081683451), not verified."
  },
  {
   "id": "debashree-kar",
   "name": "Debashree Kar",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "indian-institute-of-technology-delhi",
+  "affiliationAsListed": "Indian Institute of Technology Delhi",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -7964,7 +8164,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5113118491",
+   "url": "https://openalex.org/A5113118491",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5113118491), not verified."
  },
  {
   "id": "deblina-sarkar",
@@ -7993,8 +8201,8 @@
  {
   "id": "dekel-rosenfeld",
   "name": "Dekel Rosenfeld",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tel-aviv-university",
+  "affiliationAsListed": "Tel Aviv University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8012,7 +8220,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5037757881",
+   "url": "https://openalex.org/A5037757881",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5037757881), not verified."
  },
  {
   "id": "dermot-diamond",
@@ -8089,8 +8305,8 @@
  {
   "id": "dimiter-prodanov",
   "name": "Dimiter Prodanov",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "bulgarian-academy-of-sciences",
+  "affiliationAsListed": "Bulgarian Academy of Sciences",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8108,7 +8324,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5010053128",
+   "url": "https://openalex.org/A5010053128",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5010053128), not verified."
  },
  {
   "id": "dimitrios-koutsouras",
@@ -8161,8 +8385,8 @@
  {
   "id": "dong-un-lim",
   "name": "Dong Un Lim",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8180,7 +8404,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5070585560",
+   "url": "https://openalex.org/A5070585560",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5070585560), not verified."
  },
  {
   "id": "donhee-ham",
@@ -8233,8 +8465,8 @@
  {
   "id": "douglas-van-niekerk",
   "name": "Douglas van Niekerk",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8252,7 +8484,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5003086536",
+   "url": "https://openalex.org/A5003086536",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5003086536), not verified."
  },
  {
   "id": "duncan-wisniewski",
@@ -8281,8 +8521,8 @@
  {
   "id": "duygu-zabitler",
   "name": "Duygu Zabitler",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "ankara-university",
+  "affiliationAsListed": "Ankara University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8300,7 +8540,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5116464280",
+   "url": "https://openalex.org/A5116464280",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5116464280), not verified."
  },
  {
   "id": "edward-s-boyden",
@@ -8377,8 +8625,8 @@
  {
   "id": "eleonora-martinelli",
   "name": "Eleonora Martinelli",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "epfl",
+  "affiliationAsListed": "École Polytechnique Fédérale de Lausanne",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8396,7 +8644,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5042764962",
+   "url": "https://openalex.org/A5042764962",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5042764962), not verified."
  },
  {
   "id": "elia-psillakis",
@@ -8425,8 +8681,8 @@
  {
   "id": "elif-atay",
   "name": "Elif Atay",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "mersin-universitesi",
+  "affiliationAsListed": "Mersin Üniversitesi",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8444,7 +8700,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5005681291",
+   "url": "https://openalex.org/A5005681291",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5005681291), not verified."
  },
  {
   "id": "elisa-riedo",
@@ -8555,8 +8819,8 @@
  {
   "id": "erika-covi",
   "name": "Erika Covi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-munich",
+  "affiliationAsListed": "Technical University of Munich",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8574,13 +8838,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5072304262",
+   "url": "https://openalex.org/A5072304262",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5072304262), not verified."
  },
  {
   "id": "esin-akyuz",
   "name": "Esin Akyuz",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istanbul-university-cerrahpasa",
+  "affiliationAsListed": "Istanbul University-Cerrahpaşa",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8598,13 +8870,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5043314261",
+   "url": "https://openalex.org/A5043314261",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5043314261), not verified."
  },
  {
   "id": "estelle-cuttaz",
   "name": "Estelle Cuttaz",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "imperial-college-london",
+  "affiliationAsListed": "Imperial College London",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8622,13 +8902,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5037368285",
+   "url": "https://openalex.org/A5037368285",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5037368285), not verified."
  },
  {
   "id": "eugenio-cantatore",
   "name": "Eugenio Cantatore",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-eindhoven",
+  "affiliationAsListed": "Eindhoven University of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8646,7 +8934,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5051691710",
+   "url": "https://openalex.org/A5051691710",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5051691710), not verified."
  },
  {
   "id": "eva-kathrin-sinner",
@@ -8675,8 +8971,8 @@
  {
   "id": "fabian-garisch",
   "name": "Fabian Gärisch",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "humboldt-university-berlin",
+  "affiliationAsListed": "Humboldt-Universität zu Berlin",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8694,7 +8990,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5086140921",
+   "url": "https://openalex.org/A5086140921",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5086140921), not verified."
  },
  {
   "id": "fabiana-arduini",
@@ -8723,8 +9027,8 @@
  {
   "id": "fabio-cicoira",
   "name": "Fabio Cicoira",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "polytechnique-montreal",
+  "affiliationAsListed": "Polytechnique Montréal",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8742,7 +9046,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5091385582",
+   "url": "https://openalex.org/A5091385582",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5091385582), not verified."
  },
  {
   "id": "fareid-asphahani",
@@ -8771,8 +9083,8 @@
  {
   "id": "federico-rondelli",
   "name": "Federico Rondelli",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istituto-italiano-di-tecnologia",
+  "affiliationAsListed": "Italian Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8790,7 +9102,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5089141024",
+   "url": "https://openalex.org/A5089141024",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5089141024), not verified."
  },
  {
   "id": "fernando-benito-lopez",
@@ -8819,8 +9139,8 @@
  {
   "id": "filip-wronowski",
   "name": "Filip Wronowski",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8838,7 +9158,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5084684697",
+   "url": "https://openalex.org/A5084684697",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5084684697), not verified."
  },
  {
   "id": "fiorenzo-omenetto",
@@ -8891,8 +9219,8 @@
  {
   "id": "francesca-delia",
   "name": "Francesca d’Elia",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-salerno",
+  "affiliationAsListed": "University of Salerno",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8910,13 +9238,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5028235436",
+   "url": "https://openalex.org/A5028235436",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5028235436), not verified."
  },
  {
   "id": "francesco-decataldo",
   "name": "Francesco Decataldo",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-bologna",
+  "affiliationAsListed": "University of Bologna",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -8934,7 +9270,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5028970464",
+   "url": "https://openalex.org/A5028970464",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5028970464), not verified."
  },
  {
   "id": "francesco-greco",
@@ -8987,8 +9331,8 @@
  {
   "id": "frankie-rawson",
   "name": "Frankie Rawson",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-nottingham",
+  "affiliationAsListed": "University of Nottingham",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9006,7 +9350,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5030287864",
+   "url": "https://openalex.org/A5030287864",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5030287864), not verified."
  },
  {
   "id": "fraser-mccready",
@@ -9059,8 +9411,8 @@
  {
   "id": "gabriele-tullii",
   "name": "Gabriele Tullii",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istituto-italiano-di-tecnologia",
+  "affiliationAsListed": "Italian Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9078,13 +9430,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5029788915",
+   "url": "https://openalex.org/A5029788915",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5029788915), not verified."
  },
  {
   "id": "gaetano-scamarcio",
   "name": "Gaetano Scamarcio",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-istituto-nanoscienze-nano",
+  "affiliationAsListed": "CNR Istituto Nanoscienze (NANO)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9102,13 +9462,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5063045793",
+   "url": "https://openalex.org/A5063045793",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5063045793), not verified."
  },
  {
   "id": "gaia-de-marzo",
   "name": "Gaia de Marzo",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istituto-italiano-di-tecnologia",
+  "affiliationAsListed": "Italian Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9126,7 +9494,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5083940595",
+   "url": "https://openalex.org/A5083940595",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5083940595), not verified."
  },
  {
   "id": "genki-yoshikawa",
@@ -9179,8 +9555,8 @@
  {
   "id": "gerwin-dijk",
   "name": "Gerwin Dijk",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "stanford-university",
+  "affiliationAsListed": "Stanford University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9198,13 +9574,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5089282707",
+   "url": "https://openalex.org/A5089282707",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5089282707), not verified."
  },
  {
   "id": "giada-daltri",
   "name": "Giada D’Altri",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-bologna",
+  "affiliationAsListed": "University of Bologna",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9222,13 +9606,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5092066008",
+   "url": "https://openalex.org/A5092066008",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5092066008), not verified."
  },
  {
   "id": "gian-paolo-marra",
   "name": "Gian Paolo Marra",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-nanotec",
+  "affiliationAsListed": "Istituto di Nanotecnologia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9246,7 +9638,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5009840672",
+   "url": "https://openalex.org/A5009840672",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5009840672), not verified."
  },
  {
   "id": "gil-rosenman",
@@ -9275,8 +9675,8 @@
  {
   "id": "giovanni-carlo-miceli",
   "name": "Giovanni Carlo Miceli",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "imperial-college-london",
+  "affiliationAsListed": "Imperial College London",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9294,13 +9694,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5025787528",
+   "url": "https://openalex.org/A5025787528",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5025787528), not verified."
  },
  {
   "id": "giulia-frusconi",
   "name": "Giulia Frusconi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-brescia",
+  "affiliationAsListed": "University of Brescia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9318,7 +9726,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5092475908",
+   "url": "https://openalex.org/A5092475908",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5092475908), not verified."
  },
  {
   "id": "giuseppe-mianulli",
@@ -9347,8 +9763,8 @@
  {
   "id": "giuseppe-tarabella",
   "name": "Giuseppe Tarabella",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-institute-of-materials-for-electronics-and-magnetism-ime",
+  "affiliationAsListed": "CNR Institute of Materials for Electronics and Magnetism (IMEM)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9366,7 +9782,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5052165793",
+   "url": "https://openalex.org/A5052165793",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5052165793), not verified."
  },
  {
   "id": "giuseppina-pace",
@@ -9395,8 +9819,8 @@
  {
   "id": "gregory-whiting",
   "name": "Gregory Whiting",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-colorado-boulder",
+  "affiliationAsListed": "University of Colorado Boulder",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9414,7 +9838,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5015875609",
+   "url": "https://openalex.org/A5015875609",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5015875609), not verified."
  },
  {
   "id": "gretel-kamm",
@@ -9443,8 +9875,8 @@
  {
   "id": "guillermo-herrera-arcos",
   "name": "Guillermo Herrera-Arcos",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "mcgovern-institute-for-brain-research",
+  "affiliationAsListed": "McGovern Institute for Brain Research",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9462,13 +9894,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5087128830",
+   "url": "https://openalex.org/A5087128830",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5087128830), not verified."
  },
  {
   "id": "gulsah-congur",
   "name": "Gulsah Congur",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "anadolu-university",
+  "affiliationAsListed": "Anadolu University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9486,7 +9926,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5032916618",
+   "url": "https://openalex.org/A5032916618",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5032916618), not verified."
  },
  {
   "id": "guozhen-liu",
@@ -9563,8 +10011,8 @@
  {
   "id": "gozde-kabay",
   "name": "Gözde Kabay",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "karlsruhe-institute-of-technology",
+  "affiliationAsListed": "Karlsruhe Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9582,7 +10030,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5061129415",
+   "url": "https://openalex.org/A5061129415",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5061129415), not verified."
  },
  {
   "id": "hamed-golmohammadi",
@@ -9611,8 +10067,8 @@
  {
   "id": "hanne-biesmans",
   "name": "Hanne Biesmans",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9630,13 +10086,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5061178137",
+   "url": "https://openalex.org/A5061178137",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5061178137), not verified."
  },
  {
   "id": "hassan-rivandi",
   "name": "Hassan Rivandi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-delft",
+  "affiliationAsListed": "Delft University of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9654,7 +10118,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5017443924",
+   "url": "https://openalex.org/A5017443924",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5017443924), not verified."
  },
  {
   "id": "henrique-f-p-barbosa",
@@ -9755,8 +10227,8 @@
  {
   "id": "horacio-londo-o-ram-rez",
   "name": "Horacio Londoño-Ramírez",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "epfl",
+  "affiliationAsListed": "École Polytechnique Fédérale de Lausanne",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9774,13 +10246,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5076327047",
+   "url": "https://openalex.org/A5076327047",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5076327047), not verified."
  },
  {
   "id": "hosein-afshary",
   "name": "Hosein Afshary",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-mohaghegh-ardabili",
+  "affiliationAsListed": "University of Mohaghegh Ardabili",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -9798,7 +10278,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5073223193",
+   "url": "https://openalex.org/A5073223193",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5073223193), not verified."
  },
  {
   "id": "hossein-kassiri",
@@ -10019,8 +10507,8 @@
  {
   "id": "ilker-polatoglu",
   "name": "Ilker Polatoglu",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "manisa-celal-bayar-university",
+  "affiliationAsListed": "Manisa Celal Bayar University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10038,7 +10526,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5087974443",
+   "url": "https://openalex.org/A5087974443",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5087974443), not verified."
  },
  {
   "id": "imane-benmrad",
@@ -10091,8 +10587,8 @@
  {
   "id": "imke-krauhausen",
   "name": "Imke Krauhausen",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-eindhoven",
+  "affiliationAsListed": "Eindhoven University of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10110,13 +10606,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5041948431",
+   "url": "https://openalex.org/A5041948431",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5041948431), not verified."
  },
  {
   "id": "ines-kusen",
   "name": "Ines Kusen",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "imperial-college-london",
+  "affiliationAsListed": "Imperial College London",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10134,7 +10638,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5060727843",
+   "url": "https://openalex.org/A5060727843",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5060727843), not verified."
  },
  {
   "id": "inhee-lee",
@@ -10211,8 +10723,8 @@
  {
   "id": "isabelle-holzer",
   "name": "Isabelle Holzer",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-bern",
+  "affiliationAsListed": "University of Bern",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10230,7 +10742,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5064779045",
+   "url": "https://openalex.org/A5064779045",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5064779045), not verified."
  },
  {
   "id": "islam-s-m-khalil",
@@ -10259,8 +10779,8 @@
  {
   "id": "isobel-jobson",
   "name": "Isobel Jobson",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-nottingham",
+  "affiliationAsListed": "University of Nottingham",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10278,7 +10798,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5034167620",
+   "url": "https://openalex.org/A5034167620",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5034167620), not verified."
  },
  {
   "id": "ivy-chung",
@@ -10475,8 +11003,8 @@
  {
   "id": "janic-tox",
   "name": "Janic Töx",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "rwth-aachen",
+  "affiliationAsListed": "RWTH Aachen University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10494,7 +11022,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5162645810",
+   "url": "https://openalex.org/A5162645810",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5162645810), not verified."
  },
  {
   "id": "janice-kiely",
@@ -10595,8 +11131,8 @@
  {
   "id": "jason-miranda",
   "name": "Jason Miranda",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "emory-university",
+  "affiliationAsListed": "Emory University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10614,7 +11150,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5077638291",
+   "url": "https://openalex.org/A5077638291",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5077638291), not verified."
  },
  {
   "id": "javier-ramon-azcon",
@@ -10643,8 +11187,8 @@
  {
   "id": "jean-manca",
   "name": "Jean Manca",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "hasselt-university",
+  "affiliationAsListed": "Hasselt University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10662,13 +11206,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5033850264",
+   "url": "https://openalex.org/A5033850264",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5033850264), not verified."
  },
  {
   "id": "jennifer-gerasimov",
   "name": "Jennifer Gerasimov",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10686,7 +11238,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5033139434",
+   "url": "https://openalex.org/A5033139434",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5033139434), not verified."
  },
  {
   "id": "jeong-hoan-park",
@@ -10859,8 +11419,8 @@
  {
   "id": "joe-troughton",
   "name": "Joe Troughton",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-oxford",
+  "affiliationAsListed": "University of Oxford",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10878,13 +11438,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5068171848",
+   "url": "https://openalex.org/A5068171848",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5068171848), not verified."
  },
  {
   "id": "johannes-gurke",
   "name": "Johannes Gurke",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-potsdam",
+  "affiliationAsListed": "University of Potsdam",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10902,7 +11470,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5055833238",
+   "url": "https://openalex.org/A5055833238",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5055833238), not verified."
  },
  {
   "id": "john-seymour",
@@ -10931,8 +11507,8 @@
  {
   "id": "jolke-perelaer",
   "name": "Jolke Perelaer",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "nanyang-technological-university",
+  "affiliationAsListed": "Nanyang Technological University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10950,7 +11526,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5065385507",
+   "url": "https://openalex.org/A5065385507",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5065385507), not verified."
  },
  {
   "id": "jonathan-viventi",
@@ -10979,8 +11563,8 @@
  {
   "id": "jonny-blaker",
   "name": "Jonny Blaker",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-manchester",
+  "affiliationAsListed": "University of Manchester",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -10998,7 +11582,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5067592292",
+   "url": "https://openalex.org/A5067592292",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5067592292), not verified."
  },
  {
   "id": "jos-benschop",
@@ -11099,8 +11691,8 @@
  {
   "id": "joshua-killilea",
   "name": "Joshua Killilea",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "imperial-college-london",
+  "affiliationAsListed": "Imperial College London",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11118,7 +11710,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5106010889",
+   "url": "https://openalex.org/A5106010889",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5106010889), not verified."
  },
  {
   "id": "jules-mercier",
@@ -11195,8 +11795,8 @@
  {
   "id": "jorg-strutwolf",
   "name": "Jörg Strutwolf",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-chemnitz",
+  "affiliationAsListed": "Chemnitz University of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11214,13 +11814,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5080583646",
+   "url": "https://openalex.org/A5080583646",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5080583646), not verified."
  },
  {
   "id": "kamal-asadi",
   "name": "Kamal Asadi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-bath",
+  "affiliationAsListed": "University of Bath",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11238,7 +11846,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5083116861",
+   "url": "https://openalex.org/A5083116861",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5083116861), not verified."
  },
  {
   "id": "katie-galloway",
@@ -11387,8 +12003,8 @@
  {
   "id": "kirill-monakhov",
   "name": "Kirill Monakhov",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "leibniz-institute-of-surface-engineering-iom",
+  "affiliationAsListed": "Leibniz Institute of Surface Engineering (IOM)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11406,13 +12022,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5028995502",
+   "url": "https://openalex.org/A5028995502",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5028995502), not verified."
  },
  {
   "id": "klara-hanisch",
   "name": "Klara Hänisch",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "Dresden Integrated Center for Applied Ph",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11430,13 +12054,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5114732334",
+   "url": "https://openalex.org/A5114732334",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5114732334), not verified."
  },
  {
   "id": "kristen-kozielski",
   "name": "Kristen Kozielski",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-munich",
+  "affiliationAsListed": "Technical University of Munich",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11454,7 +12086,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5077770404",
+   "url": "https://openalex.org/A5077770404",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5077770404), not verified."
  },
  {
   "id": "lan-yin",
@@ -11538,8 +12178,8 @@
  {
   "id": "latifah-almulla",
   "name": "Latifah Almulla",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-oxford",
+  "affiliationAsListed": "University of Oxford",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11557,7 +12197,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5076449505",
+   "url": "https://openalex.org/A5076449505",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5076449505), not verified."
  },
  {
   "id": "laura-ferrari",
@@ -11586,8 +12234,8 @@
  {
   "id": "laura-rijns",
   "name": "Laura Rijns",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-eindhoven",
+  "affiliationAsListed": "Eindhoven University of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11605,13 +12253,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5077350753",
+   "url": "https://openalex.org/A5077350753",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5077350753), not verified."
  },
  {
   "id": "laure-kayser",
   "name": "Laure Kayser",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-delaware",
+  "affiliationAsListed": "University of Delaware",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11629,13 +12285,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5021616270",
+   "url": "https://openalex.org/A5021616270",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5021616270), not verified."
  },
  {
   "id": "lawrence-coles",
   "name": "Lawrence Coles",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11653,7 +12317,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5013468672",
+   "url": "https://openalex.org/A5013468672",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5013468672), not verified."
  },
  {
   "id": "lee-yook-heng",
@@ -11730,8 +12402,8 @@
  {
   "id": "lina-kadura",
   "name": "Lina Kadura",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cea-french-alternative-energies-and-atomic-energy-commission",
+  "affiliationAsListed": "CEA (French Alternative Energies and Atomic Energy Commission)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11749,13 +12421,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5062557103",
+   "url": "https://openalex.org/A5062557103",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5062557103), not verified."
  },
  {
   "id": "linda-piscopo",
   "name": "Linda Piscopo",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-salento",
+  "affiliationAsListed": "University of Salento",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11773,13 +12453,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5092828505",
+   "url": "https://openalex.org/A5092828505",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5092828505), not verified."
  },
  {
   "id": "linda-waldherr",
   "name": "Linda Waldherr",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "medical-university-of-graz",
+  "affiliationAsListed": "Medical University of Graz",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11797,13 +12485,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5047947540",
+   "url": "https://openalex.org/A5047947540",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5047947540), not verified."
  },
  {
   "id": "linta-sohail",
   "name": "Linta Sohail",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "ghent-university",
+  "affiliationAsListed": "Ghent University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11821,7 +12517,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5073500267",
+   "url": "https://openalex.org/A5073500267",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5073500267), not verified."
  },
  {
   "id": "liqian-wang",
@@ -11922,8 +12626,8 @@
  {
   "id": "luca-berdondini",
   "name": "Luca Berdondini",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istituto-italiano-di-tecnologia",
+  "affiliationAsListed": "Italian Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11941,13 +12645,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5088983421",
+   "url": "https://openalex.org/A5088983421",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5088983421), not verified."
  },
  {
   "id": "luca-beverina",
   "name": "Luca Beverina",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-milano-bicocca",
+  "affiliationAsListed": "University of Milano-Bicocca",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11965,13 +12677,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5060118433",
+   "url": "https://openalex.org/A5060118433",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5060118433), not verified."
  },
  {
   "id": "luca-liebi",
   "name": "Luca Liebi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "eth-zurich",
+  "affiliationAsListed": "ETH Zurich",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -11989,13 +12709,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5106245963",
+   "url": "https://openalex.org/A5106245963",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5106245963), not verified."
  },
  {
   "id": "luca-maiolo",
   "name": "Luca Maiolo",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr",
+  "affiliationAsListed": "National Research Council",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12013,13 +12741,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5063590667",
+   "url": "https://openalex.org/A5063590667",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5063590667), not verified."
  },
  {
   "id": "ludovico-aloisio",
   "name": "Ludovico Aloisio",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12037,7 +12773,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5050213581",
+   "url": "https://openalex.org/A5050213581",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5050213581), not verified."
  },
  {
   "id": "luis-antonio-panes-ruiz",
@@ -12066,8 +12810,8 @@
  {
   "id": "luisa-petti",
   "name": "Luisa Petti",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "free-university-of-bozen-bolzano",
+  "affiliationAsListed": "Free University of Bozen-Bolzano",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12085,13 +12829,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5030656573",
+   "url": "https://openalex.org/A5030656573",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5030656573), not verified."
  },
  {
   "id": "lukas-hiendlmeier",
   "name": "Lukas Hiendlmeier",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-munich",
+  "affiliationAsListed": "Technical University of Munich",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12109,7 +12861,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5054415920",
+   "url": "https://openalex.org/A5054415920",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5054415920), not verified."
  },
  {
   "id": "lukasz-poltorak",
@@ -12138,8 +12898,8 @@
  {
   "id": "leo-sifringer",
   "name": "Léo Sifringer",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "eth-zurich",
+  "affiliationAsListed": "ETH Zurich",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12157,7 +12917,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5098993864",
+   "url": "https://openalex.org/A5098993864",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5098993864), not verified."
  },
  {
   "id": "m-maya-kaelberer",
@@ -12282,8 +13050,8 @@
  {
   "id": "manuela-ciocca",
   "name": "Manuela Ciocca",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "free-university-of-bozen-bolzano",
+  "affiliationAsListed": "Free University of Bozen-Bolzano",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12301,13 +13069,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5090789376",
+   "url": "https://openalex.org/A5090789376",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5090789376), not verified."
  },
  {
   "id": "manuela-melucci",
   "name": "Manuela Melucci",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-isof",
+  "affiliationAsListed": "Institute of Organic Synthesis and Photo",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12325,13 +13101,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5067129922",
+   "url": "https://openalex.org/A5067129922",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5067129922), not verified."
  },
  {
   "id": "manuela-mitroi",
   "name": "Manuela Mitroi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-nottingham",
+  "affiliationAsListed": "University of Nottingham",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12349,13 +13133,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5138426860",
+   "url": "https://openalex.org/A5138426860",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5138426860), not verified."
  },
  {
   "id": "marcello-berto",
   "name": "Marcello Berto",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-modena-and-reggio-emilia",
+  "affiliationAsListed": "University of Modena and Reggio Emilia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12373,13 +13165,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5033797592",
+   "url": "https://openalex.org/A5033797592",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5033797592), not verified."
  },
  {
   "id": "marcello-meneghetti",
   "name": "Marcello Meneghetti",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "technical-university-of-denmark",
+  "affiliationAsListed": "Technical University of Denmark",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12397,7 +13197,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5012926267",
+   "url": "https://openalex.org/A5012926267",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5012926267), not verified."
  },
  {
   "id": "marcia-omalley",
@@ -12474,8 +13282,8 @@
  {
   "id": "maria-grazia-manera",
   "name": "Maria Grazia Manera",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-institute-for-microelectronics-and-microsystems-imm",
+  "affiliationAsListed": "CNR Institute for Microelectronics and Microsystems (IMM)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12493,13 +13301,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5021806568",
+   "url": "https://openalex.org/A5021806568",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5021806568), not verified."
  },
  {
   "id": "marie-vleugels",
   "name": "Marie Vleugels",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "maastricht-university-medical-centre",
+  "affiliationAsListed": "Maastricht University Medical Centre",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12517,13 +13333,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5033043013",
+   "url": "https://openalex.org/A5033043013",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5033043013), not verified."
  },
  {
   "id": "marielena-velasco-enriquez",
   "name": "Marielena Velasco-Enriquez",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "institut-polytechnique-de-grenoble",
+  "affiliationAsListed": "Institut polytechnique de Grenoble",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12541,13 +13365,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5010247329",
+   "url": "https://openalex.org/A5010247329",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5010247329), not verified."
  },
  {
   "id": "mario-prosa",
   "name": "Mario Prosa",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr",
+  "affiliationAsListed": "National Research Council",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12565,7 +13397,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5068937848",
+   "url": "https://openalex.org/A5068937848",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5068937848), not verified."
  },
  {
   "id": "marom-bikson",
@@ -12666,8 +13506,8 @@
  {
   "id": "martyn-boutelle",
   "name": "Martyn Boutelle",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "imperial-college-london",
+  "affiliationAsListed": "Imperial College London",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12685,13 +13525,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5050064950",
+   "url": "https://openalex.org/A5050064950",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5050064950), not verified."
  },
  {
   "id": "maryam-shanechi",
   "name": "Maryam Shanechi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-southern-california",
+  "affiliationAsListed": "University of Southern California",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12709,13 +13557,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5062569186",
+   "url": "https://openalex.org/A5062569186",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5062569186), not verified."
  },
  {
   "id": "massimo-de-vittorio",
   "name": "Massimo De Vittorio",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istituto-italiano-di-tecnologia",
+  "affiliationAsListed": "Italian Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12733,13 +13589,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5007218240",
+   "url": "https://openalex.org/A5007218240",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5007218240), not verified."
  },
  {
   "id": "massimo-mariello",
   "name": "Massimo Mariello",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-oxford",
+  "affiliationAsListed": "University of Oxford",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12757,13 +13621,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5074294390",
+   "url": "https://openalex.org/A5074294390",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5074294390), not verified."
  },
  {
   "id": "massimo-mastrangeli",
   "name": "Massimo Mastrangeli",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-delft",
+  "affiliationAsListed": "Delft University of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12781,7 +13653,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5073282606",
+   "url": "https://openalex.org/A5073282606",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5073282606), not verified."
  },
  {
   "id": "massimo-sartori",
@@ -12858,8 +13738,8 @@
  {
   "id": "matteo-sensi",
   "name": "Matteo Sensi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-modena-and-reggio-emilia",
+  "affiliationAsListed": "University of Modena and Reggio Emilia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12877,7 +13757,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5047369055",
+   "url": "https://openalex.org/A5047369055",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5047369055), not verified."
  },
  {
   "id": "matthias-bolz",
@@ -12930,8 +13818,8 @@
  {
   "id": "max-heyl",
   "name": "Max Heyl",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "humboldt-university-berlin",
+  "affiliationAsListed": "Humboldt-Universität zu Berlin",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -12949,7 +13837,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5083302376",
+   "url": "https://openalex.org/A5083302376",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5083302376), not verified."
  },
  {
   "id": "maximilian-becker",
@@ -13026,8 +13922,8 @@
  {
   "id": "merve-yence",
   "name": "Merve Yence",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "lokman-hekim-universitesi",
+  "affiliationAsListed": "Lokman Hekim Üniversitesi",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13045,7 +13941,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5075818574",
+   "url": "https://openalex.org/A5075818574",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5075818574), not verified."
  },
  {
   "id": "michael-daniele",
@@ -13098,8 +14002,8 @@
  {
   "id": "michael-sefton",
   "name": "Michael Sefton",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-toronto",
+  "affiliationAsListed": "University of Toronto",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13117,7 +14021,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5028067662",
+   "url": "https://openalex.org/A5028067662",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5028067662), not verified."
  },
  {
   "id": "michael-strano",
@@ -13194,8 +14106,8 @@
  {
   "id": "michele-petracca",
   "name": "Michele Petracca",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "columbia-university",
+  "affiliationAsListed": "Columbia University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13213,7 +14125,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5043023102",
+   "url": "https://openalex.org/A5043023102",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5043023102), not verified."
  },
  {
   "id": "mihai-irimia-vladu",
@@ -13290,8 +14210,8 @@
  {
   "id": "milica-radisic",
   "name": "Milica Radisic",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-toronto",
+  "affiliationAsListed": "University of Toronto",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13309,7 +14229,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5080613228",
+   "url": "https://openalex.org/A5080613228",
+   "date": "2026-11-30"
+  },
+  "notes": "OpenAlex profile (author A5080613228) lists a different institution; affiliation set from general knowledge, not verified."
  },
  {
   "id": "minkyu-je",
@@ -13362,8 +14290,8 @@
  {
   "id": "mohamad-moner-al-chawa",
   "name": "Mohamad Moner Al Chawa",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "universitat-de-les-illes-balears",
+  "affiliationAsListed": "Universitat de les Illes Balears",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13381,7 +14309,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5050454973",
+   "url": "https://openalex.org/A5050454973",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5050454973), not verified."
  },
  {
   "id": "mohammad-a-qasaimeh",
@@ -13458,8 +14394,8 @@
  {
   "id": "mustafeez-shah",
   "name": "Mustafeez Shah",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-delft",
+  "affiliationAsListed": "Delft University of Technology",
   "stats": {
    "editions": 2,
    "series": 1,
@@ -13487,13 +14423,21 @@
   "source": "BiotroNiS database v2 (preliminary)",
   "alsoListedAs": [
    "Mustafeez Bashir Shah"
-  ]
+  ],
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5101294367",
+   "url": "https://openalex.org/A5101294367",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5101294367), not verified."
  },
  {
   "id": "mutlu-sonmez-celebi",
   "name": "Mutlu Sönmez Celebi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "ordu-university",
+  "affiliationAsListed": "Ordu University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13511,7 +14455,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5065739196",
+   "url": "https://openalex.org/A5065739196",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5065739196), not verified."
  },
  {
   "id": "myung-hoon-sunwoo",
@@ -13540,8 +14492,8 @@
  {
   "id": "munteha-nur-sonuc-karaboga",
   "name": "Münteha Nur Sonuc Karaboga",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tekirdag-namk-kemal-university",
+  "affiliationAsListed": "Tekirdağ Namık Kemal University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13559,13 +14511,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5025809714",
+   "url": "https://openalex.org/A5025809714",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5025809714), not verified."
  },
  {
   "id": "nader-marzban",
   "name": "Nader Marzban",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "leibniz-institute-for-agricultural-engineering-and-bioeconom",
+  "affiliationAsListed": "Leibniz Institute for Agricultural Engineering and Bioeconomy (ATB)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13583,7 +14543,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5071788034",
+   "url": "https://openalex.org/A5071788034",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5071788034), not verified."
  },
  {
   "id": "nadnudda-rodthongkum",
@@ -13684,8 +14652,8 @@
  {
   "id": "naruki-hagiwara",
   "name": "Naruki Hagiwara",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "hokkaido-university",
+  "affiliationAsListed": "Hokkaido University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13703,13 +14671,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5021071985",
+   "url": "https://openalex.org/A5021071985",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5021071985), not verified."
  },
  {
   "id": "natalia-nikolova",
   "name": "Natalia Nikolova",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "mcmaster-university",
+  "affiliationAsListed": "McMaster University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13727,13 +14703,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5074701441",
+   "url": "https://openalex.org/A5074701441",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5074701441), not verified."
  },
  {
   "id": "natalia-trayanova",
   "name": "Natalia Trayanova",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "johns-hopkins-university",
+  "affiliationAsListed": "Johns Hopkins University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13751,13 +14735,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5070924694",
+   "url": "https://openalex.org/A5070924694",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5070924694), not verified."
  },
  {
   "id": "nicholas-hagis",
   "name": "Nicholas Hagis",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-sheffield",
+  "affiliationAsListed": "Insigneo",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13775,7 +14767,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5097221564",
+   "url": "https://openalex.org/A5097221564",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5097221564), not verified."
  },
  {
   "id": "nicholas-melosh",
@@ -13852,8 +14852,8 @@
  {
   "id": "nicolas-vachicouras",
   "name": "Nicolas Vachicouras",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "epfl",
+  "affiliationAsListed": "École Polytechnique Fédérale de Lausanne",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13871,7 +14871,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5057029767",
+   "url": "https://openalex.org/A5057029767",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5057029767), not verified."
  },
  {
   "id": "nicole-jaffrezic-renault",
@@ -13924,8 +14932,8 @@
  {
   "id": "niklas-meyer",
   "name": "Niklas Meyer",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "oslo-university-hospital",
+  "affiliationAsListed": "Oslo University Hospital",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13943,13 +14951,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5003299497",
+   "url": "https://openalex.org/A5003299497",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5003299497), not verified."
  },
  {
   "id": "nikolas-perentos",
   "name": "Nikolas Perentos",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-nicosia",
+  "affiliationAsListed": "University of Nicosia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13967,13 +14983,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5125397476",
+   "url": "https://openalex.org/A5125397476",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5125397476), not verified."
  },
  {
   "id": "nimet-yildirim-tirgil",
   "name": "Nimet Yildirim Tirgil",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "ankara-yldrm-beyazt-university",
+  "affiliationAsListed": "Ankara Yıldırım Beyazıt University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -13991,7 +15015,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5127192144",
+   "url": "https://openalex.org/A5127192144",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5127192144), not verified."
  },
  {
   "id": "nurit-ashkenasy",
@@ -14020,8 +15052,8 @@
  {
   "id": "nuzli-karam",
   "name": "Nuzli Karam",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14039,13 +15071,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5018239034",
+   "url": "https://openalex.org/A5018239034",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5018239034), not verified."
  },
  {
   "id": "oliver-armitage",
   "name": "Oliver Armitage",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14063,13 +15103,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5037471411",
+   "url": "https://openalex.org/A5037471411",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5037471411), not verified."
  },
  {
   "id": "oliver-werzer",
   "name": "Oliver Werzer",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "joanneum-research",
+  "affiliationAsListed": "Joanneum Research",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14087,7 +15135,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5015337472",
+   "url": "https://openalex.org/A5015337472",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5015337472), not verified."
  },
  {
   "id": "olle-inganas",
@@ -14116,8 +15172,8 @@
  {
   "id": "omer-inan",
   "name": "Omer Inan",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "georgia-tech",
+  "affiliationAsListed": "Georgia Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14135,7 +15191,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5076927036",
+   "url": "https://openalex.org/A5076927036",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5076927036), not verified."
  },
  {
   "id": "orawon-chailapakul",
@@ -14284,8 +15348,8 @@
  {
   "id": "paolo-antonio-netti",
   "name": "Paolo Antonio Netti",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istituto-italiano-di-tecnologia",
+  "affiliationAsListed": "Italian Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14303,13 +15367,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5111265873",
+   "url": "https://openalex.org/A5111265873",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5111265873), not verified."
  },
  {
   "id": "paolo-bollella",
   "name": "Paolo Bollella",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-bari",
+  "affiliationAsListed": "University of Bari Aldo Moro",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14327,13 +15399,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5059314703",
+   "url": "https://openalex.org/A5059314703",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5059314703), not verified."
  },
  {
   "id": "paolo-lugli",
   "name": "Paolo Lugli",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "free-university-of-bozen-bolzano",
+  "affiliationAsListed": "Free University of Bozen-Bolzano",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14351,13 +15431,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5072981900",
+   "url": "https://openalex.org/A5072981900",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5072981900), not verified."
  },
  {
   "id": "pasquale-dangelo",
   "name": "Pasquale D’Angelo",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-institute-of-materials-for-electronics-and-magnetism-ime",
+  "affiliationAsListed": "CNR Institute of Materials for Electronics and Magnetism (IMEM)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14375,7 +15463,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5020939882",
+   "url": "https://openalex.org/A5020939882",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5020939882), not verified."
  },
  {
   "id": "paul-meredith",
@@ -14510,8 +15606,8 @@
  {
   "id": "pierpaolo-greco",
   "name": "Pierpaolo Greco",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-ferrara",
+  "affiliationAsListed": "University of Ferrara",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14529,13 +15625,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5085242987",
+   "url": "https://openalex.org/A5085242987",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5085242987), not verified."
  },
  {
   "id": "pietro-belleri",
   "name": "Pietro Belleri",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-brescia",
+  "affiliationAsListed": "University of Brescia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14553,13 +15657,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5099433439",
+   "url": "https://openalex.org/A5099433439",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5099433439), not verified."
  },
  {
   "id": "poppy-oldroyd",
   "name": "Poppy Oldroyd",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-california-san-francisco",
+  "affiliationAsListed": "University of California, San Francisco",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14577,13 +15689,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5014978894",
+   "url": "https://openalex.org/A5014978894",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5014978894), not verified."
  },
  {
   "id": "prem-nayak",
   "name": "Prem Nayak",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "kaust",
+  "affiliationAsListed": "King Abdullah University of Science and Technology (KAUST)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14601,7 +15721,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5087439373",
+   "url": "https://openalex.org/A5087439373",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5087439373), not verified."
  },
  {
   "id": "qi-luo",
@@ -14654,8 +15782,8 @@
  {
   "id": "rachana-acharya",
   "name": "Rachana Acharya",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14673,13 +15801,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5063237983",
+   "url": "https://openalex.org/A5063237983",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5063237983), not verified."
  },
  {
   "id": "rajiv-borah",
   "name": "Rajiv Borah",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "trinity-college-dublin",
+  "affiliationAsListed": "Trinity College Dublin",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14697,7 +15833,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5036108851",
+   "url": "https://openalex.org/A5036108851",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5036108851), not verified."
  },
  {
   "id": "rakesh-nair",
@@ -14774,8 +15918,8 @@
  {
   "id": "rassen-boukraa",
   "name": "Rassen Boukraa",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-brescia",
+  "affiliationAsListed": "University of Brescia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14793,7 +15937,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5067202516",
+   "url": "https://openalex.org/A5067202516",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5067202516), not verified."
  },
  {
   "id": "rebecca-gottlieb",
@@ -14822,8 +15974,8 @@
  {
   "id": "reece-mccoy",
   "name": "Reece McCoy",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14841,13 +15993,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5025068850",
+   "url": "https://openalex.org/A5025068850",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5025068850), not verified."
  },
  {
   "id": "renee-kroon",
   "name": "Renee Kroon",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14865,7 +16025,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5072341826",
+   "url": "https://openalex.org/A5072341826",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5072341826), not verified."
  },
  {
   "id": "riccardo-della-torre",
@@ -14918,8 +16086,8 @@
  {
   "id": "ritchie-chen",
   "name": "Ritchie Chen",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-california-san-francisco",
+  "affiliationAsListed": "University of California, San Francisco",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -14937,7 +16105,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5054247077",
+   "url": "https://openalex.org/A5054247077",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5054247077), not verified."
  },
  {
   "id": "rob-batchelor",
@@ -15038,8 +16214,8 @@
  {
   "id": "robert-nawrocki",
   "name": "Robert Nawrocki",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "purdue-university",
+  "affiliationAsListed": "Purdue University West Lafayette",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15057,13 +16233,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5080572981",
+   "url": "https://openalex.org/A5080572981",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5080572981), not verified."
  },
  {
   "id": "robert-riener",
   "name": "Robert Riener",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "eth-zurich",
+  "affiliationAsListed": "ETH Zürich",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15081,7 +16265,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5053676944",
+   "url": "https://openalex.org/A5053676944",
+   "date": "2026-11-30"
+  },
+  "notes": "OpenAlex profile (author A5053676944) lists a different institution; affiliation set from general knowledge, not verified."
  },
  {
   "id": "roberta-dagata",
@@ -15134,8 +16326,8 @@
  {
   "id": "romana-male-kov",
   "name": "Romana Malečková",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "brno-university-of-technology",
+  "affiliationAsListed": "Brno University of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15153,7 +16345,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5031953078",
+   "url": "https://openalex.org/A5031953078",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5031953078), not verified."
  },
  {
   "id": "ronald-osterbacka",
@@ -15206,8 +16406,8 @@
  {
   "id": "rosalia-moreddu",
   "name": "Rosalia Moreddu",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-southampton",
+  "affiliationAsListed": "University of Southampton",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15225,13 +16425,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5004131918",
+   "url": "https://openalex.org/A5004131918",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5004131918), not verified."
  },
  {
   "id": "rosaria-rinaldi",
   "name": "Rosaria Rinaldi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-salento",
+  "affiliationAsListed": "University of Salento",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15249,13 +16457,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5097019167",
+   "url": "https://openalex.org/A5097019167",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5097019167), not verified."
  },
  {
   "id": "ruben-ruiz-mateos-serrano",
   "name": "Ruben Ruiz-Mateos Serrano",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15273,7 +16489,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5074632802",
+   "url": "https://openalex.org/A5074632802",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5074632802), not verified."
  },
  {
   "id": "ruiqi-zhu",
@@ -15302,8 +16526,8 @@
  {
   "id": "sabrina-di-masi",
   "name": "Sabrina Di Masi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-nanotec",
+  "affiliationAsListed": "Istituto di Nanotecnologia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15321,13 +16545,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5089800706",
+   "url": "https://openalex.org/A5089800706",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5089800706), not verified."
  },
  {
   "id": "sahira-vasquez",
   "name": "Sahira Vasquez",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "free-university-of-bozen-bolzano",
+  "affiliationAsListed": "Free University of Bozen-Bolzano",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15345,7 +16577,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5020788517",
+   "url": "https://openalex.org/A5020788517",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5020788517), not verified."
  },
  {
   "id": "sameer-sheth",
@@ -15446,8 +16686,8 @@
  {
   "id": "sanggil-han",
   "name": "Sanggil Han",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "dongguk-university",
+  "affiliationAsListed": "Dongguk University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15465,13 +16705,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5000875312",
+   "url": "https://openalex.org/A5000875312",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5000875312), not verified."
  },
  {
   "id": "sara-mattiello",
   "name": "Sara Mattiello",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "instm-national-interuniversity-consortium-of-materials-scien",
+  "affiliationAsListed": "INSTM (National Interuniversity Consortium of Materials Science and Technology)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15489,13 +16737,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5012210396",
+   "url": "https://openalex.org/A5012210396",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5012210396), not verified."
  },
  {
   "id": "savas-tasoglu",
   "name": "Savas Tasoglu",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "koc-university",
+  "affiliationAsListed": "Koç University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15513,13 +16769,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5027449159",
+   "url": "https://openalex.org/A5027449159",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5027449159), not verified."
  },
  {
   "id": "sean-weaver",
   "name": "Sean Weaver",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "eth-zurich",
+  "affiliationAsListed": "ETH Zurich",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15537,7 +16801,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5020392838",
+   "url": "https://openalex.org/A5020392838",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5020392838), not verified."
  },
  {
   "id": "seong-jin-kim",
@@ -15614,8 +16886,8 @@
  {
   "id": "shaila-thakur",
   "name": "Shaila Thakur",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "politecnico-di-torino",
+  "affiliationAsListed": "Politecnico di Torino",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15633,7 +16905,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5072422178",
+   "url": "https://openalex.org/A5072422178",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5072422178), not verified."
  },
  {
   "id": "shijie-wang",
@@ -15758,8 +17038,8 @@
  {
   "id": "shweta-agarwala",
   "name": "Shweta Agarwala",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "ahmedabad-university",
+  "affiliationAsListed": "Ahmedabad University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15777,7 +17057,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5053073392",
+   "url": "https://openalex.org/A5053073392",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5053073392), not verified."
  },
  {
   "id": "shweta-shweta",
@@ -15854,8 +17142,8 @@
  {
   "id": "siddhartha-sikdar",
   "name": "Siddhartha Sikdar",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "george-mason-university",
+  "affiliationAsListed": "George Mason University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15873,7 +17161,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5075067189",
+   "url": "https://openalex.org/A5075067189",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5075067189), not verified."
  },
  {
   "id": "siegfried-bauer",
@@ -15926,8 +17222,8 @@
  {
   "id": "silvestro-micera",
   "name": "Silvestro Micera",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "scuola-superiore-santanna",
+  "affiliationAsListed": "Scuola Superiore Sant'Anna",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15945,7 +17241,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5080060929",
+   "url": "https://openalex.org/A5080060929",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5080060929), not verified."
  },
  {
   "id": "silvia-vignolini",
@@ -15974,8 +17278,8 @@
  {
   "id": "simon-decke",
   "name": "Simon Decke",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "forschungszentrum-julich",
+  "affiliationAsListed": "Forschungszentrum Jülich",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -15993,13 +17297,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5093746830",
+   "url": "https://openalex.org/A5093746830",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5093746830), not verified."
  },
  {
   "id": "simon-musall",
   "name": "Simon Musall",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "forschungszentrum-julich",
+  "affiliationAsListed": "Forschungszentrum Jülich",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16017,7 +17329,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5081999331",
+   "url": "https://openalex.org/A5081999331",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5081999331), not verified."
  },
  {
   "id": "simone-bruno",
@@ -16070,8 +17390,8 @@
  {
   "id": "sinemnaz-karc-a",
   "name": "Sinemnaz Karçığa",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "ankara-university",
+  "affiliationAsListed": "Ankara University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16089,7 +17409,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5129674056",
+   "url": "https://openalex.org/A5129674056",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5129674056), not verified."
  },
  {
   "id": "sohmyung-ha",
@@ -16166,8 +17494,8 @@
  {
   "id": "sophie-oldroyd",
   "name": "Sophie Oldroyd",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16185,7 +17513,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5022571610",
+   "url": "https://openalex.org/A5022571610",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5022571610), not verified."
  },
  {
   "id": "stani-a-raspopovi",
@@ -16262,8 +17598,8 @@
  {
   "id": "stefan-schramm",
   "name": "Stefan Schramm",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "htw-dresden-university-of-applied-sciences",
+  "affiliationAsListed": "HTW Dresden – University of Applied Sciences",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16281,13 +17617,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5102947249",
+   "url": "https://openalex.org/A5102947249",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5102947249), not verified."
  },
  {
   "id": "stefania-milanese",
   "name": "Stefania Milanese",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istituto-italiano-di-tecnologia",
+  "affiliationAsListed": "Italian Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16305,7 +17649,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5026220997",
+   "url": "https://openalex.org/A5026220997",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5026220997), not verified."
  },
  {
   "id": "stefano-bonaldo",
@@ -16358,8 +17710,8 @@
  {
   "id": "stefano-stassi",
   "name": "Stefano Stassi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "politecnico-di-torino",
+  "affiliationAsListed": "Politecnico di Torino",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16377,13 +17729,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5015482194",
+   "url": "https://openalex.org/A5015482194",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5015482194), not verified."
  },
  {
   "id": "stefany-kissovsky",
   "name": "Stefany Kissovsky",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16401,13 +17761,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5106364916",
+   "url": "https://openalex.org/A5106364916",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5106364916), not verified."
  },
  {
   "id": "steffen-ruhl",
   "name": "Steffen Rühl",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "helmholtz-zentrum-berlin",
+  "affiliationAsListed": "Helmholtz-Zentrum Berlin",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16425,13 +17793,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5003723420",
+   "url": "https://openalex.org/A5003723420",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5003723420), not verified."
  },
  {
   "id": "stella-aslanoglou",
   "name": "Stella Aslanoglou",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "istituto-italiano-di-tecnologia",
+  "affiliationAsListed": "Italian Institute of Technology",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16449,7 +17825,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5035416560",
+   "url": "https://openalex.org/A5035416560",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5035416560), not verified."
  },
  {
   "id": "stephen-d-liberles",
@@ -16632,8 +18016,8 @@
  {
   "id": "suniya-shahzad",
   "name": "Suniya Shahzad",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "quaid-i-azam-university",
+  "affiliationAsListed": "Quaid-i-Azam University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16651,7 +18035,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5047516584",
+   "url": "https://openalex.org/A5047516584",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5047516584), not verified."
  },
  {
   "id": "swaminathan-rajaraman",
@@ -16680,8 +18072,8 @@
  {
   "id": "sylvain-barbay",
   "name": "Sylvain Barbay",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnrs",
+  "affiliationAsListed": "Centre National de la Recherche Scientifique",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16699,13 +18091,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5066333429",
+   "url": "https://openalex.org/A5066333429",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5066333429), not verified."
  },
  {
   "id": "sebastien-pecqueur",
   "name": "Sébastien Pecqueur",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnrs",
+  "affiliationAsListed": "Centre National de la Recherche Scientifique",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16723,7 +18123,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5079828496",
+   "url": "https://openalex.org/A5079828496",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5079828496), not verified."
  },
  {
   "id": "tae-il-kim",
@@ -16872,8 +18280,8 @@
  {
   "id": "tobias-ruff",
   "name": "Tobias Ruff",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "eth-zurich",
+  "affiliationAsListed": "ETH Zurich",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16891,7 +18299,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5000167807",
+   "url": "https://openalex.org/A5000167807",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5000167807), not verified."
  },
  {
   "id": "tom-hutson",
@@ -16920,8 +18336,8 @@
  {
   "id": "tommy-meier",
   "name": "Tommy Meier",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "Dresden Integrated Center for Applied Ph",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -16939,7 +18355,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5114152502",
+   "url": "https://openalex.org/A5114152502",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5114152502), not verified."
  },
  {
   "id": "tomoyuki-yokota",
@@ -17088,8 +18512,8 @@
  {
   "id": "verena-handl",
   "name": "Verena Handl",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "medical-university-of-graz",
+  "affiliationAsListed": "Medical University of Graz",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17107,13 +18531,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5080543235",
+   "url": "https://openalex.org/A5080543235",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5080543235), not verified."
  },
  {
   "id": "victor-erokhin",
   "name": "Victor Erokhin",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "cnr-institute-of-materials-for-electronics-and-magnetism-ime",
+  "affiliationAsListed": "CNR Institute of Materials for Electronics and Magnetism (IMEM)",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17131,7 +18563,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5087906790",
+   "url": "https://openalex.org/A5087906790",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5087906790), not verified."
  },
  {
   "id": "vikash-gilja",
@@ -17160,8 +18600,8 @@
  {
   "id": "virginia-maria-demartis",
   "name": "Virginia Maria Demartis",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-brescia",
+  "affiliationAsListed": "University of Brescia",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17179,13 +18619,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5092475910",
+   "url": "https://openalex.org/A5092475910",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5092475910), not verified."
  },
  {
   "id": "vladan-koncar",
   "name": "Vladan Koncar",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "universite-de-lille",
+  "affiliationAsListed": "Université de Lille",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17203,7 +18651,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5019281131",
+   "url": "https://openalex.org/A5019281131",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5019281131), not verified."
  },
  {
   "id": "vojkan-mihajlovi",
@@ -17328,8 +18784,8 @@
  {
   "id": "wesley-sacher",
   "name": "Wesley Sacher",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "max-planck-institute-of-microstructure-physics",
+  "affiliationAsListed": "Max Planck Institute of Microstructure Physics",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17347,7 +18803,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5045380113",
+   "url": "https://openalex.org/A5045380113",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5045380113), not verified."
  },
  {
   "id": "william-e-bentley",
@@ -17376,8 +18840,8 @@
  {
   "id": "wolf-julian-neumann",
   "name": "Wolf-Julian Neumann",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "humboldt-university-berlin",
+  "affiliationAsListed": "Humboldt-Universität zu Berlin",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17395,13 +18859,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5039521481",
+   "url": "https://openalex.org/A5039521481",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5039521481), not verified."
  },
  {
   "id": "wolfgang-knoll",
   "name": "Wolfgang Knoll",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "danube-private-university",
+  "affiliationAsListed": "Danube Private University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17419,7 +18891,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5050381331",
+   "url": "https://openalex.org/A5050381331",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5050381331), not verified."
  },
  {
   "id": "woojun-choi",
@@ -17448,8 +18928,8 @@
  {
   "id": "xenofon-strakosas",
   "name": "Xenofon Strakosas",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "linkoping-university",
+  "affiliationAsListed": "Linköping University",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17467,7 +18947,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5085890600",
+   "url": "https://openalex.org/A5085890600",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5085890600), not verified."
  },
  {
   "id": "xiao-yang",
@@ -17664,8 +19152,8 @@
  {
   "id": "yahya-asl-soleimani",
   "name": "Yahya Asl Soleimani",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "Dresden Integrated Center for Applied Ph",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17683,13 +19171,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5115519220",
+   "url": "https://openalex.org/A5115519220",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5115519220), not verified."
  },
  {
   "id": "yan-yan-shery-huang",
   "name": "Yan Yan Shery Huang",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-cambridge",
+  "affiliationAsListed": "University of Cambridge",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17707,13 +19203,21 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5056496633",
+   "url": "https://openalex.org/A5056496633",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5056496633), not verified."
  },
  {
   "id": "yeohoon-yoon",
   "name": "Yeohoon Yoon",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-dresden",
+  "affiliationAsListed": "Technische Universität Dresden",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17731,7 +19235,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5101438607",
+   "url": "https://openalex.org/A5101438607",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5101438607), not verified."
  },
  {
   "id": "yifei-luo",
@@ -17832,8 +19344,8 @@
  {
   "id": "yunfan-lin",
   "name": "Yunfan Lin",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "scilifelab",
+  "affiliationAsListed": "Science for Life Laboratory",
   "stats": {
    "editions": 1,
    "series": 1,
@@ -17851,7 +19363,15 @@
    }
   ],
   "announced2027": [],
-  "source": "BiotroNiS database v2 (preliminary)"
+  "source": "BiotroNiS database v2 (preliminary)",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5066693496",
+   "url": "https://openalex.org/A5066693496",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5066693496), not verified."
  },
  {
   "id": "yunlong-zhao",
@@ -18024,8 +19544,8 @@
  {
   "id": "hatice-altug",
   "name": "Hatice Altug",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "epfl",
+  "affiliationAsListed": "École Polytechnique Fédérale de Lausanne",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18042,13 +19562,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5085104702",
+   "url": "https://openalex.org/A5085104702",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5085104702), not verified."
  },
  {
   "id": "kiana-aran",
   "name": "Kiana Aran",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "uc-san-diego",
+  "affiliationAsListed": "University of California San Diego",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18059,13 +19587,21 @@
     "source": "https://www.sensor-systems.conferences.nature.com/confirmed-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5055891950",
+   "url": "https://openalex.org/A5055891950",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5055891950), not verified."
  },
  {
   "id": "can-dincer",
   "name": "Can Dincer",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tu-munich",
+  "affiliationAsListed": "Technical University of Munich",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18076,13 +19612,21 @@
     "source": "https://www.sensor-systems.conferences.nature.com/confirmed-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5058211646",
+   "url": "https://openalex.org/A5058211646",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5058211646), not verified."
  },
  {
   "id": "justin-gooding",
   "name": "Justin Gooding",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "unsw",
+  "affiliationAsListed": "UNSW Sydney",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18099,13 +19643,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5045621149",
+   "url": "https://openalex.org/A5045621149",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5045621149), not verified."
  },
  {
   "id": "firat-guder",
   "name": "Firat Güder",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "imperial-college-london",
+  "affiliationAsListed": "Imperial College London",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18116,13 +19668,21 @@
     "source": "https://www.sensor-systems.conferences.nature.com/confirmed-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5029354492",
+   "url": "https://openalex.org/A5029354492",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5029354492), not verified."
  },
  {
   "id": "shana-kelley",
   "name": "Shana Kelley",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "northwestern-university",
+  "affiliationAsListed": "Northwestern University",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18133,7 +19693,15 @@
     "source": "https://www.sensor-systems.conferences.nature.com/confirmed-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5023006306",
+   "url": "https://openalex.org/A5023006306",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5023006306), not verified."
  },
  {
   "id": "jayoung-kim",
@@ -18155,8 +19723,8 @@
  {
   "id": "kanyi-pu",
   "name": "Kanyi Pu",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "nanyang-technological-university",
+  "affiliationAsListed": "Nanyang Technological University",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18167,13 +19735,21 @@
     "source": "https://www.sensor-systems.conferences.nature.com/confirmed-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5037300250",
+   "url": "https://openalex.org/A5037300250",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5037300250), not verified."
  },
  {
   "id": "bryon-wright",
   "name": "Bryon Wright",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-auckland",
+  "affiliationAsListed": "University of Auckland",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18184,13 +19760,21 @@
     "source": "https://www.sensor-systems.conferences.nature.com/confirmed-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5111164803",
+   "url": "https://openalex.org/A5111164803",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5111164803), not verified."
  },
  {
   "id": "xi-xie",
   "name": "Xi Xie",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "sun-yat-sen-university",
+  "affiliationAsListed": "Sun Yat-sen University",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18201,13 +19785,21 @@
     "source": "https://www.sensor-systems.conferences.nature.com/confirmed-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5035424523",
+   "url": "https://openalex.org/A5035424523",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5035424523), not verified."
  },
  {
   "id": "theodore-goodson",
   "name": "Theodore Goodson",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-michigan",
+  "affiliationAsListed": "University of Michigan",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18218,13 +19810,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5062998654",
+   "url": "https://openalex.org/A5062998654",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5062998654), not verified."
  },
  {
   "id": "kazunori-ikebukuro",
   "name": "Kazunori Ikebukuro",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "tokyo-university-of-agriculture-and-technology",
+  "affiliationAsListed": "Tokyo University of Agriculture and Technology",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18235,13 +19835,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5091090279",
+   "url": "https://openalex.org/A5091090279",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5091090279), not verified."
  },
  {
   "id": "amy-shen",
   "name": "Amy Shen",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "oist",
+  "affiliationAsListed": "Okinawa Institute of Science and Technol",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18252,13 +19860,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5033494285",
+   "url": "https://openalex.org/A5033494285",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5033494285), not verified."
  },
  {
   "id": "yi-lun-ying",
   "name": "Yi-Lun Ying",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "nanjing-university",
+  "affiliationAsListed": "Nanjing University",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18269,13 +19885,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5079672191",
+   "url": "https://openalex.org/A5079672191",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5079672191), not verified."
  },
  {
   "id": "koji-sode",
   "name": "Koji Sode",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-north-carolina-at-chapel-hill",
+  "affiliationAsListed": "University of North Carolina at Chapel Hill",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18286,13 +19910,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5029088690",
+   "url": "https://openalex.org/A5029088690",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5029088690), not verified."
  },
  {
   "id": "antje-baeumner",
   "name": "Antje Baeumner",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-regensburg",
+  "affiliationAsListed": "University of Regensburg",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18303,13 +19935,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5083818808",
+   "url": "https://openalex.org/A5083818808",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5083818808), not verified."
  },
  {
   "id": "frances-ligler",
   "name": "Frances Ligler",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "university-of-north-carolina-at-chapel-hill",
+  "affiliationAsListed": "University of North Carolina at Chapel Hill",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18320,13 +19960,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5054629368",
+   "url": "https://openalex.org/A5054629368",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5054629368), not verified."
  },
  {
   "id": "man-bock-gu",
   "name": "Man Bock Gu",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "korea-university",
+  "affiliationAsListed": "Korea University",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18337,13 +19985,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5059859159",
+   "url": "https://openalex.org/A5059859159",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5059859159), not verified."
  },
  {
   "id": "arben-merkoci",
   "name": "Arben Merkoçi",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "icn2",
+  "affiliationAsListed": "Institut Català de Nanociència i Nanotec",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18354,13 +20010,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5057438542",
+   "url": "https://openalex.org/A5057438542",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5057438542), not verified."
  },
  {
   "id": "shelley-minteer",
   "name": "Shelley Minteer",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "missouri-university-of-science-and-technology",
+  "affiliationAsListed": "Missouri University of Science and Technology",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18371,13 +20035,21 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5060498869",
+   "url": "https://openalex.org/A5060498869",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5060498869), not verified."
  },
  {
   "id": "xian-en-zhang",
   "name": "Xian-En Zhang",
-  "institution": null,
-  "affiliationAsListed": null,
+  "institution": "chinese-academy-of-sciences",
+  "affiliationAsListed": "Chinese Academy of Sciences",
   "stats": null,
   "events": [],
   "announced2027": [
@@ -18388,6 +20060,14 @@
     "source": "https://www.elsevier.com/events/conferences/all/anniversary-world-congress-on-biosensors/committee-and-speakers"
    }
   ],
-  "source": "BiotroNiS database v2 (preliminary), 2027 announcements"
+  "source": "BiotroNiS database v2 (preliminary), 2027 announcements",
+  "affiliationStatus": "looked-up-unverified",
+  "affiliationSource": {
+   "type": "OpenAlex",
+   "authorId": "A5065279811",
+   "url": "https://openalex.org/A5065279811",
+   "date": "2026-11-30"
+  },
+  "notes": "Affiliation looked up via OpenAlex (author A5065279811), not verified."
  }
 ]
