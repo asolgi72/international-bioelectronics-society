@@ -180,3 +180,4 @@ body.map-page{height:100vh;display:flex;flex-direction:column;overflow:hidden}
 }
 @media(max-width:520px){.brand span{display:none}}
 .base-tiles{filter:grayscale(.85) contrast(.9) brightness(1.04)}
+@media(max-width:720px){.site-header .wrap{gap:10px}.nav{overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;min-width:0}.nav a{white-space:nowrap;padding:6px 9px;font-size:.86rem}}

@@ -66,3 +66,10 @@ The original 663 people come from `BiotroNiS_Global_Bioelectronics_Network_Datab
 coverage of conferences is incomplete, and 350+ people have no affiliation in the source. Institution coordinates were assigned
 at campus/city level; entries marked "approximate" need checking. `tools/import_xlsx.py` was the one-time import script
 (re-running it overwrites manual additions).
+
+## Services & Financial Strategy module
+
+- `strategy.html` + `assets/strategy.js`: internal workspace (decision center, service catalogue, membership, finances, benchmarking, roadmap). Edits are kept in the browser's localStorage; use *Data → Export* to save them as JSON/CSV.
+- `services.html` + `assets/services.js`: read-only, presentable view of the proposed offer.
+- `data/strategy.json`: default data. To make shared edits permanent, export the JSON and replace this file (keep `"version": 1`, or bump it to reset everyone's local edits).
+- All money figures are computed from inputs; projections are illustrative and exclude taxes.

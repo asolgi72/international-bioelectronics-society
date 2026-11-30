@@ -1,0 +1,1645 @@
+{
+ "version": 1,
+ "updated": "2026-11-30",
+ "valueProposition": "Connecting bioelectronics research, industry and medicine to accelerate scientific discovery, collaboration and translation.",
+ "categories": [
+  {
+   "id": "Connect",
+   "desc": "International networking, member directory, expert introductions, thematic working groups"
+  },
+  {
+   "id": "Convene",
+   "desc": "Congresses, workshops, webinars, technology demonstrations, industry roundtables"
+  },
+  {
+   "id": "Collaborate",
+   "desc": "Research matchmaking, consortium formation, grant-opportunity exchange"
+  },
+  {
+   "id": "Educate",
+   "desc": "Summer schools, professional training, mentoring, early-career development"
+  },
+  {
+   "id": "Promote",
+   "desc": "Member visibility, research showcases, job board, scientific awards and communication"
+  },
+  {
+   "id": "Translate",
+   "desc": "Industry–academia partnerships, clinical needs, startup development, technology transfer"
+  }
+ ],
+ "services": [
+  {
+   "id": "member-directory",
+   "category": "Connect",
+   "name": "Member directory",
+   "description": "Searchable international directory of members, their institutions and expertise, built on the existing network map.",
+   "audience": [
+    "Researchers",
+    "Students",
+    "Institutions",
+    "Startups",
+    "Industry",
+    "Clinicians"
+   ],
+   "inclusion": "Included",
+   "priceText": "Included",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Website/CRM, part of coordinator time",
+   "priority": "High",
+   "phase": "2027 H2",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Membership & digital",
+   "kpi": "Share of members with a complete profile",
+   "notes": "Needs GDPR-compliant consent; current map data is preliminary and unverified.",
+   "feeds": null,
+   "coveredBy": "it"
+  },
+  {
+   "id": "expert-introductions",
+   "category": "Connect",
+   "name": "Expert introductions",
+   "description": "Office-brokered introductions between members and relevant experts across academia, clinics and industry.",
+   "audience": [
+    "Researchers",
+    "Startups",
+    "Industry",
+    "Clinicians"
+   ],
+   "inclusion": "Included",
+   "priceText": "Basic service included",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Coordinator time",
+   "priority": "Medium",
+   "phase": "2027 H2",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Executive Office",
+   "kpi": "Introductions made per quarter",
+   "notes": "Define a fair-use limit for the basic service.",
+   "feeds": null,
+   "coveredBy": "personnel"
+  },
+  {
+   "id": "working-groups",
+   "category": "Connect",
+   "name": "Thematic working groups",
+   "description": "Member-led groups on topics such as implantables, organic bioelectronics, neurotechnology and regulation.",
+   "audience": [
+    "Researchers",
+    "Students",
+    "Industry",
+    "Clinicians"
+   ],
+   "inclusion": "Included",
+   "priceText": "Included",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Volunteer chairs, online meeting tools",
+   "priority": "High",
+   "phase": "2027 H2",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Scientific programme",
+   "kpi": "Active working groups; meetings per year",
+   "notes": "Depends on committed chairs.",
+   "feeds": null,
+   "coveredBy": "science"
+  },
+  {
+   "id": "webinars",
+   "category": "Convene",
+   "name": "Scientific webinars",
+   "description": "Regular online seminar series with leading speakers and early-career talks.",
+   "audience": [
+    "Researchers",
+    "Students",
+    "Industry",
+    "Clinicians"
+   ],
+   "inclusion": "Discounted",
+   "priceText": "Free for members; €15–30 for non-members",
+   "priceRange": [
+    15,
+    30
+   ],
+   "priceUnit": "per non-member registration",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Webinar platform, moderator",
+   "priority": "High",
+   "phase": "2027 H2",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Scientific programme",
+   "kpi": "Webinars per year; average attendance",
+   "notes": "Revenue from non-members is likely small; main value is visibility.",
+   "feeds": "workshops",
+   "coveredBy": "science"
+  },
+  {
+   "id": "congress-discount",
+   "category": "Convene",
+   "name": "Congress registration discount",
+   "description": "Reduced registration for members at the society congress and partner events.",
+   "audience": [
+    "Researchers",
+    "Students",
+    "Industry",
+    "Clinicians"
+   ],
+   "inclusion": "Discounted",
+   "priceText": "€50–100 member discount",
+   "priceRange": [
+    50,
+    100
+   ],
+   "priceUnit": "discount per member registration",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Event organiser agreement",
+   "priority": "High",
+   "phase": "2028",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Events",
+   "kpi": "Member share of congress registrations",
+   "notes": "Modelled in the event P&L, not in operating income.",
+   "feeds": "event",
+   "coveredBy": null
+  },
+  {
+   "id": "technical-workshops",
+   "category": "Convene",
+   "name": "Technical workshops",
+   "description": "Hands-on workshops on fabrication, characterisation, data analysis and regulatory topics.",
+   "audience": [
+    "Researchers",
+    "Students",
+    "Startups",
+    "Industry"
+   ],
+   "inclusion": "Paid separately",
+   "priceText": "€100–300 per participant",
+   "priceRange": [
+    100,
+    300
+   ],
+   "priceUnit": "per participant",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Lab access, trainers, coordinator time",
+   "priority": "Medium",
+   "phase": "2028",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Academy",
+   "kpi": "Workshops held; participant satisfaction",
+   "notes": "Partner labs needed; check VAT treatment of training income.",
+   "feeds": "workshops",
+   "coveredBy": null
+  },
+  {
+   "id": "summer-school",
+   "category": "Educate",
+   "name": "Summer school",
+   "description": "Annual residential school for PhD students and postdocs.",
+   "audience": [
+    "Students",
+    "Researchers"
+   ],
+   "inclusion": "Paid separately",
+   "priceText": "€250–600 per participant",
+   "priceRange": [
+    250,
+    600
+   ],
+   "priceUnit": "per participant",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Venue, lecturers, travel grants",
+   "priority": "Medium",
+   "phase": "2028",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Academy",
+   "kpi": "Participants; share from outside Germany",
+   "notes": "Usually needs grant or sponsor support to break even.",
+   "feeds": "workshops",
+   "coveredBy": null
+  },
+  {
+   "id": "consortium-matchmaking",
+   "category": "Collaborate",
+   "name": "Consortium matchmaking",
+   "description": "Matching members for joint grant applications, including Horizon Europe calls.",
+   "audience": [
+    "Researchers",
+    "Institutions",
+    "Startups",
+    "Industry"
+   ],
+   "inclusion": "Included",
+   "priceText": "Basic included; specialist projects priced separately",
+   "priceRange": null,
+   "priceUnit": "per project",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Coordinator time, call monitoring",
+   "priority": "High",
+   "phase": "2027 H2",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Executive Office",
+   "kpi": "Consortia formed; proposals submitted",
+   "notes": "Specialist proposal support may be better offered through partners.",
+   "feeds": null,
+   "coveredBy": "personnel"
+  },
+  {
+   "id": "grant-exchange",
+   "category": "Collaborate",
+   "name": "Grant-opportunity exchange",
+   "description": "Curated digest of funding calls relevant to bioelectronics.",
+   "audience": [
+    "Researchers",
+    "Students",
+    "Startups"
+   ],
+   "inclusion": "Included",
+   "priceText": "Included",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Coordinator time",
+   "priority": "Medium",
+   "phase": "2027 H2",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Executive Office",
+   "kpi": "Newsletter open rate",
+   "notes": "",
+   "feeds": null,
+   "coveredBy": "comms"
+  },
+  {
+   "id": "research-showcase",
+   "category": "Promote",
+   "name": "Member research showcase",
+   "description": "Highlighting member papers, labs and achievements on the website and social channels.",
+   "audience": [
+    "Researchers",
+    "Students",
+    "Institutions"
+   ],
+   "inclusion": "Included",
+   "priceText": "Included",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Communication budget",
+   "priority": "Medium",
+   "phase": "2027 H2",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Communication",
+   "kpi": "Showcases published per month",
+   "notes": "",
+   "feeds": null,
+   "coveredBy": "comms"
+  },
+  {
+   "id": "job-ads",
+   "category": "Promote",
+   "name": "Commercial job advertisements",
+   "description": "Paid job postings for companies; academic postings may stay free.",
+   "audience": [
+    "Industry",
+    "Startups",
+    "Institutions"
+   ],
+   "inclusion": "Paid separately",
+   "priceText": "€100–250 each",
+   "priceRange": [
+    100,
+    250
+   ],
+   "priceUnit": "per advertisement",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Job board on website",
+   "priority": "Low",
+   "phase": "2028",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Membership & digital",
+   "kpi": "Paid ads per year",
+   "notes": "Commercial income: check VAT and tax treatment.",
+   "feeds": "jobs",
+   "coveredBy": null
+  },
+  {
+   "id": "industry-roundtables",
+   "category": "Translate",
+   "name": "Industry roundtable packages",
+   "description": "Closed-door sessions linking companies with academic groups and clinicians on specific challenges.",
+   "audience": [
+    "Industry",
+    "Startups",
+    "Clinicians"
+   ],
+   "inclusion": "Paid separately",
+   "priceText": "€500–2,000 per package",
+   "priceRange": [
+    500,
+    2000
+   ],
+   "priceUnit": "per package",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Industry liaison, venue",
+   "priority": "Medium",
+   "phase": "2028",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Industry relations",
+   "kpi": "Packages sold; follow-up collaborations",
+   "notes": "Commercial service income; separate from sponsorship.",
+   "feeds": "commercial",
+   "coveredBy": null
+  },
+  {
+   "id": "exhibition-booths",
+   "category": "Convene",
+   "name": "Congress exhibition booths",
+   "description": "Exhibition space for companies at the society congress.",
+   "audience": [
+    "Industry",
+    "Startups"
+   ],
+   "inclusion": "Paid separately",
+   "priceText": "€800–2,500 per booth",
+   "priceRange": [
+    800,
+    2500
+   ],
+   "priceUnit": "per booth",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Event organiser",
+   "priority": "Medium",
+   "phase": "2028",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Events",
+   "kpi": "Booths sold",
+   "notes": "Modelled in the event P&L.",
+   "feeds": "event",
+   "coveredBy": null
+  },
+  {
+   "id": "conference-sponsorship",
+   "category": "Convene",
+   "name": "Conference sponsorship",
+   "description": "Sponsorship packages for the congress and symposia.",
+   "audience": [
+    "Industry",
+    "Institutions"
+   ],
+   "inclusion": "Paid separately",
+   "priceText": "€2,000–10,000+ per package",
+   "priceRange": [
+    2000,
+    10000
+   ],
+   "priceUnit": "per package",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Sponsorship lead",
+   "priority": "Medium",
+   "phase": "2028",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Events",
+   "kpi": "Sponsorship secured per event",
+   "notes": "Sponsorship can be taxable; modelled in the event P&L.",
+   "feeds": "event",
+   "coveredBy": null
+  },
+  {
+   "id": "career-mentoring",
+   "category": "Educate",
+   "name": "Career mentoring",
+   "description": "Mentoring programme pairing early-career members with senior researchers and industry professionals.",
+   "audience": [
+    "Students",
+    "Researchers"
+   ],
+   "inclusion": "Included",
+   "priceText": "Included or sponsor-supported",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Volunteer mentors, coordinator time",
+   "priority": "High",
+   "phase": "2027 H2",
+   "status": "Proposed",
+   "label": "Proposed IBS service",
+   "workstream": "Early-career community",
+   "kpi": "Mentoring pairs; retention",
+   "notes": "Could be sponsor-supported later.",
+   "feeds": null,
+   "coveredBy": "awards"
+  },
+  {
+   "id": "research-awards",
+   "category": "Promote",
+   "name": "Research awards",
+   "description": "Society awards for early-career and outstanding research, presented at the congress.",
+   "audience": [
+    "Researchers",
+    "Students"
+   ],
+   "inclusion": "Included",
+   "priceText": "Sponsor-funded",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Award committee, sponsor funding",
+   "priority": "Low",
+   "phase": "Long-term",
+   "status": "Proposed",
+   "label": "Future opportunity",
+   "workstream": "Scientific programme",
+   "kpi": "Nominations per award",
+   "notes": "Only once sponsors commit; restricted funds.",
+   "feeds": null,
+   "coveredBy": "awards"
+  },
+  {
+   "id": "clinical-needs",
+   "category": "Translate",
+   "name": "Clinical needs programme",
+   "description": "Structured exchange where clinicians present unmet needs to engineers and companies.",
+   "audience": [
+    "Clinicians",
+    "Researchers",
+    "Industry",
+    "Startups"
+   ],
+   "inclusion": "Included",
+   "priceText": "Included (format to be defined)",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Clinical partners",
+   "priority": "Medium",
+   "phase": "Long-term",
+   "status": "Proposed",
+   "label": "Future opportunity",
+   "workstream": "Industry relations",
+   "kpi": "Needs presented; projects started",
+   "notes": "Future opportunity, not yet scoped.",
+   "feeds": null,
+   "coveredBy": "science"
+  },
+  {
+   "id": "startup-support",
+   "category": "Translate",
+   "name": "Startup and technology-transfer support",
+   "description": "Connecting member startups with investors, transfer offices and industry partners.",
+   "audience": [
+    "Startups",
+    "Researchers",
+    "Industry"
+   ],
+   "inclusion": "Discounted",
+   "priceText": "To be defined",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "Partners such as transfer offices",
+   "priority": "Low",
+   "phase": "Long-term",
+   "status": "Proposed",
+   "label": "Future opportunity",
+   "workstream": "Industry relations",
+   "kpi": "Startups supported",
+   "notes": "Could build on existing regional support providers.",
+   "feeds": null,
+   "coveredBy": "personnel"
+  },
+  {
+   "id": "biotronis-academy",
+   "category": "Educate",
+   "name": "BiotroniS Academy trainings",
+   "description": "Existing online trainings and academy series run by the BiotroniS network in Saxony (e.g. intellectual-property series, organic and printed electronics).",
+   "audience": [
+    "Researchers",
+    "Students",
+    "Startups"
+   ],
+   "inclusion": "Included",
+   "priceText": "Run by BiotroniS",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "BiotroniS network",
+   "priority": "Medium",
+   "phase": "2027 H1",
+   "status": "Active",
+   "label": "Existing BiotroniS capability",
+   "workstream": "BiotroniS (partner)",
+   "kpi": "Joint sessions offered to IBS members",
+   "notes": "A BiotroniS offering, not an IBS service. Possible cooperation for members. Source: biotronis.de",
+   "feeds": null,
+   "coveredBy": null
+  },
+  {
+   "id": "biotronis-network",
+   "category": "Connect",
+   "name": "BiotroniS network in Saxony",
+   "description": "Existing regional network of TU Dresden, IPF Dresden and ZAFT partners in bioelectronic materials and systems.",
+   "audience": [
+    "Researchers",
+    "Institutions",
+    "Industry"
+   ],
+   "inclusion": "Included",
+   "priceText": "Run by BiotroniS",
+   "priceRange": null,
+   "priceUnit": "",
+   "scenarioPrice": null,
+   "deliveryCost": 0,
+   "demand": 0,
+   "personnel": "BiotroniS network",
+   "priority": "High",
+   "phase": "2027 H1",
+   "status": "Active",
+   "label": "Existing BiotroniS capability",
+   "workstream": "BiotroniS (partner)",
+   "kpi": "Founding partners engaged",
+   "notes": "BiotroniS initiates IBS but does not own it. Source: biotronis.de",
+   "feeds": null,
+   "coveredBy": null
+  }
+ ],
+ "tiers": [
+  {
+   "id": "student",
+   "name": "Student / PhD",
+   "fee": 30,
+   "plus": false,
+   "desc": "Early-career scientists"
+  },
+  {
+   "id": "individual",
+   "name": "Academic / Individual",
+   "fee": 90,
+   "plus": false,
+   "desc": "Researchers, clinicians and professionals"
+  },
+  {
+   "id": "startup",
+   "name": "Startup",
+   "fee": 350,
+   "plus": false,
+   "desc": "Young companies"
+  },
+  {
+   "id": "institutional",
+   "name": "Institutional",
+   "fee": 750,
+   "plus": false,
+   "desc": "Universities, institutes and hospitals"
+  },
+  {
+   "id": "corporate",
+   "name": "Corporate",
+   "fee": 2000,
+   "plus": false,
+   "desc": "Established companies"
+  },
+  {
+   "id": "strategic",
+   "name": "Strategic Partner",
+   "fee": 5000,
+   "plus": true,
+   "desc": "Long-term partners"
+  }
+ ],
+ "feeMultiplier": 1.0,
+ "benefits": [
+  {
+   "group": "Scientific membership & governance rights",
+   "name": "Vote in the General Assembly",
+   "states": {
+    "student": "Included",
+    "individual": "Included",
+    "startup": "Not available",
+    "institutional": "Not available",
+    "corporate": "Not available",
+    "strategic": "Not available"
+   }
+  },
+  {
+   "group": "Scientific membership & governance rights",
+   "name": "Stand for election to society bodies",
+   "states": {
+    "student": "Included",
+    "individual": "Included",
+    "startup": "Not available",
+    "institutional": "Not available",
+    "corporate": "Not available",
+    "strategic": "Not available"
+   }
+  },
+  {
+   "group": "Scientific membership & governance rights",
+   "name": "Listing in the member directory",
+   "states": {
+    "student": "Included",
+    "individual": "Included",
+    "startup": "Included",
+    "institutional": "Included",
+    "corporate": "Included",
+    "strategic": "Included"
+   }
+  },
+  {
+   "group": "Scientific membership & governance rights",
+   "name": "Join thematic working groups",
+   "states": {
+    "student": "Included",
+    "individual": "Included",
+    "startup": "Included",
+    "institutional": "Included",
+    "corporate": "Included",
+    "strategic": "Included"
+   }
+  },
+  {
+   "group": "Scientific membership & governance rights",
+   "name": "Scientific webinars",
+   "states": {
+    "student": "Included",
+    "individual": "Included",
+    "startup": "Included",
+    "institutional": "Included",
+    "corporate": "Included",
+    "strategic": "Included"
+   }
+  },
+  {
+   "group": "Scientific membership & governance rights",
+   "name": "Congress registration discount",
+   "states": {
+    "student": "Discounted",
+    "individual": "Discounted",
+    "startup": "Discounted",
+    "institutional": "Discounted",
+    "corporate": "Discounted",
+    "strategic": "Discounted"
+   }
+  },
+  {
+   "group": "Scientific membership & governance rights",
+   "name": "Career mentoring",
+   "states": {
+    "student": "Planned",
+    "individual": "Planned",
+    "startup": "Not available",
+    "institutional": "Not available",
+    "corporate": "Not available",
+    "strategic": "Not available"
+   }
+  },
+  {
+   "group": "Scientific membership & governance rights",
+   "name": "Nominate for and receive awards",
+   "states": {
+    "student": "Planned",
+    "individual": "Planned",
+    "startup": "Not available",
+    "institutional": "Not available",
+    "corporate": "Not available",
+    "strategic": "Not available"
+   }
+  },
+  {
+   "group": "Scientific membership & governance rights",
+   "name": "Workshops and summer school",
+   "states": {
+    "student": "Discounted",
+    "individual": "Discounted",
+    "startup": "Discounted",
+    "institutional": "Discounted",
+    "corporate": "Discounted",
+    "strategic": "Discounted"
+   }
+  },
+  {
+   "group": "Commercial partnership privileges",
+   "name": "Logo visibility on website",
+   "states": {
+    "student": "Not available",
+    "individual": "Not available",
+    "startup": "Included",
+    "institutional": "Included",
+    "corporate": "Included",
+    "strategic": "Included"
+   }
+  },
+  {
+   "group": "Commercial partnership privileges",
+   "name": "Job advertisements",
+   "states": {
+    "student": "Not available",
+    "individual": "Not available",
+    "startup": "Optional paid add-on",
+    "institutional": "Included",
+    "corporate": "Discounted",
+    "strategic": "Included"
+   }
+  },
+  {
+   "group": "Commercial partnership privileges",
+   "name": "Industry roundtable participation",
+   "states": {
+    "student": "Not available",
+    "individual": "Not available",
+    "startup": "Optional paid add-on",
+    "institutional": "Optional paid add-on",
+    "corporate": "Discounted",
+    "strategic": "Included"
+   }
+  },
+  {
+   "group": "Commercial partnership privileges",
+   "name": "Exhibition booth at congress",
+   "states": {
+    "student": "Not available",
+    "individual": "Not available",
+    "startup": "Optional paid add-on",
+    "institutional": "Optional paid add-on",
+    "corporate": "Discounted",
+    "strategic": "Discounted"
+   }
+  },
+  {
+   "group": "Commercial partnership privileges",
+   "name": "Named sponsorship opportunities",
+   "states": {
+    "student": "Not available",
+    "individual": "Not available",
+    "startup": "Not available",
+    "institutional": "Optional paid add-on",
+    "corporate": "Optional paid add-on",
+    "strategic": "Included"
+   }
+  },
+  {
+   "group": "Commercial partnership privileges",
+   "name": "Registrations included with membership",
+   "states": {
+    "student": "Not available",
+    "individual": "Not available",
+    "startup": "Not available",
+    "institutional": "Planned",
+    "corporate": "Planned",
+    "strategic": "Planned"
+   }
+  }
+ ],
+ "revenueLines": [
+  {
+   "id": "donations",
+   "name": "Donations",
+   "stream": "Donation",
+   "amount": 0
+  },
+  {
+   "id": "sponsorship",
+   "name": "Sponsorship (outside events)",
+   "stream": "Sponsorship",
+   "amount": 0
+  },
+  {
+   "id": "workshops",
+   "name": "Workshops and training",
+   "stream": "Commercial service",
+   "amount": 0,
+   "fromCatalogue": true
+  },
+  {
+   "id": "jobs",
+   "name": "Job advertisements",
+   "stream": "Commercial service",
+   "amount": 0,
+   "fromCatalogue": true
+  },
+  {
+   "id": "commercial",
+   "name": "Industry services (roundtables)",
+   "stream": "Commercial service",
+   "amount": 0,
+   "fromCatalogue": true
+  },
+  {
+   "id": "grants",
+   "name": "Grants and project funding",
+   "stream": "Grant (restricted)",
+   "amount": 0,
+   "restricted": true
+  }
+ ],
+ "expenseLines": [
+  {
+   "id": "personnel",
+   "name": "Personnel and coordination",
+   "amount": 25000
+  },
+  {
+   "id": "admin",
+   "name": "Administration",
+   "amount": 0
+  },
+  {
+   "id": "it",
+   "name": "IT / CRM / website",
+   "amount": 5000
+  },
+  {
+   "id": "legal",
+   "name": "Legal and accounting",
+   "amount": 4000
+  },
+  {
+   "id": "science",
+   "name": "Scientific activities (webinars, working groups)",
+   "amount": 3000
+  },
+  {
+   "id": "comms",
+   "name": "Communication",
+   "amount": 3000
+  },
+  {
+   "id": "training",
+   "name": "Training delivery",
+   "amount": 0,
+   "fromCatalogue": true
+  },
+  {
+   "id": "awards",
+   "name": "Awards and support programmes (early-career)",
+   "amount": 4000
+  },
+  {
+   "id": "contingency",
+   "name": "Contingency",
+   "amount": 5000
+  }
+ ],
+ "scenarios": [
+  {
+   "name": "Conservative",
+   "desc": "Slow uptake, no strategic partner yet",
+   "units": {
+    "student": 35,
+    "individual": 70,
+    "startup": 6,
+    "institutional": 6,
+    "corporate": 4,
+    "strategic": 0
+   },
+   "volume": 1.0,
+   "memberGrowth": 5,
+   "costGrowth": 5,
+   "otherGrowth": 0,
+   "revenue": {
+    "donations": 0,
+    "sponsorship": 0,
+    "workshops": 0,
+    "jobs": 0,
+    "commercial": 0,
+    "grants": 0
+   },
+   "expenses": {
+    "personnel": 25000,
+    "admin": 0,
+    "it": 5000,
+    "legal": 4000,
+    "science": 3000,
+    "comms": 3000,
+    "training": 0,
+    "awards": 4000,
+    "contingency": 5000
+   },
+   "restrictedSpend": 0,
+   "openingCash": 0
+  },
+  {
+   "name": "Base",
+   "desc": "Defaults from the founding brief",
+   "units": {
+    "student": 60,
+    "individual": 120,
+    "startup": 12,
+    "institutional": 12,
+    "corporate": 8,
+    "strategic": 1
+   },
+   "volume": 1.0,
+   "memberGrowth": 15,
+   "costGrowth": 5,
+   "otherGrowth": 0,
+   "revenue": {
+    "donations": 0,
+    "sponsorship": 0,
+    "workshops": 0,
+    "jobs": 0,
+    "commercial": 0,
+    "grants": 0
+   },
+   "expenses": {
+    "personnel": 25000,
+    "admin": 0,
+    "it": 5000,
+    "legal": 4000,
+    "science": 3000,
+    "comms": 3000,
+    "training": 0,
+    "awards": 4000,
+    "contingency": 5000
+   },
+   "restrictedSpend": 0,
+   "openingCash": 0
+  },
+  {
+   "name": "Growth",
+   "desc": "Strong launch after the 2027 symposium",
+   "units": {
+    "student": 100,
+    "individual": 200,
+    "startup": 20,
+    "institutional": 20,
+    "corporate": 12,
+    "strategic": 2
+   },
+   "volume": 1.0,
+   "memberGrowth": 30,
+   "costGrowth": 10,
+   "otherGrowth": 0,
+   "revenue": {
+    "donations": 0,
+    "sponsorship": 0,
+    "workshops": 0,
+    "jobs": 0,
+    "commercial": 0,
+    "grants": 0
+   },
+   "expenses": {
+    "personnel": 25000,
+    "admin": 0,
+    "it": 5000,
+    "legal": 4000,
+    "science": 3000,
+    "comms": 3000,
+    "training": 0,
+    "awards": 4000,
+    "contingency": 5000
+   },
+   "restrictedSpend": 0,
+   "openingCash": 0
+  }
+ ],
+ "activeScenario": 1,
+ "event": {
+  "name": "Society congress (illustrative)",
+  "attendees": {
+   "member": 0,
+   "nonmember": 0,
+   "student": 0
+  },
+  "fees": {
+   "nonmember": 650,
+   "student": 300
+  },
+  "memberDiscount": 75,
+  "booths": 0,
+  "boothPrice": 1500,
+  "sponsorship": 0,
+  "perHead": 180,
+  "fixed": 0,
+  "speakers": 0,
+  "staff": 0,
+  "contingencyPct": 10,
+  "include": false
+ },
+ "eventExample": {
+  "attendees": {
+   "member": 120,
+   "nonmember": 100,
+   "student": 80
+  },
+  "booths": 8,
+  "sponsorship": 15000,
+  "fixed": 45000,
+  "speakers": 20000,
+  "staff": 25000
+ },
+ "roadmap": [
+  {
+   "id": "t1",
+   "phase": "Phase 1 · until May 2027",
+   "name": "Legal founding and governance",
+   "start": "2026-12",
+   "end": "2027-04",
+   "owner": "Founding partners + legal counsel",
+   "depends": "",
+   "approval": "Open",
+   "cost": 4000,
+   "milestone": "Statutes agreed; e.V. registration filed",
+   "isMilestone": false
+  },
+  {
+   "id": "t2",
+   "phase": "Phase 1 · until May 2027",
+   "name": "Website and digital identity",
+   "start": "2026-12",
+   "end": "2027-03",
+   "owner": "Executive Office",
+   "depends": "",
+   "approval": "In progress",
+   "cost": 2000,
+   "milestone": "Public website live",
+   "isMilestone": false
+  },
+  {
+   "id": "t3",
+   "phase": "Phase 1 · until May 2027",
+   "name": "Membership-interest system",
+   "start": "2027-02",
+   "end": "2027-04",
+   "owner": "Executive Office",
+   "depends": "Website and digital identity",
+   "approval": "Open",
+   "cost": 500,
+   "milestone": "Interest form live; 100 sign-ups",
+   "isMilestone": false
+  },
+  {
+   "id": "t4",
+   "phase": "Phase 1 · until May 2027",
+   "name": "Service catalogue approval",
+   "start": "2027-01",
+   "end": "2027-03",
+   "owner": "Core team",
+   "depends": "",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "Catalogue approved by core team",
+   "isMilestone": false
+  },
+  {
+   "id": "t5",
+   "phase": "Phase 1 · until May 2027",
+   "name": "Founding-partner engagement",
+   "start": "2026-12",
+   "end": "2027-05",
+   "owner": "Core team",
+   "depends": "",
+   "approval": "In progress",
+   "cost": 0,
+   "milestone": "Founding partners confirmed in writing",
+   "isMilestone": false
+  },
+  {
+   "id": "t6",
+   "phase": "Phase 1 · until May 2027",
+   "name": "Public introduction at the Bioelectronics Symposium",
+   "start": "2027-05",
+   "end": "2027-05",
+   "owner": "Core team",
+   "depends": "Legal founding and governance; Service catalogue approval",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "Society introduced, 19–21 May 2027",
+   "isMilestone": true
+  },
+  {
+   "id": "t7",
+   "phase": "Phase 1 · until May 2027",
+   "name": "Closing-session presentation and interest collection",
+   "start": "2027-05",
+   "end": "2027-05",
+   "owner": "Executive Office",
+   "depends": "Membership-interest system",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "Interest from 150 attendees",
+   "isMilestone": true
+  },
+  {
+   "id": "t8",
+   "phase": "Phase 2 · H2 2027",
+   "name": "Membership launch",
+   "start": "2027-07",
+   "end": "2027-09",
+   "owner": "Executive Office",
+   "depends": "Legal founding and governance",
+   "approval": "Open",
+   "cost": 1000,
+   "milestone": "First 200 paying members",
+   "isMilestone": false
+  },
+  {
+   "id": "t9",
+   "phase": "Phase 2 · H2 2027",
+   "name": "International member directory",
+   "start": "2027-07",
+   "end": "2027-10",
+   "owner": "Executive Office",
+   "depends": "Membership launch",
+   "approval": "Open",
+   "cost": 1500,
+   "milestone": "Directory live with consent-based profiles",
+   "isMilestone": false
+  },
+  {
+   "id": "t10",
+   "phase": "Phase 2 · H2 2027",
+   "name": "Scientific webinars",
+   "start": "2027-09",
+   "end": "2027-12",
+   "owner": "Scientific programme",
+   "depends": "Membership launch",
+   "approval": "Open",
+   "cost": 1500,
+   "milestone": "4 webinars held",
+   "isMilestone": false
+  },
+  {
+   "id": "t11",
+   "phase": "Phase 2 · H2 2027",
+   "name": "Working groups",
+   "start": "2027-09",
+   "end": "2027-12",
+   "owner": "Working-group chairs",
+   "depends": "Membership launch",
+   "approval": "Open",
+   "cost": 500,
+   "milestone": "3 working groups active",
+   "isMilestone": false
+  },
+  {
+   "id": "t12",
+   "phase": "Phase 2 · H2 2027",
+   "name": "Early-career community",
+   "start": "2027-09",
+   "end": "2027-12",
+   "owner": "Early-career representatives",
+   "depends": "Membership launch",
+   "approval": "Open",
+   "cost": 1000,
+   "milestone": "Mentoring pilot with 20 pairs",
+   "isMilestone": false
+  },
+  {
+   "id": "t13",
+   "phase": "Phase 2 · H2 2027",
+   "name": "First member matchmaking activities",
+   "start": "2027-10",
+   "end": "2027-12",
+   "owner": "Executive Office",
+   "depends": "International member directory",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "5 introductions or consortia brokered",
+   "isMilestone": false
+  },
+  {
+   "id": "t14",
+   "phase": "Phase 3 · 2028",
+   "name": "Paid workshops and academy",
+   "start": "2028-01",
+   "end": "2028-12",
+   "owner": "Academy lead",
+   "depends": "",
+   "approval": "Open",
+   "cost": 6000,
+   "milestone": "3 workshops; summer school held",
+   "isMilestone": false
+  },
+  {
+   "id": "t15",
+   "phase": "Phase 3 · 2028",
+   "name": "Corporate partnerships",
+   "start": "2028-01",
+   "end": "2028-12",
+   "owner": "Industry relations",
+   "depends": "Membership launch",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "8 corporate members",
+   "isMilestone": false
+  },
+  {
+   "id": "t16",
+   "phase": "Phase 3 · 2028",
+   "name": "Conference and exhibition programmes",
+   "start": "2028-03",
+   "end": "2028-12",
+   "owner": "Events",
+   "depends": "",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "First congress budget approved",
+   "isMilestone": false
+  },
+  {
+   "id": "t17",
+   "phase": "Phase 3 · 2028",
+   "name": "Sponsorship acquisition",
+   "start": "2028-01",
+   "end": "2028-09",
+   "owner": "Industry relations",
+   "depends": "Conference and exhibition programmes",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "Sponsorship target reached",
+   "isMilestone": false
+  },
+  {
+   "id": "t18",
+   "phase": "Phase 3 · 2028",
+   "name": "Structured industry services",
+   "start": "2028-06",
+   "end": "2028-12",
+   "owner": "Industry relations",
+   "depends": "Corporate partnerships",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "First roundtable packages sold",
+   "isMilestone": false
+  },
+  {
+   "id": "t19",
+   "phase": "Phase 4 · 2029+",
+   "name": "Established international congress",
+   "start": "2029-01",
+   "end": "2029-12",
+   "owner": "Events + Board",
+   "depends": "Conference and exhibition programmes",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "Congress breaks even",
+   "isMilestone": false
+  },
+  {
+   "id": "t20",
+   "phase": "Phase 4 · 2029+",
+   "name": "Regional chapters",
+   "start": "2029-01",
+   "end": "2030-06",
+   "owner": "Board",
+   "depends": "",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "2 chapters founded",
+   "isMilestone": false
+  },
+  {
+   "id": "t21",
+   "phase": "Phase 4 · 2029+",
+   "name": "Scientific awards",
+   "start": "2029-01",
+   "end": "2029-12",
+   "owner": "Award committee",
+   "depends": "Sponsorship acquisition",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "First awards presented",
+   "isMilestone": false
+  },
+  {
+   "id": "t22",
+   "phase": "Phase 4 · 2029+",
+   "name": "Publishing partnerships",
+   "start": "2029-06",
+   "end": "2030-06",
+   "owner": "Board",
+   "depends": "",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "Partnership agreement signed",
+   "isMilestone": false
+  },
+  {
+   "id": "t23",
+   "phase": "Phase 4 · 2029+",
+   "name": "Expanded professional operations",
+   "start": "2029-01",
+   "end": "2030-06",
+   "owner": "Executive Office",
+   "depends": "",
+   "approval": "Open",
+   "cost": 0,
+   "milestone": "Staffing plan funded",
+   "isMilestone": false
+  }
+ ],
+ "decisions": [
+  {
+   "title": "Adopt the six service pillars",
+   "proposed": "Connect, Convene, Collaborate, Educate, Promote, Translate",
+   "rationale": "Covers the full path from research to translation and gives members a clear picture.",
+   "alternatives": "Fewer pillars focused on science only; add a separate Policy pillar",
+   "status": "Open",
+   "owner": "Core team",
+   "notes": ""
+  },
+  {
+   "title": "Membership fee schedule",
+   "proposed": "€30 / €90 / €350 / €750 / €2,000 / €5,000+",
+   "rationale": "Low barrier for scientists; institutional and corporate tiers carry operations.",
+   "alternatives": "Lower academic fee as with EGU (€20); free first year for founding members",
+   "status": "Open",
+   "owner": "Core team",
+   "notes": "Check with German counsel how dues relate to nonprofit status."
+  },
+  {
+   "title": "Services for the H2 2027 launch",
+   "proposed": "Member directory, webinars, working groups, early-career community, matchmaking",
+   "rationale": "Low cost and high visibility; can be run by a small office.",
+   "alternatives": "Launch with the congress first",
+   "status": "Open",
+   "owner": "Core team",
+   "notes": ""
+  },
+  {
+   "title": "Keep event finances separate",
+   "proposed": "Run the congress as its own cost centre with its own P&L",
+   "rationale": "Protects society operations from event risk and keeps sponsorship and tax treatment clear.",
+   "alternatives": "Outsource the congress to a professional organiser on a revenue-share basis",
+   "status": "Open",
+   "owner": "Core team + tax advisor",
+   "notes": ""
+  },
+  {
+   "title": "Fund a part-time coordinator",
+   "proposed": "€25,000 per year for coordination from the start",
+   "rationale": "Services need a reliable contact point; volunteer-only setups rarely last.",
+   "alternatives": "Volunteer-run first year; host-institution secondment",
+   "status": "Open",
+   "owner": "Core team",
+   "notes": ""
+  },
+  {
+   "title": "Separate governance rights from sponsorship",
+   "proposed": "Voting and election rights only for individual scientific members",
+   "rationale": "Keeps the society scientifically independent.",
+   "alternatives": "Non-voting institutional delegates; weighted institutional votes",
+   "status": "Open",
+   "owner": "Core team + legal counsel",
+   "notes": ""
+  },
+  {
+   "title": "Formalise the BiotroniS relationship",
+   "proposed": "BiotroniS as initiating network with a cooperation agreement; IBS legally independent",
+   "rationale": "Makes clear that IBS is an independent e.V. while recognising its origin.",
+   "alternatives": "Informal cooperation only",
+   "status": "Open",
+   "owner": "Core team",
+   "notes": ""
+  }
+ ],
+ "risks": [
+  {
+   "title": "Founding partners and Board commitments not yet confirmed",
+   "kind": "Dependency"
+  },
+  {
+   "title": "e.V. registration and nonprofit status depend on statutes and the tax office",
+   "kind": "Dependency"
+  },
+  {
+   "title": "Coordinator funding is needed before services can launch",
+   "kind": "Dependency"
+  },
+  {
+   "title": "Membership uptake below the break-even level",
+   "kind": "Risk"
+  },
+  {
+   "title": "Event losses spilling into society operations",
+   "kind": "Risk"
+  },
+  {
+   "title": "Commercial income affecting nonprofit tax treatment",
+   "kind": "Risk"
+  },
+  {
+   "title": "Member data quality and GDPR compliance for the directory",
+   "kind": "Risk"
+  }
+ ],
+ "benchmark": {
+  "accessed": "30 Nov 2026",
+  "dimensions": [
+   [
+    "audience",
+    "Target audience"
+   ],
+   [
+    "events",
+    "Scientific events"
+   ],
+   [
+    "networking",
+    "Networking services"
+   ],
+   [
+    "groups",
+    "Working groups"
+   ],
+   [
+    "industry",
+    "Industry services"
+   ],
+   [
+    "education",
+    "Career and education programmes"
+   ],
+   [
+    "visibility",
+    "Member visibility"
+   ],
+   [
+    "partners",
+    "Corporate partnership options"
+   ],
+   [
+    "pricing",
+    "Membership pricing"
+   ],
+   [
+    "model",
+    "Business model"
+   ]
+  ],
+  "orgs": [
+   {
+    "name": "Silicon Saxony",
+    "kind": "Industry cluster association, Saxony",
+    "sources": [
+     "https://silicon-saxony.de/leistungen/"
+    ],
+    "facts": {
+     "audience": "Small, medium and large companies; many services also sold to non-members",
+     "events": "Specialist conferences, network events, shared trade-fair stands, event service",
+     "networking": "Strategic networking; regional and national discourse; cooperation with other regional players",
+     "groups": "Working groups (Arbeitskreise) listed as a core service",
+     "industry": "Funding, research and development projects; internationalisation; lobbying and public relations",
+     "education": "Youth development, career orientation, international skilled workers, job search and recruiting, training and further education",
+     "visibility": "Members promote competencies, news and events via website, social media, NEXT magazine, events and projects",
+     "partners": "Supporter (Förderer) programme linked; no details on the reviewed page",
+     "pricing": "Not stated on the reviewed page",
+     "model": "Member association; services also sold to non-members (membership presented as more cost-effective)"
+    }
+   },
+   {
+    "name": "Life Science Nord",
+    "kind": "Life-science cluster (e.V.), Hamburg and Schleswig-Holstein",
+    "sources": [
+     "https://www.lifesciencenord.de/en/members/membership.html"
+    ],
+    "facts": {
+     "audience": "Companies, research facilities and institutions in biotech, pharma, medtech and digital health; about 300 member organisations (as stated)",
+     "events": "Free access to LSN events; discounts on partner events, seminars and congresses; Platinum members can host an LSN event",
+     "networking": "Contacts across science, business and politics; regional and international partner clusters; investor network",
+     "groups": "Participation in LSN working groups",
+     "industry": "Funding advice, Go2Market support (USA, China, Japan), joint trade-fair stands, purchasing consortium (ProcEurope) discounts",
+     "education": "Mentoring network; free job board; industry-specific training courses",
+     "visibility": "Online member directory, co-branding with LSN logo, news page and newsletter; logo placement and editorial coverage for premium tiers",
+     "partners": "Silver, Gold and Platinum premium tiers",
+     "pricing": "Not stated on the reviewed page",
+     "model": "Tiered membership association with partner discounts"
+    }
+   },
+   {
+    "name": "biosaxony e.V.",
+    "kind": "Statewide network for biotech, medtech and healthcare, Saxony",
+    "sources": [
+     "https://www.leap-up.com/biosaxony-membership-benefits"
+    ],
+    "facts": {
+     "audience": "Biotechnology, medical technology and healthcare sector in Saxony",
+     "events": "Networking events and meetups; shared booths at trade fairs and conferences (via leap:up, discounted)",
+     "networking": "Networking events and meetups; New Year's pitch; introductions of new members",
+     "groups": "Not mentioned on the reviewed page",
+     "industry": "Discounts on leap:up GmbH services; lab-supply discounts via ProcEurope",
+     "education": "Discounted academy courses (via leap:up)",
+     "visibility": "Newsletter mentions; New Year's pitch; new-member introductions",
+     "partners": "Not stated on the reviewed page",
+     "pricing": "Not stated on the reviewed page (benefit overview PDF linked)",
+     "model": "Member association; services delivered through leap:up GmbH at member discounts"
+    }
+   },
+   {
+    "name": "leap:up GmbH",
+    "kind": "Service company for medtech, biotech and healthcare (brand that grew out of biosaxony)",
+    "sources": [
+     "https://www.leap-up.com/services"
+    ],
+    "facts": {
+     "audience": "Researchers, founders and companies in medtech, biotech and healthcare worldwide",
+     "events": "Not described as a scientific-event organiser on the reviewed page",
+     "networking": "Ecosystem building and hub development",
+     "groups": "Not applicable (company)",
+     "industry": "Consulting, regulatory affairs, product development, 3D printing, clinical cooperation, investor relations, market research, co-working lab, back-office management",
+     "education": "Academy (training)",
+     "visibility": "Not applicable",
+     "partners": "Not stated on the reviewed page",
+     "pricing": "No prices stated (company, not a membership body)",
+     "model": "Fee-based service company"
+    }
+   },
+   {
+    "name": "European Geosciences Union (EGU)",
+    "kind": "International scientific society (Europe)",
+    "sources": [
+     "https://www.egu.eu/membership/apply/",
+     "https://www.egu.eu/membership/benefits/"
+    ],
+    "facts": {
+     "audience": "Geoscientists worldwide; students and retired scientists at reduced rates",
+     "events": "Annual General Assembly (member registration discount); support for meetings, conference series and training schools including Galileo Conferences",
+     "networking": "22 scientific divisions; reciprocal discounts with AGU, AOGS and JpGU meetings",
+     "groups": "Work in 22 scientific divisions",
+     "industry": "Not described on the reviewed pages",
+     "education": "Travel support (Roland Schlich); training-school support; public engagement grants",
+     "visibility": "Awards and medals (members can nominate); monthly newsletter",
+     "partners": "Not described on the reviewed pages",
+     "pricing": "€20 regular, €10 student, €10 emeritus per year; €500 life membership",
+     "model": "Low-fee scientific membership; large annual General Assembly; open-access journals (10% APC discount for members)"
+    }
+   }
+  ],
+  "ibs": {
+   "audience": "Researchers, students, institutions, startups, industry and clinicians in bioelectronics, internationally",
+   "events": "Webinars from H2 2027; workshops and summer school from 2028; international congress from 2029",
+   "networking": "Member directory, expert introductions, consortium matchmaking",
+   "groups": "Member-led thematic working groups",
+   "industry": "Industry roundtables, exhibition and sponsorship packages, clinical-needs and startup support (later)",
+   "education": "Early-career community, mentoring, workshops, summer school",
+   "visibility": "Member directory, research showcase, job board, awards",
+   "partners": "Corporate and Strategic Partner tiers; sponsorship kept separate from governance rights",
+   "pricing": "€30 / €90 / €350 / €750 / €2,000 / €5,000+ per year (proposed)",
+   "model": "Membership dues fund core operations; events run as a separate P&L; grants treated as restricted funds"
+  },
+  "relevance": {
+   "Silicon Saxony": "Shows how a Saxon association sells services to members and non-members and runs working groups; industry-led rather than scientific.",
+   "Life Science Nord": "Good model for tiered corporate membership (Silver/Gold/Platinum) and practical member discounts.",
+   "biosaxony e.V.": "Close regional peer in Dresden's life-science ecosystem; possible partner for industry services.",
+   "leap:up GmbH": "Example of separating commercial services into a company; a possible delivery partner rather than a competitor.",
+   "European Geosciences Union (EGU)": "Closest model for an international scientific society: low individual fees, a large annual meeting and member-driven divisions."
+  }
+ }
+}

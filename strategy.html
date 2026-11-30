@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services &amp; Financial Strategy · International Bioelectronics Society</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/strategy.css">
+</head>
+<body class="theme-bt" data-page="strategy">
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="/"><img src="/assets/logo.svg" alt=""><span>International Bioelectronics Society<small>IBS · in foundation</small></span></a>
+  <nav class="nav"><a href="/">Home</a><a href="/network.html">Network map</a><a href="/society.html">The Society</a><a href="/services.html">Services</a><a href="/strategy.html" class="active">Strategy</a></nav>
+  <span class="draft-pill">Internal draft</span>
+</div></header>
+
+<section class="st-hero">
+  <div class="wrap">
+    <span class="eyebrow">Society Services &amp; Financial Strategy · internal working draft</span>
+    <h1>Services, membership and finances</h1>
+    <p class="vp" id="vp"></p>
+    <p class="notice" style="margin-top:14px"><span>!</span><span><b>Nothing here is final.</b> The society is not yet registered, and its leadership and member offer are still to be confirmed. Services are proposals unless marked approved. BiotroniS is the initiating network, not the legal owner of IBS. Edits are saved in this browser only. Use <i>Data → Export</i> to share them.</span></p>
+  </div>
+</section>
+
+<div class="st-bar no-print"><div class="wrap">
+  <button class="st-tab" data-tab="decisions">Decision Center</button>
+  <button class="st-tab" data-tab="services">Service Catalogue</button>
+  <button class="st-tab" data-tab="membership">Membership</button>
+  <button class="st-tab" data-tab="finance">Finances</button>
+  <button class="st-tab" data-tab="benchmark">Benchmarking</button>
+  <button class="st-tab" data-tab="roadmap">Roadmap</button>
+  <div class="st-tools">
+    <span class="saved" id="saved"></span>
+    <button class="sbtn" id="btn-present">▶ Present</button>
+    <button class="sbtn" id="btn-print">Print summary</button>
+    <div class="menu" id="menu"><button class="sbtn" id="btn-menu">Data ▾</button>
+      <div class="menu-pop">
+        <button data-act="export-json">Export everything (JSON)</button>
+        <button data-act="export-services">Export service catalogue (CSV)</button>
+        <button data-act="export-finance">Export financial assumptions (CSV)</button>
+        <hr>
+        <label>Import JSON…<input type="file" id="import" accept=".json,application/json" hidden></label>
+        <hr>
+        <button data-act="reset" class="danger" id="btn-reset">Reset to default data</button>
+      </div>
+    </div>
+  </div>
+</div></div>
+
+<main>
+  <section class="st-section" id="tab-decisions" hidden><div class="wrap" id="decisions"></div></section>
+  <section class="st-section" id="tab-services" hidden><div class="wrap" id="services"></div></section>
+  <section class="st-section" id="tab-membership" hidden><div class="wrap" id="membership"></div></section>
+  <section class="st-section" id="tab-finance" hidden><div class="wrap" id="finance"></div></section>
+  <section class="st-section" id="tab-benchmark" hidden><div class="wrap" id="benchmark"></div></section>
+  <section class="st-section" id="tab-roadmap" hidden><div class="wrap" id="roadmap"></div></section>
+</main>
+<div class="print-only ps wrap" id="print-summary"></div>
+
+<div id="present" role="dialog" aria-label="Presentation">
+  <div class="pv-top"><img src="/assets/logo.svg" alt=""><b>International Bioelectronics Society</b><span class="lbl lbl-proposed" style="margin-left:8px">Proposal for discussion</span><button class="sbtn" style="margin-left:auto" id="pv-close">Close ✕</button></div>
+  <div class="pv-slide" id="pv-slide"></div>
+  <div class="pv-bottom"><button class="sbtn" id="pv-prev">← Back</button><div class="pv-dots" id="pv-dots"></div><button class="sbtn primary" id="pv-next">Next →</button></div>
+</div>
+<div id="tip"></div>
+
+<footer class="no-print"><div class="wrap"><span>International Bioelectronics Society, in foundation · internal working draft</span><span>Financial figures are illustrative, not forecasts, and exclude taxes.</span></div></footer>
+<script src="/assets/strategy.js"></script>
+</body>
+</html>
