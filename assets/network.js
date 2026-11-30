@@ -78,12 +78,13 @@
       p.department && `<div><b>Department:</b> ${esc(p.department)}</div>`,
       p.researchFocus && `<div><b>Research focus:</b> ${esc(p.researchFocus)}</div>`,
       p.website && `<div><a href="${esc(p.website)}" target="_blank" rel="noopener">Profile / website ↗</a></div>`,
+      p.affiliationSource?.url && `<div><a href="${esc(p.affiliationSource.url)}" target="_blank" rel="noopener">OpenAlex profile (affiliation source) ↗</a></div>`,
       p.notes && `<div class="ev-note">${esc(p.notes)}</div>`,
       p.alsoListedAs && `<div class="ev-note">Also listed as: ${esc(p.alsoListedAs.join(', '))}</div>`
     ].filter(Boolean).join('');
     const sub = s ? `${s.editions} documented edition${s.editions === 1 ? '' : 's'} · ${s.series} series · latest ${s.latestYear}` : (p.position || (p.announced2027?.length ? 'Announced for 2027' : ''));
     return `<details class="pcard" id="p-${esc(p.id)}" ${open ? 'open' : ''}>
-      <summary><div class="avatar">${esc(initials(p.name))}</div><div class="grow"><div class="name">${esc(p.name)} ${isManual(p) ? '<span class="badge added">added</span>' : ''}</div>
+      <summary><div class="avatar">${esc(initials(p.name))}</div><div class="grow"><div class="name">${esc(p.name)} ${p.affiliationStatus === 'looked-up-unverified' ? '<span class="badge unverified" title="Affiliation found by automated OpenAlex lookup, not yet checked">unverified</span>' : isManual(p) ? '<span class="badge added">added</span>' : ''}</div>
       <div class="sub">${esc(sub)}</div>${!state.inst && i ? `<div class="sub">${esc(i.name)}</div>` : ''}</div></summary>
       <div class="body">
         ${s ? `<div class="kv"><div><b>${s.editions}</b><span>editions</span></div><div><b>${s.series}</b><span>series</span></div><div><b>${s.keynotes}</b><span>plenary/keynote</span></div><div><b>${s.organizerRoles}</b><span>organizer/chair</span></div></div>` : ''}
