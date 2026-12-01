@@ -1,13 +1,13 @@
 # International Bioelectronics Society — concept website
 
-A personal preview site for the planned International Bioelectronics Society (IBS).
+A draft concept site for the planned International Bioelectronics Society (IBS).
 Plain static HTML/CSS/JS, no build step. Hosted on Vercel.
 
 | Page | What it shows |
 |---|---|
 | `index.html` | Landing page: ambition, headline numbers, launch target |
 | `network.html` | Interactive world map. Each marker is an institution; clicking it lists the people documented there, with their conference roles and source links |
-| `society.html` | Proposed structure from the founding concept v0.8: governance, board, operating model, member value, roadmap, open decisions |
+| `society.html` | Proposed structure: simple e.V. governance (General Assembly + 2–3 person Board, online voting), founding circle, operating model, member value, roadmap, open decisions |
 
 ## Data
 

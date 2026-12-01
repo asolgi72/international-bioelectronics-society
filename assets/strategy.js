@@ -429,7 +429,7 @@
   function renderDecisions() {
     $('#vp').textContent = S.valueProposition;
     $('#decisions').innerHTML = `
-      <div class="section-head"><span class="eyebrow">F · Core-team decision center</span><h2>For the founding partners</h2><p>A one-page view for Karl Leo and the founding partners. Use <b>▶ Present</b> for a short meeting, or <b>Print summary</b> for a handout.</p></div>
+      <div class="section-head"><span class="eyebrow">F · Core-team decision center</span><h2>For the founding partners</h2><p>A one-page view for the founding partners. Use <b>▶ Present</b> for a short meeting, or <b>Print summary</b> for a handout.</p></div>
       <div class="dc-grid">
         <div class="box"><h3>Why IBS</h3><ul class="dlist plain">
           <li>Bioelectronics spans materials, devices, neuroscience and medicine, but there is no international society that brings these communities together.</li>
