@@ -1,6 +1,6 @@
 # International Bioelectronics Society — concept website
 
-A draft concept site for the planned International Bioelectronics Society (IBS).
+A draft concept site for the planned International Bioelectronics Society (BiotroniS).
 Plain static HTML/CSS/JS, no build step. Hosted on Vercel.
 
 | Page | What it shows |

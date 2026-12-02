@@ -1,6 +1,6 @@
 /* Society Services & Financial Strategy module, BiotroniS palette */
 body.theme-bt{--accent:#008F39;--accent-ink:#00702D;--accent-soft:#E5F4EB;--blue:#00409B;--blue-2:#1F5FBF;--blue-soft:#E6EDF8}
-.theme-bt .nav a.active{background:#000}
+.theme-bt .nav a.active{background:var(--blue)}
 .st-hero{padding:44px 0 20px}
 .st-hero h1{font-size:clamp(1.7rem,3.4vw,2.6rem)}
 .st-hero .vp{font-size:1.15rem;color:var(--ink-2);max-width:780px}
@@ -172,7 +172,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--blue-2);outline-
 #present{position:fixed;inset:0;background:#fff;z-index:5000;display:none;flex-direction:column}
 #present.on{display:flex}
 .pv-top{display:flex;align-items:center;gap:12px;padding:14px 28px;border-bottom:1px solid var(--line)}
-.pv-top img{width:30px}
+.pv-top img{height:30px;width:auto}
 .pv-slide{flex:1;padding:4vh 8vw;overflow:auto;display:flex;flex-direction:column;justify-content:center}
 .pv-slide h2{font-size:clamp(1.6rem,3.2vw,2.6rem);margin-bottom:.6em}
 .pv-slide .big{font-size:clamp(1.3rem,2.2vw,1.8rem);color:var(--ink-2);max-width:900px}

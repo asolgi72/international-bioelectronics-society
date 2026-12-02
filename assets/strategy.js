@@ -25,8 +25,8 @@
   }
 
   /* ---------- labels and states ---------- */
-  const LABELS = ['Existing BiotroniS capability', 'Proposed IBS service', 'Approved IBS service', 'Future opportunity'];
-  const lblClass = l => ({ 'Existing BiotroniS capability': 'existing', 'Proposed IBS service': 'proposed', 'Approved IBS service': 'approved', 'Future opportunity': 'future' }[l] || 'proposed');
+  const LABELS = ['Existing BiotroniS Saxony capability', 'Proposed BiotroniS service', 'Approved BiotroniS service', 'Future opportunity'];
+  const lblClass = l => ({ 'Existing BiotroniS Saxony capability': 'existing', 'Proposed BiotroniS service': 'proposed', 'Approved BiotroniS service': 'approved', 'Future opportunity': 'future' }[l] || 'proposed');
   const lbl = l => `<span class="lbl lbl-${lblClass(l)}">${esc(l)}</span>`;
   const pill = s => `<span class="st-pill status-${esc(String(s).replace(/\s+/g, '-'))}">${esc(s)}</span>`;
   const AUD = ['Researchers', 'Students', 'Institutions', 'Startups', 'Industry', 'Clinicians'];
@@ -284,7 +284,7 @@
     const list = S.services.map((s, i) => [s, i]).filter(([s]) => f(s));
     const opt = (k, arr, all) => `<select data-filter="${k}"><option value="">${all}</option>${arr.map(a => `<option ${state[k] === a ? 'selected' : ''}>${esc(a)}</option>`).join('')}</select>`;
     $('#services').innerHTML = `
-      <div class="section-head"><span class="eyebrow">A · Service catalogue</span><h2>What IBS could offer</h2><p>Every card is editable. Price ranges stay as assumptions until you set a scenario price; revenue is then price × annual demand and feeds the financial model.</p></div>
+      <div class="section-head"><span class="eyebrow">A · Service catalogue</span><h2>What BiotroniS could offer</h2><p>Every card is editable. Price ranges stay as assumptions until you set a scenario price; revenue is then price × annual demand and feeds the financial model.</p></div>
       <div class="fbar">${['All', ...S.categories.map(c => c.id)].map(c => `<button class="chipf ${state.cat === c ? 'on' : ''}" data-cat="${c}">${c}</button>`).join('')}</div>
       <div class="fbar"><input type="search" placeholder="Search services" value="${esc(state.q)}" data-filter="q">${opt('label', LABELS, 'All labels')}${opt('status', SVC_STATUS, 'All statuses')}${opt('phase', PHASES, 'All phases')}${opt('aud', AUD, 'All audiences')}<span class="muted small">${list.length} of ${S.services.length}</span><button class="sbtn primary" data-act="add-service" style="margin-left:auto">+ Add service</button></div>
       ${state.cat !== 'All' ? `<p class="muted">${esc(S.categories.find(c => c.id === state.cat)?.desc)}</p>` : ''}
@@ -372,10 +372,10 @@
   function renderBenchmark() {
     const B = S.benchmark;
     $('#benchmark').innerHTML = `
-      <div class="section-head"><span class="eyebrow">D · Benchmarking</span><h2>How comparable organisations work</h2><p>Facts for other organisations come only from the linked pages (reviewed ${esc(B.accessed)}). Where a page states no fee, none is shown. The IBS column is a proposal, and the relevance row is our own assessment.</p></div>
-      <div class="tbl-wrap"><table class="tbl" style="min-width:1100px"><thead><tr><th style="width:150px"></th>${B.orgs.map(o => `<th>${esc(o.name)}<div class="ro" style="text-transform:none;letter-spacing:0;font-weight:500">${esc(o.kind)}</div><span class="lbl lbl-existing" style="margin-top:4px">Sourced fact</span></th>`).join('')}<th style="background:var(--blue-soft)">IBS (proposed)<div class="ro" style="text-transform:none;letter-spacing:0;font-weight:500">International Bioelectronics Society</div><span class="lbl lbl-proposed" style="margin-top:4px">Assumption</span></th></tr></thead><tbody>
+      <div class="section-head"><span class="eyebrow">D · Benchmarking</span><h2>How comparable organisations work</h2><p>Facts for other organisations come only from the linked pages (reviewed ${esc(B.accessed)}). Where a page states no fee, none is shown. The BiotroniS column is a proposal, and the relevance row is our own assessment.</p></div>
+      <div class="tbl-wrap"><table class="tbl" style="min-width:1100px"><thead><tr><th style="width:150px"></th>${B.orgs.map(o => `<th>${esc(o.name)}<div class="ro" style="text-transform:none;letter-spacing:0;font-weight:500">${esc(o.kind)}</div><span class="lbl lbl-existing" style="margin-top:4px">Sourced fact</span></th>`).join('')}<th style="background:var(--blue-soft)">BiotroniS (proposed)<div class="ro" style="text-transform:none;letter-spacing:0;font-weight:500">International Bioelectronics Society</div><span class="lbl lbl-proposed" style="margin-top:4px">Assumption</span></th></tr></thead><tbody>
       ${B.dimensions.map(([k, name]) => `<tr><td><b>${esc(name)}</b></td>${B.orgs.map(o => { const v = o.facts[k] || ''; return `<td class="${/^Not (stated|mentioned|described|applicable)|^No prices/.test(v) ? 'muted' : ''}">${esc(v)}</td>`; }).join('')}<td style="background:#F7F9FD">${esc(B.ibs[k])}</td></tr>`).join('')}
-      <tr><td><b>Relevance to IBS</b><div class="ro">IBS assessment</div></td>${B.orgs.map(o => `<td><i>${esc(B.relevance[o.name])}</i></td>`).join('')}<td style="background:#F7F9FD">—</td></tr>
+      <tr><td><b>Relevance to BiotroniS</b><div class="ro">BiotroniS assessment</div></td>${B.orgs.map(o => `<td><i>${esc(B.relevance[o.name])}</i></td>`).join('')}<td style="background:#F7F9FD">—</td></tr>
       <tr><td><b>Sources</b></td>${B.orgs.map(o => `<td>${o.sources.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/, ''))}</a>`).join('<br>')}</td>`).join('')}<td style="background:#F7F9FD"><a href="https://biotronis.de/" target="_blank" rel="noopener">biotronis.de</a><div class="ro">initiating network</div></td></tr>
       </tbody></table></div>`;
   }
@@ -425,16 +425,16 @@
     const count = (arr, k, v) => arr.filter(x => x[k] === v).length;
     return `<span class="st-pill status-Open">${count(S.decisions, 'status', 'Open')} open</span><span class="st-pill status-Under-discussion">${count(S.decisions, 'status', 'Under discussion')} under discussion</span><span class="st-pill status-Approved">${count(S.decisions, 'status', 'Approved')} approved</span><span class="st-pill status-Rejected">${count(S.decisions, 'status', 'Rejected')} rejected</span>`;
   }
-  const launchServices = () => S.services.filter(s => s.label !== 'Existing BiotroniS capability' && /2027/.test(s.phase) && s.priority === 'High');
+  const launchServices = () => S.services.filter(s => s.label !== 'Existing BiotroniS Saxony capability' && /2027/.test(s.phase) && s.priority === 'High');
   function renderDecisions() {
     $('#vp').textContent = S.valueProposition;
     $('#decisions').innerHTML = `
       <div class="section-head"><span class="eyebrow">F · Core-team decision center</span><h2>For the founding partners</h2><p>A one-page view for the founding partners. Use <b>▶ Present</b> for a short meeting, or <b>Print summary</b> for a handout.</p></div>
       <div class="dc-grid">
-        <div class="box"><h3>Why IBS</h3><ul class="dlist plain">
+        <div class="box"><h3>Why BiotroniS</h3><ul class="dlist plain">
           <li>Bioelectronics spans materials, devices, neuroscience and medicine, but there is no international society that brings these communities together.</li>
           <li>The network map already shows ${'<span id="dc-people">hundreds of</span>'} active researchers across many countries and institutions.</li>
-          <li>Dresden offers a strong base, with the BiotroniS network as initiator and an independent German e.V. as legal home.</li>
+          <li>Dresden offers a strong base, with the BiotroniS Saxony network as initiator and an independent German e.V. as legal home.</li>
           <li>Services link research, industry and medicine, from first contact to translation.</li></ul></div>
         <div class="box"><h3>Year-one budget (operating year)</h3><div data-out="dcbudget"></div></div>
         <div class="box w12"><h3>Six proposed service pillars</h3><div class="pillars">${S.categories.map(c => `<div class="pillar"><b>${esc(c.id)}</b><span>${esc(c.desc)}</span></div>`).join('')}</div></div>
@@ -477,7 +477,7 @@
     if (a === 'scenario') { S.activeScenario = i; save(); renderFinance(); }
     if (a === 'add-service') {
       const cat = state.cat === 'All' ? 'Connect' : state.cat;
-      S.services.unshift({ id: 'svc-' + Date.now(), category: cat, name: 'New service', description: '', audience: [], inclusion: 'Included', priceText: 'To be defined', priceRange: null, priceUnit: '', scenarioPrice: null, deliveryCost: 0, demand: 0, personnel: '', priority: 'Medium', phase: 'Long-term', status: 'Proposed', label: 'Proposed IBS service', workstream: '', kpi: '', notes: '', feeds: null, coveredBy: null });
+      S.services.unshift({ id: 'svc-' + Date.now(), category: cat, name: 'New service', description: '', audience: [], inclusion: 'Included', priceText: 'To be defined', priceRange: null, priceUnit: '', scenarioPrice: null, deliveryCost: 0, demand: 0, personnel: '', priority: 'Medium', phase: 'Long-term', status: 'Proposed', label: 'Proposed BiotroniS service', workstream: '', kpi: '', notes: '', feeds: null, coveredBy: null });
       save(); state.label = state.status = state.phase = state.aud = state.q = ''; renderServices(); const d = $('.svc details'); if (d) d.open = true;
     }
     if (a === 'del-service') { if (t.dataset.armed) { S.services.splice(i, 1); save(); renderServices(); } else { t.dataset.armed = 1; t.textContent = 'Click again to delete'; } }
@@ -504,7 +504,7 @@
   });
   $('#import')?.addEventListener('change', async e => {
     const f = e.target.files[0]; if (!f) return;
-    try { const d = JSON.parse(await f.text()); if (!d.services || !d.scenarios || !d.tiers) throw new Error('Not an IBS strategy export'); S = d; S.version = seed.version; save(); show(state.tab); $('#menu').classList.remove('open'); }
+    try { const d = JSON.parse(await f.text()); if (!d.services || !d.scenarios || !d.tiers) throw new Error('Not a strategy export'); S = d; S.version = seed.version; save(); show(state.tab); $('#menu').classList.remove('open'); }
     catch (err) { $('#saved').textContent = 'Import failed: ' + err.message; }
     e.target.value = '';
   });
@@ -571,10 +571,10 @@
   /* ---------- print summary ---------- */
   function printSummary() {
     const base = S.scenarios.find(s => s.name === 'Base') || active(), c = calc(base), p = projection(base), ev = eventPL();
-    $('#print-summary').innerHTML = `<div style="display:flex;align-items:center;gap:10px"><img src="/assets/logo.svg" style="width:34px" alt=""><b>International Bioelectronics Society · in foundation</b></div>
+    $('#print-summary').innerHTML = `<div style="display:flex;align-items:center;gap:10px"><img src="/assets/biotronis-logo.png" style="height:30px;width:auto" alt="BiotroniS"><b>International Bioelectronics Society · in foundation</b></div>
       <h1>Society Services &amp; Financial Strategy</h1><p><i>${esc(S.valueProposition)}</i></p>
-      <p class="small">Management summary for the founding partners, ${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}. Working draft: the society is not yet registered; leadership, services and fees are proposals until approved. BiotroniS is the initiating network, not the legal owner of IBS.</p>
-      <h2>Service pillars and launch priorities</h2><table class="tbl"><tbody>${S.categories.map(x => `<tr><td><b>${esc(x.id)}</b></td><td>${esc(x.desc)}</td><td>${S.services.filter(s => s.category === x.id).map(s => esc(s.name) + ` (${esc(s.label.replace(' IBS service', '').replace(' BiotroniS capability', ' BiotroniS'))}, ${esc(s.phase)})`).join('; ')}</td></tr>`).join('')}</tbody></table>
+      <p class="small">Management summary for the founding partners, ${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}. Working draft: the society is not yet registered; leadership, services and fees are proposals until approved. The BiotroniS Saxony network is the initiator, not the legal owner of the society.</p>
+      <h2>Service pillars and launch priorities</h2><table class="tbl"><tbody>${S.categories.map(x => `<tr><td><b>${esc(x.id)}</b></td><td>${esc(x.desc)}</td><td>${S.services.filter(s => s.category === x.id).map(s => esc(s.name) + ` (${esc(s.label.replace(' BiotroniS service', '').replace(' BiotroniS capability', ' BiotroniS'))}, ${esc(s.phase)})`).join('; ')}</td></tr>`).join('')}</tbody></table>
       <h2>Membership tiers (per year)</h2><table class="tbl"><tbody><tr>${S.tiers.map(t => `<td><b>${esc(t.name)}</b><br>${eur(fee(t))}${t.plus ? '+' : ''}</td>`).join('')}</tr></tbody></table>
       <h2>Operating-year model · ${esc(base.name)} scenario (illustrative)</h2>
       <table class="tbl"><tbody><tr><td>Membership dues (${int(c.members)} members)</td><td class="n">${eur(c.membership)}</td></tr>${c.lines.filter(l => l.value).map(l => `<tr><td>${esc(l.name)} (${esc(l.stream)})</td><td class="n">${eur(l.value)}</td></tr>`).join('')}<tr class="total"><td>Gross revenue</td><td class="n">${eur(c.gross)}</td></tr>${c.exp.filter(e => e.value).map(e => `<tr><td>${esc(e.name)}</td><td class="n">${eur(e.value)}</td></tr>`).join('')}<tr class="total"><td>Total costs</td><td class="n">${eur(c.totalCosts)}</td></tr><tr><td><b>Unrestricted result</b></td><td class="n"><b>${eur(c.unrestrictedResult)}</b></td></tr><tr><td>Members needed to break even (current mix)</td><td class="n">${int(c.membersNeeded)}</td></tr><tr><td>Unrestricted cash after 3 years</td><td class="n">${eur(p[2].cash)}</td></tr></tbody></table>
@@ -589,5 +589,5 @@
   $('#vp').textContent = S.valueProposition;
   window.addEventListener('hashchange', () => show(location.hash.slice(1)));
   show(state.tab);
-  window.IBS_STRATEGY = { calc, eventPL, get state() { return S; } }; // for testing in the console
+  window.BT_STRATEGY = { calc, eventPL, get state() { return S; } }; // for testing in the console
 })();
