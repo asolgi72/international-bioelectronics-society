@@ -17,6 +17,15 @@
   }).join('') + (bt.length ? `<div class="pub-pillar"><div><h3 style="color:#333">From the initiating network</h3><p class="muted">Existing offerings of BiotroniS Saxony, the regional network that initiated the society. It is a separate organisation.</p></div><div class="pub-list">${bt.map(s => `<div class="pub-item"><div style="margin-bottom:6px"><span class="lbl lbl-existing">BiotroniS, existing</span></div><b>${esc(s.name)}</b><p>${esc(s.description.replace(/ Source:.*$/, ''))}</p></div>`).join('')}</div></div>` : '');
   const fee = t => Math.round(t.fee * (S.feeMultiplier || 1));
   const perks = t => S.benefits.filter(b => b.states[t.id] === 'Included' || b.states[t.id] === 'Discounted').map(b => b.name + (b.states[t.id] === 'Discounted' ? ' (discounted)' : ''));
-  document.getElementById('pub-tiers').innerHTML = `<div class="section-head"><span class="eyebrow">Proposed membership</span><h2>Membership tiers</h2><p>Annual fees under discussion. Voting rights stay with individual scientific members; corporate and partner tiers carry visibility and partnership benefits, not governance rights.</p></div>
-    <div class="tiers" style="grid-template-columns:repeat(auto-fill,minmax(240px,1fr))">${S.tiers.map(t => `<div class="tier"><div class="tn">${esc(t.name)}</div><div class="td">${esc(t.desc)}</div><div class="tf">€${fee(t).toLocaleString('en-GB')}${t.plus ? '+' : ''}</div><div class="small muted" style="margin-bottom:8px">per year, proposed</div><ul class="small" style="padding-left:18px;margin:0;color:var(--ink-2)">${perks(t).map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>`).join('')}</div>`;
+  const RL = S.revenueLogic || seed.revenueLogic;
+  const tierCard = t => `<div class="tier aud-${esc((t.audience || '').toLowerCase())}">
+      <div class="aud">${esc(t.audience || '')}</div><div class="tn">${esc(t.name)}</div><div class="td">${esc(t.desc)}</div>
+      <div class="pr-range">${esc(t.priceRange || ('€' + fee(t).toLocaleString('en-GB') + (t.plus ? '+' : '') + ' per year'))}</div>
+      ${t.benefits ? `<div class="kk">What they gain</div><ul class="small">${t.benefits.map(p => `<li>${esc(p)}</li>`).join('')}</ul>` : ''}
+      ${t.paidFrom ? `<div class="kk">Usually paid from</div><p class="small" style="margin:0;color:var(--ink-2)">${esc(t.paidFrom)}</p>` : ''}
+    </div>`;
+  document.getElementById('pub-tiers').innerHTML = `<div class="section-head"><span class="eyebrow">Proposed membership</span><h2>Who joins, what they gain, who pays</h2><p>Price ranges under discussion. Voting rights stay with individual scientific members (students, researchers, clinicians). Company and partner memberships bring visibility and partnership benefits, not governance rights.</p></div>
+    ${RL ? `<div class="rl-box"><div><span class="eyebrow" style="margin-bottom:6px">Core value</span><h3 style="margin:0">${esc(RL.core)}</h3></div><ul>${RL.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul></div>` : ''}
+    <div class="tiers pub-tiers">${S.tiers.map(tierCard).join('')}</div>
+    ${RL && RL.partnerExamples ? `<p class="muted small" style="margin-top:14px"><b>Partner programme:</b> ${esc(RL.partnerExamples)}</p>` : ''}`;
 })();

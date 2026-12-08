@@ -1,6 +1,6 @@
 {
- "version": 2,
- "updated": "2026-11-30",
+ "version": 3,
+ "updated": "2026-12-08",
  "valueProposition": "Connecting bioelectronics research, industry and medicine to accelerate scientific discovery, collaboration and translation.",
  "categories": [
   {
@@ -625,42 +625,126 @@
    "name": "Student / PhD",
    "fee": 30,
    "plus": false,
-   "desc": "Early-career scientists"
+   "desc": "Early-career researchers",
+   "audience": "Research",
+   "priceRange": "€20–40 per year, or free",
+   "paidFrom": "Self-paid; often covered by the group",
+   "benefits": [
+    "Mentoring, schools and career events",
+    "Student exchange and placements",
+    "Conference discounts"
+   ]
   },
   {
    "id": "individual",
-   "name": "Academic / Individual",
+   "name": "Researcher",
    "fee": 90,
    "plus": false,
-   "desc": "Researchers, clinicians and professionals"
+   "desc": "Individual academic researchers",
+   "audience": "Research",
+   "priceRange": "€50–150 per year",
+   "paidFrom": "Self-paid or institute budget",
+   "benefits": [
+    "Partners for EU and DFG consortia",
+    "Visibility for your group",
+    "Conference discounts"
+   ]
+  },
+  {
+   "id": "clinician",
+   "name": "Clinician",
+   "fee": 150,
+   "plus": false,
+   "desc": "Physicians and clinical researchers",
+   "audience": "Clinicians",
+   "priceRange": "€100–300 per year",
+   "paidFrom": "Mostly self-paid (tax-deductible) or department training budget",
+   "benefits": [
+    "CME-accredited education",
+    "Technology partners for clinical problems",
+    "Co-authorships and trials",
+    "Expert visibility"
+   ]
   },
   {
    "id": "startup",
-   "name": "Startup",
-   "fee": 350,
+   "name": "Start-up / spin-off",
+   "fee": 0,
    "plus": false,
-   "desc": "Young companies"
+   "desc": "Young companies and spin-offs",
+   "audience": "Start-ups",
+   "priceRange": "€0–1,000 per year; ideally free for the first 2–3 years",
+   "paidFrom": "Little cash: EXIST, accelerator or grant overhead",
+   "benefits": [
+    "Investor and pitch access",
+    "Clinician and industry contacts",
+    "Regulatory and reimbursement know-how",
+    "Credibility"
+   ]
   },
   {
    "id": "institutional",
-   "name": "Institutional",
+   "name": "Research group / institute",
    "fee": 750,
    "plus": false,
-   "desc": "Universities, institutes and hospitals"
+   "desc": "Groups, institutes and hospitals",
+   "audience": "Research",
+   "priceRange": "€500–2,000 per year",
+   "paidFrom": "Institute budget or eligible project costs",
+   "benefits": [
+    "Consortium partners for EU and DFG grants",
+    "Visibility and member listing",
+    "Conference discounts for the group",
+    "Student exchange and placements"
+   ]
   },
   {
    "id": "corporate",
-   "name": "Corporate",
-   "fee": 2000,
+   "name": "Industry · SME",
+   "fee": 2500,
    "plus": false,
-   "desc": "Established companies"
+   "desc": "Small and medium-sized companies",
+   "audience": "Industry",
+   "priceRange": "€2,000–5,000 per year; booths and sponsoring extra",
+   "paidFrom": "Marketing, business development or sponsoring budget",
+   "benefits": [
+    "Access to clinicians and researchers",
+    "Early view of technology and talent",
+    "Sponsor visibility",
+    "A voice on standards and MDR"
+   ]
   },
   {
    "id": "strategic",
-   "name": "Strategic Partner",
-   "fee": 5000,
+   "name": "Industry · corporate partner",
+   "fee": 10000,
    "plus": true,
-   "desc": "Long-term partners"
+   "desc": "Large companies, long-term partners",
+   "audience": "Industry",
+   "priceRange": "€10,000–25,000+ per year; booths and sponsoring extra",
+   "paidFrom": "Marketing, business development or sponsoring budget",
+   "benefits": [
+    "Access to clinicians and researchers",
+    "Early view of technology and talent",
+    "Prominent sponsor visibility",
+    "A voice on standards and MDR"
+   ]
+  },
+  {
+   "id": "partner",
+   "name": "Partner programme",
+   "fee": 0,
+   "plus": false,
+   "desc": "Incubators, accelerators and transfer programmes",
+   "audience": "Partners",
+   "priceRange": "Free or reciprocal; optional cohort access about €500–2,000",
+   "paidFrom": "Reciprocal exchange; optional programme budget for cohort access",
+   "benefits": [
+    "Clinician access for their teams",
+    "Industry contacts",
+    "Regulatory know-how",
+    "Co-hosted bioelectronics tracks and pitch sessions"
+   ]
   }
  ],
  "feeMultiplier": 1.0,
@@ -671,10 +755,12 @@
    "states": {
     "student": "Included",
     "individual": "Included",
+    "clinician": "Included",
     "startup": "Not available",
     "institutional": "Not available",
     "corporate": "Not available",
-    "strategic": "Not available"
+    "strategic": "Not available",
+    "partner": "Not available"
    }
   },
   {
@@ -683,10 +769,12 @@
    "states": {
     "student": "Included",
     "individual": "Included",
+    "clinician": "Included",
     "startup": "Not available",
     "institutional": "Not available",
     "corporate": "Not available",
-    "strategic": "Not available"
+    "strategic": "Not available",
+    "partner": "Not available"
    }
   },
   {
@@ -695,10 +783,12 @@
    "states": {
     "student": "Included",
     "individual": "Included",
+    "clinician": "Included",
     "startup": "Included",
     "institutional": "Included",
     "corporate": "Included",
-    "strategic": "Included"
+    "strategic": "Included",
+    "partner": "Included"
    }
   },
   {
@@ -707,10 +797,12 @@
    "states": {
     "student": "Included",
     "individual": "Included",
+    "clinician": "Included",
     "startup": "Included",
     "institutional": "Included",
     "corporate": "Included",
-    "strategic": "Included"
+    "strategic": "Included",
+    "partner": "Not available"
    }
   },
   {
@@ -719,10 +811,12 @@
    "states": {
     "student": "Included",
     "individual": "Included",
+    "clinician": "Included",
     "startup": "Included",
     "institutional": "Included",
     "corporate": "Included",
-    "strategic": "Included"
+    "strategic": "Included",
+    "partner": "Not available"
    }
   },
   {
@@ -731,10 +825,12 @@
    "states": {
     "student": "Discounted",
     "individual": "Discounted",
+    "clinician": "Discounted",
     "startup": "Discounted",
     "institutional": "Discounted",
     "corporate": "Discounted",
-    "strategic": "Discounted"
+    "strategic": "Discounted",
+    "partner": "Not available"
    }
   },
   {
@@ -743,10 +839,12 @@
    "states": {
     "student": "Planned",
     "individual": "Planned",
+    "clinician": "Planned",
     "startup": "Not available",
     "institutional": "Not available",
     "corporate": "Not available",
-    "strategic": "Not available"
+    "strategic": "Not available",
+    "partner": "Not available"
    }
   },
   {
@@ -755,10 +853,12 @@
    "states": {
     "student": "Planned",
     "individual": "Planned",
+    "clinician": "Planned",
     "startup": "Not available",
     "institutional": "Not available",
     "corporate": "Not available",
-    "strategic": "Not available"
+    "strategic": "Not available",
+    "partner": "Not available"
    }
   },
   {
@@ -767,10 +867,12 @@
    "states": {
     "student": "Discounted",
     "individual": "Discounted",
+    "clinician": "Discounted",
     "startup": "Discounted",
     "institutional": "Discounted",
     "corporate": "Discounted",
-    "strategic": "Discounted"
+    "strategic": "Discounted",
+    "partner": "Not available"
    }
   },
   {
@@ -779,10 +881,12 @@
    "states": {
     "student": "Not available",
     "individual": "Not available",
+    "clinician": "Not available",
     "startup": "Included",
     "institutional": "Included",
     "corporate": "Included",
-    "strategic": "Included"
+    "strategic": "Included",
+    "partner": "Not available"
    }
   },
   {
@@ -791,10 +895,12 @@
    "states": {
     "student": "Not available",
     "individual": "Not available",
+    "clinician": "Not available",
     "startup": "Optional paid add-on",
     "institutional": "Included",
     "corporate": "Discounted",
-    "strategic": "Included"
+    "strategic": "Included",
+    "partner": "Not available"
    }
   },
   {
@@ -803,10 +909,12 @@
    "states": {
     "student": "Not available",
     "individual": "Not available",
+    "clinician": "Not available",
     "startup": "Optional paid add-on",
     "institutional": "Optional paid add-on",
     "corporate": "Discounted",
-    "strategic": "Included"
+    "strategic": "Included",
+    "partner": "Not available"
    }
   },
   {
@@ -815,10 +923,12 @@
    "states": {
     "student": "Not available",
     "individual": "Not available",
+    "clinician": "Not available",
     "startup": "Optional paid add-on",
     "institutional": "Optional paid add-on",
     "corporate": "Discounted",
-    "strategic": "Discounted"
+    "strategic": "Discounted",
+    "partner": "Not available"
    }
   },
   {
@@ -827,10 +937,12 @@
    "states": {
     "student": "Not available",
     "individual": "Not available",
+    "clinician": "Not available",
     "startup": "Not available",
     "institutional": "Optional paid add-on",
     "corporate": "Optional paid add-on",
-    "strategic": "Included"
+    "strategic": "Included",
+    "partner": "Not available"
    }
   },
   {
@@ -839,10 +951,96 @@
    "states": {
     "student": "Not available",
     "individual": "Not available",
+    "clinician": "Not available",
     "startup": "Not available",
     "institutional": "Planned",
     "corporate": "Planned",
-    "strategic": "Planned"
+    "strategic": "Planned",
+    "partner": "Not available"
+   }
+  },
+  {
+   "group": "Matchmaking & translation",
+   "name": "Matchmaking introductions (clinician, research, start-up, industry)",
+   "states": {
+    "student": "Planned",
+    "individual": "Included",
+    "clinician": "Included",
+    "startup": "Included",
+    "institutional": "Included",
+    "corporate": "Included",
+    "strategic": "Included",
+    "partner": "Included"
+   }
+  },
+  {
+   "group": "Matchmaking & translation",
+   "name": "CME-accredited education",
+   "states": {
+    "student": "Not available",
+    "individual": "Planned",
+    "clinician": "Planned",
+    "startup": "Not available",
+    "institutional": "Planned",
+    "corporate": "Not available",
+    "strategic": "Not available",
+    "partner": "Not available"
+   }
+  },
+  {
+   "group": "Matchmaking & translation",
+   "name": "Investor and pitch sessions",
+   "states": {
+    "student": "Not available",
+    "individual": "Not available",
+    "clinician": "Not available",
+    "startup": "Included",
+    "institutional": "Not available",
+    "corporate": "Optional paid add-on",
+    "strategic": "Included",
+    "partner": "Included"
+   }
+  },
+  {
+   "group": "Matchmaking & translation",
+   "name": "Regulatory and reimbursement know-how",
+   "states": {
+    "student": "Not available",
+    "individual": "Not available",
+    "clinician": "Included",
+    "startup": "Included",
+    "institutional": "Not available",
+    "corporate": "Included",
+    "strategic": "Included",
+    "partner": "Included"
+   }
+  },
+  {
+   "group": "Matchmaking & translation",
+   "name": "Standards and MDR working group",
+   "states": {
+    "student": "Not available",
+    "individual": "Included",
+    "clinician": "Included",
+    "startup": "Not available",
+    "institutional": "Included",
+    "corporate": "Included",
+    "strategic": "Included",
+    "partner": "Not available"
+   }
+  },
+  {
+   "group": "Matchmaking & translation",
+   "name": "Co-hosted tracks for programme cohorts",
+   "states": {
+    "student": "Not available",
+    "individual": "Not available",
+    "clinician": "Not available",
+    "startup": "Not available",
+    "institutional": "Not available",
+    "corporate": "Optional paid add-on",
+    "strategic": "Optional paid add-on",
+    "partner": "Included"
    }
   }
  ],
@@ -943,10 +1141,12 @@
    "units": {
     "student": 35,
     "individual": 70,
+    "clinician": 0,
     "startup": 6,
     "institutional": 6,
     "corporate": 4,
-    "strategic": 0
+    "strategic": 0,
+    "partner": 0
    },
    "volume": 1.0,
    "memberGrowth": 5,
@@ -980,10 +1180,12 @@
    "units": {
     "student": 60,
     "individual": 120,
+    "clinician": 0,
     "startup": 12,
     "institutional": 12,
     "corporate": 8,
-    "strategic": 1
+    "strategic": 1,
+    "partner": 0
    },
    "volume": 1.0,
    "memberGrowth": 15,
@@ -1017,10 +1219,12 @@
    "units": {
     "student": 100,
     "individual": 200,
+    "clinician": 0,
     "startup": 20,
     "institutional": 20,
     "corporate": 12,
-    "strategic": 2
+    "strategic": 2,
+    "partner": 0
    },
    "volume": 1.0,
    "memberGrowth": 30,
@@ -1641,5 +1845,15 @@
    "leap:up GmbH": "Example of separating commercial services into a company; a possible delivery partner rather than a competitor.",
    "European Geosciences Union (EGU)": "Closest model for an international scientific society: low individual fees, a large annual meeting and member-driven divisions."
   }
+ },
+ "revenueLogic": {
+  "core": "Matchmaking between clinicians, researchers, start-ups and companies is the core of what members pay for.",
+  "points": [
+   "Individual, student and start-up fees are kept low. They build and fund the community, not the budget.",
+   "Real income comes from corporate tiers, events, sponsoring, and network grants such as COST Actions and EU coordination funding.",
+   "Start-ups join free or cheaply in their first 2–3 years; they are the pipeline that makes membership valuable for industry and clinicians.",
+   "Partner programmes (incubators, accelerators, transfer offices) join free or on a reciprocal basis and bring a steady start-up pipeline."
+  ],
+  "partnerExamples": "Programmes such as GO-Bio teams, Nucleate, university transfer offices and incubators (e.g. UnternehmerTUM, BioM, BIH), EIT Health accelerators and EXIST teams. Examples of the type of partner only; none has been approached."
  }
 }

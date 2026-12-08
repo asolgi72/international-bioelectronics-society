@@ -217,4 +217,18 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--blue-2);outline-
 .tbl.road td:nth-child(7) select{min-width:120px}
 .mx td:first-child{min-width:280px}
 .mx td:first-child input{width:100%}
-@media(min-width:1100px){.tiers{grid-template-columns:repeat(6,1fr)}}
+@media(min-width:1100px){.tiers{grid-template-columns:repeat(4,1fr)}}
+
+/* audience-based membership cards */
+.tier .aud{display:inline-block;font-size:.66rem;font-weight:750;letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--blue-soft);color:var(--blue);margin-bottom:6px}
+.tier.aud-industry .aud{background:#000;color:#fff}
+.tier.aud-clinicians .aud,.tier.aud-start-ups .aud{background:var(--accent-soft);color:var(--accent-ink)}
+.tier.aud-partners .aud{background:#F1F1F1;color:#333}
+.tier .pr-range{font-weight:700;font-size:.95rem;color:var(--accent-ink);margin:8px 0 6px}
+.tier .kk{font-size:.68rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.tier ul{padding-left:18px;margin:4px 0 0;color:var(--ink-2)}
+.pub-tiers{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))!important}
+.rl-box{display:grid;grid-template-columns:1fr 1.4fr;gap:24px;align-items:start;background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px 22px;margin-bottom:20px;box-shadow:var(--shadow)}
+.rl-box ul{margin:0;padding-left:18px;color:var(--ink-2);font-size:.92rem}
+.rl-box li{margin:3px 0}
+@media(max-width:760px){.rl-box{grid-template-columns:1fr}}
